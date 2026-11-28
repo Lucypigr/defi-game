@@ -1,6 +1,6 @@
 # 空投 / P2E 項目清單
 
-最後更新：2026-11-28T17:35:02+00:00（自動產生，請勿手動修改）
+最後更新：2026-11-28T23:42:43+00:00（自動產生，請勿手動修改）
 
 > ⚠️ 本清單由程式自動整理，不構成投資建議。任何要求你提供助記詞 / 私鑰的都是詐騙。
 
@@ -16,7 +16,7 @@
 | [Backpack](https://backpack.exchange/bp-claim) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | 檢查你的 Backpack ($BP) 空投分配並領取你的份額。 |
 | [BitRobot](https://app.youform.com/forms/omzetnvh) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | BitRobot 的建立是為了利用加密貨幣激勵來推進嵌入式人工智慧研究。加入 TeleArms 候補名單，幫助教導機器人如何移動、抓取物體以及與物體互動，並獲得獎勵。 |
 | [Perle Labs](https://app.perle.xyz/) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | Perle Labs 正在為高風險的人工智慧系統建立經過人工驗證的資料基礎設施。為第一季的可驗證人工智慧訓練做出貢獻。 |
-| [TermiX](https://www.agent.family) | 進行中 | 頂級機構支持 | ★★ | 免費 | 低 | TermiX是一個鏈上市場，人工智慧代理可以透過區塊鏈找到工作、完成任務並接收付款。該專案從 YZi Labs（幣安實驗室）籌集了 100 萬美元，目前正在進行積分活動，積分預計將 |
+| [TermiX](https://docs.termix.ai/skill/overview) | 進行中 | 頂級機構支持 | ★★ | 免費 | 低 | TermiX是一個鏈上市場，人工智慧代理可以透過區塊鏈找到工作、完成任務並接收付款。該專案從 YZi Labs（幣安實驗室）籌集了 100 萬美元，目前正在進行積分活動，積分預計將 |
 | [Dow Protocol](https://app.dowprotocol.com/points) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | DowProtocol 是一個用於支付和現實世界資產的鏈上平臺。 |
 | [RateX](https://claim.rate-x.io/) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | RateX空投頁面已上線。超過 42,000 個地址符合資格，涵蓋所有獲得 RateX 積分的使用者的 84%。檢查你的分配並領取你的空投。 |
 | [DoubleZero](https://doublezero.xyz/ecosystem#ambassadors) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | DoubleZero是專為高效能區塊鏈設計的全球光纖網路。透過製作教育內容並透過社群管道分享來支援 DoubleZero。 |
@@ -45,7 +45,7 @@
 | [Galaxy Curation](https://www.galaxy.com/) | 潛在空投（未確認） | 頂級機構支持 | ★★ | 未知 | 中 | Galaxy 是數位資產和資料中心基礎設施的全球領導者，提供加速金融和人工智慧進步的解決方案。 |
 | [Symbiotic](https://x.com/symbioticfi) | 潛在空投（未確認） | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Symbiotic 為抵押品市場提供動力，資本致力於履行財務義務並由代碼強制執行。資本在投入的同時仍然保持生產力，消除了鎖定和盈利之間的權衡。它支援信貸、保險、穩定幣和 RWA 等 |
 | [Armitage by Wintermute](https://armitage.wintermute.com) | 潛在空投（未確認） | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Armitage 是 Wintermute 的鏈上金庫管理部門，將機構級風險管理和交易基礎設施應用於 DeFi 收益。 |
-| [Solarious](https://solarious.us/) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | Solarious 正在持續銷售 SOLAR，這是 Solarious Layer-1 區塊鏈的原生代幣。此次發售提供 20,000,000 SOLAR，佔 10 億 SOLAR  |
+| [Solarious](https://solarious.us/docs/whitepaper.pdf) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | Solarious 正在持續銷售 SOLAR，這是 Solarious Layer-1 區塊鏈的原生代幣。此次發售提供 20,000,000 SOLAR，佔 10 億 SOLAR  |
 | [OP_NET](https://opnet.org/portal) | 進行中 | 未知 / 無公開投資方 | ★★ | 免費 | 中 | OP_NET 正在比特幣 Layer1 上建立智慧合約。加入 Odyssey 測試網活動。完成鏈上和社交任務即可賺取積分。 |
 | [junk.fun](https://dropstab.com/coins/junk-fun) | 進行中 | 未知 / 無公開投資方 | ★★ | 免費 | 中 | Junk.Fun 是一個基於 Solana 的平臺，你可以在其中銷毀毫無價值的代幣和 NFT。清理你的錢包並透過寶箱和各種任務賺取真正的獎勵。 |
 | [Byzanlink](https://forms.gle/xZmS7m8uL8k5gutD7) | 進行中 | 有投資方 | ★★ | 未知 | 低 | Byzanlink 正在開發現實世界資產代幣化基礎設施。 Byzanlink大使計畫邀請建造者、創作者和社群成員參與其中。 |
@@ -73,7 +73,7 @@
 | [Ventuals](https://app.ventuals.com/markets) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Ventuals 建立在 Hyperliquid 成熟的 perps 訂單基礎設施之上。從交易活動中賺取積分，並透過持有 vHYPE 獲得提升。 |
 | [Nado](https://app.nado.xyz/perpetuals) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Nado是一個去中心化交易所，將現貨交易、永續合約和貨幣市場整合到一個平臺中。加入公開測試第 1 季並開始賺取積分。 |
 | [Gauntlet](https://www.gauntlet.xyz) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | 我們的金庫為機構資本大規模提供風險調整後的 DeFi 收益率。這些策略透過我們的自動化風險平臺進行最佳化，該平臺由加密貨幣領域最警惕的量化頭腦設計。 |
-| [Tydro](https://app.tydro.com/) | 進行中 | 未知 / 無公開投資方 | ★★★★ | 需投入資金 | 高 | Tydro 是 Ink 的原生借貸協議 - 一個信貸市場，旨在使 Ink 上的每項資產都具有生產力。提供和借用資產來賺取與未來 INK 空投相關的積分。 |
+| [Tydro](https://tydro.com/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Tydro是一個針對鏈上資本市場的非託管借貸協議。由 Aave 支援並基於 Ink 構建 |
 | [infiniFi](https://x.com/infiniFi) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | infiniFi 正在透過在鏈上重建現代銀行基礎設施來構建去中心化金融的未來。透過將流動性和非流動性資產合併到具有透明部分準備金的資本效率系統中，infiniFi 可以在不增加系統 |
 | [Nonce Capital](https://nonce-capital.xyz/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | DeFi 風險管理者，管理第三方金庫的資產分配和策略，包括 ether.fi Liquid 金庫和 Midas 代幣化基金。 |
 | [Current](https://www.current.finance/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Current是Sui上所有未來資產的資本效率層。一鍵倍增收益，隔離借貸市場，你的資金從未如此辛苦。 |
@@ -99,14 +99,13 @@
 | 項目 | 狀態 | 支撐 | 難度 | 費用 | 風險 | 簡介 |
 |---|---|---|---|---|---|---|
 | [Pudgy Penguins](https://www.pudgyworld.com/) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | 《Pudgy世界》是Pudgy Penguins團隊的一款全新遊戲。客製化你的外觀，潛入故事驅動的任務，收集魚並與朋友聯絡。 |
-| [Ronin](https://creators.roninchain.com/) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | RON 是 Ronin 鏈的生態系統代幣。它最終將用於支付 Axie Infinity 和鏈上託管的未來遊戲/產品的 Gas 費並保護網路安全。 |
 | [Moca Network](https://www.moca.network/) | 進行中 | 頂級機構支持 | ★ | 需付費 / 購買 | 中 | Moca Network 正在為開放網際網路建立與鏈無關的數位身分基礎設施 - 一個跨多個生態系統的資產、身分和聲譽的通用帳戶。 Moca Network 可以直接（Animoca |
 | [Immutable](https://imx.community/) | 進行中 | 頂級機構支持 | ★★ | 需付費 / 購買 | 中 | IMX 是 Immutable X 網路的原生代幣，是 Ethereum 上 NFT 的第一個 zk-rollup。 |
 | [Loaded Lions](https://loadedlions.com/) | 進行中 | 頂級機構支持 | ★★★ | 需付費 / 購買 | 中 | Crypto.com 的旗艦 NFT 系列 Loaded Lions 已推出其原生代幣 $LION。 $LION作為專案的財務支柱和生態系統內的核心實用代幣。 $LION上線後將登 |
 | [Illuvium](https://illuvium.io/) | 進行中 | 頂級機構支持 | ★★★ | 需付費 / 購買 | 中 | Illuvium 是建立在 Ethereum 網路上的去中心化的互聯優質遊戲系列。其主要價值主張是將高產值遊戲與可驗證的數位資產所有權結合，即「邊玩邊賺錢」模式。該專案是一款開放世 |
 | [Pixie Chess](https://www.pixiechess.xyz/) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Pixie Chess 是由 Paradigm 支援的新版本國際象棋。收集獨特的棋子並參加錦標賽來賺取真錢。 |
 | [Yield Guild Games](https://yieldguild.io/) | 進行中 | 知名機構支持 | ★ | 需付費 / 購買 | 中 | Yield Guild Games (YGG) 是世界上第一個也是最大的 web3 遊戲公會，玩家可以在這裡找到自己的社群、發現遊戲並一起升級。其使命是成為 web3 遊戲領域領先 |
-| [WAX](https://t.me/wax_io) | 進行中 | 知名機構支持 | ★★★ | 需付費 / 購買 | 中 | WAX 是一種專門構建的區塊鏈和協議代幣，旨在讓所有參與者更快、更輕鬆、更安全地進行電子商務交易。 WAX區塊鏈採用委託權益證明（DPoS）作為共識機制，並完全向後相容EOS。 W |
+| [WAX](https://wax.io/) | 進行中 | 知名機構支持 | ★★★ | 需付費 / 購買 | 中 | WAX 是一種專門構建的區塊鏈和協議代幣，旨在讓所有參與者更快、更輕鬆、更安全地進行電子商務交易。 WAX區塊鏈採用委託權益證明（DPoS）作為共識機制，並完全向後相容EOS。 W |
 | [Portal](https://x.com/Portalcoin) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | 讓第一批 10 億玩家進入 Web3。 |
 | [Notcoin](https://t.me/notcoin_bot) | 進行中 | 未知 / 無公開投資方 | ★ | 需付費 / 購買 | 中 | Notcoin（$NOT）是一種社群驅動的代幣，旨在透過點選賺錢遊戲讓使用者進入 Web3 生態系統。 |
 | [Unipoly](https://www.unipolycoin.com/) | 進行中 | 未知 / 無公開投資方 | ★ | 需付費 / 購買 | 中 | Unipoly Coin (UNP) 是 GameFi 和去中心化娛樂領域的開創性專案，於 2023 年 10 月推出，其使命是為遊戲玩家和全球社群建立一個安全、可擴充套件和透明的 |
@@ -124,6 +123,7 @@
 | [Infinity Gaming](https://infinitygaming.co) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | Infinity Gaming是一個連線線上賭場遊戲、體育博彩的全球遊戲和數位資產生態系統 市場、預測市場、會員參與、社群獎勵和基於區塊鏈的效用 |
 | [ECOMI](https://ecomi.notion.site/) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | ECOMI 是 OMI 代幣的發行者。 OMI 代幣旨在用於 VeVe 數位收藏品生態系統。自 2021 年初以來，VeVe 已售出超過 800 萬份數位收藏品 NFT，一系列國際 |
 | [Nexpace](https://msu.io/) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | 遊戲已上線，代幣已在交易所流通（玩遊戲賺取代幣 / NFT） |
+| [Ronin](https://roninchain.com) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | RON 是 Ronin 鏈的生態系統代幣。它最終將用於支付 Axie Infinity 和鏈上託管的未來遊戲/產品的 Gas 費並保護網路安全。 |
 | [DEAPCOIN](https://dea.sg/) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | 娛樂平臺「PlayMining」允許使用者透過享受平臺上免費提供的遊戲和漫畫來獲取加密貨幣；同時，其中的角色和商品將作為加密貨幣出售，並透過數位藝術品拍賣用於使用者之間的二次交易， |
 | [BORA](https://www.boraecosystem.com/) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | BORA是一個去中心化娛樂平臺，專注於分發數位內容並為參與者提供激勵 |
 | [FLOKI](https://www.floki.com/) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需付費 / 購買 | 中 | FLOKI 是一種由社群驅動的多鏈實用代幣，為包括去中心化遊戲、金融和教育平臺在內的廣泛生態系統提供動力。該計畫最初是從基於模因的資產發展而來，現在專注於以三個支柱為中心的實用驅動 |
@@ -131,7 +131,7 @@
 | [SuperVerse](https://superverse.co/) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需付費 / 購買 | 中 | SuperVerse 是一個統一的 Web3 生態系統，在單一可互通協議下連線遊戲、DeFi 和人工智慧。其原生代幣 $SUPER 為交易、治理以及沉浸式遊戲、人工智慧驅動的工具和 |
 | [Jackpotter](https://www.coingecko.com/en/coins/jackpotter) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | 遊戲已上線，代幣已在交易所流通（玩遊戲賺取代幣 / NFT） |
 | [Fren Pet](https://www.coingecko.com/en/coins/frenpet) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | 遊戲已上線，代幣已在交易所流通（玩遊戲賺取代幣 / NFT） |
-| [Gama Token](https://gamacoin.ai/) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | GAMA 是 GAMA Web3 遊戲平臺的實用代幣。玩家贏得 GAMA 代幣作為贏得遊戲的獎勵，同時在代幣銷毀中失去結果，造成通貨緊縮。總供應量受到限制，以確保稀缺性，並為社群獎 |
+| [Gama Token](https://x.com/Gama_Offical) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | GAMA 是 GAMA Web3 遊戲平臺的實用代幣。玩家贏得 GAMA 代幣作為贏得遊戲的獎勵，同時在代幣銷毀中失去結果，造成通貨緊縮。總供應量受到限制，以確保稀缺性，並為社群獎 |
 | [GMT](https://www.coingecko.com/en/coins/stepn) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | 遊戲已上線，代幣已在交易所流通（玩遊戲賺取代幣 / NFT） |
 | [ONEchain](https://www.ogfcorp.com/) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需付費 / 購買 | 中 | ONEchain (ONE)，以前稱為 CROSS，是遊戲的第 1 層區塊鏈，協議治理由 Opengame 基金會負責，開發由 NEXUS Co., Ltd. 領導。它使遊戲工作室 |
 | [ApeCoin](https://apechain.com/) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需付費 / 購買 | 中 | APE 推動文化。它得到了世界上最好的俱樂部和全球數十萬持有者的支援，是數位和現實生活社群、建造者、創造者、收藏家、遊戲玩家等的代幣。 APE 是 ApeChain 的原生 Gas |
