@@ -117,6 +117,12 @@ def run(cfg: dict, store: Store, *, use_ai: bool | None = None, collect_fn=colle
     now_s = iso(now)
     raw_projects, raw_posts = collect_fn(cfg)
 
+    # 排除名單：不是遊戲 / 不會空投 / 高風險的項目，收集到也丟掉，資料庫裡的一併刪除
+    excluded = set(cfg.get("exclude_projects") or [])
+    raw_projects = [p for p in raw_projects if slugify(p.name) not in excluded]
+    for key in excluded & set(store.projects):
+        del store.projects[key]
+
     # 1) 新貼文：翻譯 / 抽取項目
     new_posts = [p.to_dict() for p in raw_posts if p.id not in store.posts]
     new_posts.sort(key=lambda p: p.get("published") or "", reverse=True)

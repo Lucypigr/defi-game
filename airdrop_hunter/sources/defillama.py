@@ -24,7 +24,8 @@ def select(protocols: list[dict], cfg: dict) -> list[Project]:
     out = []
     for p in protocols:
         tvl = p.get("tvl") or 0
-        if tvl < min_tvl or p.get("parentProtocol") or p.get("category") in EXCLUDED_CATEGORIES:
+        if tvl < min_tvl or p.get("parentProtocol") or p.get("category") in EXCLUDED_CATEGORIES \
+                or p.get("category") in set(cfg.get("exclude_categories", [])):
             continue
         if p.get("gecko_id") or p.get("cmcId") or p.get("symbol") not in (None, "", "-"):
             continue  # 已經有代幣

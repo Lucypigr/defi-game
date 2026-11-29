@@ -30,6 +30,9 @@ CATEGORY_ACTION = {
     "Insurance": "購買保險或提供承保資金",
     "Indexes": "買入指數型代幣或金庫",
     "RWA Lending": "存入資金參與現實資產 (RWA) 借貸",
+    "CeDeFi": "把資產存入收益金庫，由協議用交易策略幫你賺收益（注意贖回可能要等幾天）",
+    "Collateral Markets": "存入資產（例如 ETH、穩定幣）到再質押金庫，累積積分",
+    "Stablecoin Wrapper": "把 USDC 等穩定幣換成協議的生息穩定幣並持有（或再存入質押版本）",
 }
 
 
@@ -53,7 +56,7 @@ def p2e_steps(p: Project) -> list[str]:
     sym = p.extra.get("symbol") or "遊戲代幣"
     chain = p.extra.get("chain") or (p.chains[0] if p.chains else "")
     return [
-        (f"到官網 {site} " if site else f"到 CoinGecko 頁面 {p.source_url} 找官方網站，") + "了解玩法與支援平台（網頁 / 手機 / PC）",
+        (f"打開官網 {site}" if site else f"從 CoinGecko 頁面 {p.source_url} 找到官方網站") + "，找到「Play / 開始遊戲」或下載連結（網頁 / 手機 / PC）",
         "建立或連接遊戲支援的錢包" + (f"（{chain} 鏈）" if chain else "") + "；部分遊戲也可以先用 Email 登入",
         "下載或開啟遊戲並註冊帳號，先玩免費模式熟悉規則",
         f"透過任務、對戰、排名、活動等賺取 ${sym} 代幣或 NFT 道具",

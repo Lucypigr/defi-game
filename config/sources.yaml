@@ -31,6 +31,8 @@ dropstab:
 
 defillama:
   enabled: true            # 尚未發幣、但鎖倉量 (TVL) 很高的 DeFi 協議 → 潛在空投
+  # 這些類別是「幫機構管理金庫 / 造市商 / 交易所產品」，一般使用者拿不到空投
+  exclude_categories: [Risk Curators, Anchor BTC, Restaked BTC, Governance Incentives, Crypto Card Issuer]
   min_tvl_usd: 30000000
   listed_within_days: 900
   max_items: 40
@@ -92,3 +94,47 @@ news:
 notify:
   telegram_enabled: true
   max_messages_per_run: 10
+
+# ── 排除名單 ──────────────────────────────────────────────
+# 不是遊戲 / 不會空投 / 高風險的項目（用項目代號，網址 #後面那段）。人工研究後整理，2026/11。
+exclude_projects:
+  # 迷因幣、賭博（不是遊戲）
+  - floki
+  - baby-doge-coin
+  - rollbit-coin
+  - jackpotter
+  - infinity-gaming
+  - gama-token
+  # 區塊鏈 / 基礎設施（沒有可以直接玩的遊戲）
+  - wax
+  - skale
+  - metaplex
+  - beam
+  - bora
+  - onechain
+  - pentagon-chain
+  - apecoin
+  - enjin-coin
+  # 不是遊戲（挖礦、定位網路、收藏品、迷因發射平台、道具交易所）
+  - gomining-token
+  - geodnet
+  - ecomi
+  - four
+  - overtake
+  # 已關閉或轉型（YGG Play 2026/7 關閉、Portal 轉做 AI）
+  - yield-guild-games
+  - portal
+  # 高風險或玩法不明（WEMIX 遭韓國交易所下架、Zylo 含二元期權）
+  - wemix
+  - zylo-ecosystem
+  - unipoly
+  - superverse
+  - gala          # 目前可玩、且發 GALA 的遊戲不明確
+  # DeFi：已有代幣或交易所產品，不會再空投
+  - bittensor-dtao
+  - xrpl-dex
+  - usdd
+  - gtbtc
+  - plasma-one
+  - mezo-earn
+  - communityv3

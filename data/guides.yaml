@@ -1,0 +1,559 @@
+# 人工整理的「玩法說明 / 參與教學」（2026/11 研究整理）
+# 這裡的內容會覆蓋自動產生的步驟。key = 項目代號（網址 #後面那段）。
+# 欄位：summary 一句話介紹、gameplay 怎麼玩、earn 怎麼賺、platform 平台、cost 費用類型
+#       (free / gas_only / deposit / paid)、cost_note、difficulty 1-5、time 需要時間、
+#       steps 新手步驟、tips 小提示、warnings 注意事項、links 官方連結、
+#       backing 支撐等級 (top / notable / some)、backers 投資方
+# 遊戲規則常常改，updated 是整理日期；超過半年建議重新查證。
+
+axie-infinity:
+  updated: 2026-11-29
+  backing: top
+  backers: ["a16z", "Paradigm（開發商 Sky Mavis 的投資方）"]
+  summary: 最有名的區塊鏈遊戲：收集叫「Axie」的可愛小怪獸，組 3 隻隊伍用卡牌回合制對戰。
+  gameplay:
+    - 每隻 Axie 有 4 張技能卡，每回合用能量出牌攻擊、防禦或加成，把對手 3 隻 Axie 打倒就贏
+    - 「冒險模式」打電腦練功、拿經驗；「競技場」跟真人排位對戰
+    - "官方新作 MMO《Atia's Legacy》還在測試中，目前主力是《Axie Infinity: Origins》"
+  earn:
+    - 排位賽季結束時，排行榜前段的玩家可以分到 AXS 代幣
+    - 對戰和任務掉落的材料（符文、護符）可以做成 NFT 在官方市場賣
+    - 注意：免費送的新手 Axie 不能賣、賺不到多少；想認真賺需要先買 NFT Axie
+  platform: 電腦（Windows / Mac，透過 Mavis Hub）、手機（iOS / Android）
+  cost: free
+  cost_note: 可以完全免費開始（送 3 隻新手 Axie）；想用 NFT Axie 參與賺錢才需要花錢購買
+  difficulty: 2
+  time: 每天 20～60 分鐘（打排位、做每日任務）
+  steps:
+    - 到官網 https://axieinfinity.com 下載 Mavis Hub（電腦）或在手機商店搜尋「Axie Infinity Origins」
+    - 用 Email 註冊帳號，系統會送你 3 隻新手 Axie
+    - 先玩「冒險模式」把教學跑完，熟悉卡牌和能量規則
+    - 每天完成每日任務，等級夠了再去「競技場」打排位
+    - 想參與賺錢：建立 Ronin 錢包，到官方市場 https://app.axieinfinity.com/marketplace 買便宜的 NFT Axie 組隊
+    - 賽季結束後到遊戲內領取排名獎勵，AXS 可以轉到交易所賣出
+  tips: 新手先用免費 Axie 玩一兩週，確定喜歡再花錢；買 Axie 時參考社群推薦的熱門組合，不要只看便宜
+  links:
+    - {label: 官網, url: "https://axieinfinity.com"}
+    - {label: 官方市場, url: "https://app.axieinfinity.com/marketplace"}
+
+the-sandbox:
+  updated: 2026-11-29
+  backing: top
+  backers: ["Animoca Brands（母公司）", "SoftBank 軟銀"]
+  summary: 像「當個創世神 (Minecraft)」的方塊風元宇宙，裡面有很多品牌和創作者做的小遊戲，靠參加「賽季活動」賺 SAND。
+  gameplay:
+    - 用你的虛擬角色進入各種「體驗 (Experience)」：闖關、解謎、小遊戲、品牌活動
+    - 官方定期舉辦「賽季 (Season)」，完成指定體驗的任務可以累積 EP 經驗值、升級 Battle Pass
+    - 也可以用免費工具 VoxEdit / Game Maker 自己做道具或遊戲
+  earn:
+    - 賽季活動有 SAND 獎池（例如 2026 年第 7 季有 65 萬 SAND），完成任務、排名越前面分越多
+    - 自己做的道具 / 角色可以做成 NFT 在官方市場賣
+    - 部分活動只限持有特定 NFT 角色的人參加，請看每個活動的規則
+  platform: 電腦（瀏覽器可直接玩，也可下載 Windows / Mac 版）
+  cost: free
+  cost_note: 免費註冊、免費玩；買高級 Battle Pass 或特定 NFT 可以多分一些獎勵（選擇性）
+  difficulty: 2
+  time: 賽季期間每天 30 分鐘～1 小時
+  steps:
+    - 到官網 https://www.sandbox.game 註冊帳號（Email 或錢包登入）
+    - 打開「Events / Seasons」頁面，看現在有沒有進行中的賽季或活動
+    - 綁定你的 X 帳號（很多社群任務要用），每天回來做社群挑戰拿額外 EP
+    - 進入活動指定的「體驗」，照任務說明完成關卡
+    - 綁定加密錢包（MetaMask 等），才能領取 SAND 獎勵
+    - 賽季結束後依排名 / 完成度發放 SAND，可以轉到交易所賣出
+  tips: 沒有賽季活動的時候幾乎賺不到 SAND，可以先追蹤官方 X，等賽季開始再密集參與
+  links:
+    - {label: 官網, url: "https://www.sandbox.game"}
+    - {label: 活動說明, url: "https://docs.sandbox.game/en/players/seasons-and-events"}
+
+decentraland:
+  updated: 2026-11-29
+  summary: 3D 虛擬世界（元宇宙），可以免費逛街、參加演唱會和活動、玩小遊戲，偏社交娛樂，賺錢機會比較少。
+  gameplay:
+    - 用虛擬角色在地圖上自由走動，參加別人辦的派對、展覽、演唱會
+    - 有許多玩家做的小遊戲，部分活動會發免費的 NFT 服裝 (Wearables)
+  earn:
+    - 主要是參加活動領免費 NFT 服裝 / 道具，有些可以在市場賣
+    - 擁有土地 (LAND) 的人可以出租或辦活動，但土地很貴，不建議新手
+    - 坦白說：這款以社交為主，「邊玩邊賺」的收入通常很少
+  platform: 電腦（下載 Decentraland 桌面版，Windows / Mac）
+  cost: free
+  cost_note: 免費玩；買服裝、名字、土地才需要 MANA
+  difficulty: 1
+  time: 想玩再玩，沒有每日任務壓力
+  steps:
+    - 到官網 https://decentraland.org 下載桌面版並安裝
+    - 用 Email 或錢包登入，捏一個自己的角色
+    - 打開官方活動頁 https://decentraland.org/events 找現在正在辦的活動
+    - 傳送過去參加，部分活動結束會發免費 NFT 服裝到你的帳號
+  tips: 把它當成「認識加密社群的地方」比較適合，不要期待靠它賺錢
+  links:
+    - {label: 官網, url: "https://decentraland.org"}
+    - {label: 活動列表, url: "https://decentraland.org/events"}
+
+illuvium:
+  updated: 2026-11-29
+  backing: top
+  backers: ["Framework Ventures"]
+  summary: 高畫質的 3D 科幻遊戲，目前能玩的是「Illuvium Arena」自走棋對戰；開放世界的 Overworld 正在重做。
+  gameplay:
+    - Arena 是自走棋 (Auto-battler)：買英雄、擺陣型、合成升級，戰鬥自動進行，靠搭配和站位取勝
+    - 有排位、死鬥 (Deathmatch) 等模式，會定期改版平衡
+    - Overworld（探索、捕捉生物的開放世界）2026 年初下線重做，官方目標 2026 年 12 月以 MMO 形式回歸
+  earn:
+    - 賽季里程碑與排名可以累積積分，賽季結束時換成 ILV 代幣
+    - 持有 ILV 可以質押 (Staking) 賺收益（需要先買 ILV）
+  platform: 電腦（Windows，從 Epic Games Store 下載）
+  cost: free
+  cost_note: Arena 免費玩；質押 ILV 才需要投入資金
+  difficulty: 3
+  time: 每天 30 分鐘～1 小時打排位
+  steps:
+    - 安裝 Epic Games Store，搜尋「Illuvium」免費下載
+    - 用 Immutable Passport（Email / Google 登入）建立帳號
+    - 先打教學和練習模式，學會陣型和合成規則
+    - 開始打排位，留意賽季任務和里程碑
+    - 賽季結束到官網 https://illuvium.io 查看並領取 ILV 獎勵
+  tips: 自走棋需要一點策略，新手可以先看 YouTube 上的陣容教學
+  warnings:
+    - 遊戲多次延期、改版，Overworld 何時回歸以官方公告為準
+  links:
+    - {label: 官網, url: "https://illuvium.io"}
+
+big-time:
+  updated: 2026-11-29
+  summary: 多人動作 RPG：組隊穿越時空打副本、刷裝備，遊戲本身免費，打怪會掉落代幣和 NFT。
+  gameplay:
+    - 選職業（戰士、法師等），和最多 6 人組隊進入不同時代的地下城打怪、打王
+    - 打到的武器、防具可以升級、製作，也可以和其他玩家交易
+  earn:
+    - 在副本中有機會掉落 $BIGTIME 代幣和 NFT 外觀 / 裝備，可以在官方市場賣
+    - 擁有特定 NFT（例如沙漏 Hourglass）的玩家掉落機會較高（細節以官方說明為準）
+  platform: 電腦（Windows，官網或 Epic Games Store）
+  cost: free
+  cost_note: 免費下載、免費玩、官方強調不是「付費變強」；想提高收益才需要買 NFT
+  difficulty: 3
+  time: 每天 1 小時左右刷副本
+  steps:
+    - 到官網 https://bigtime.gg 或 Epic Games Store 搜尋「Big Time」下載
+    - 註冊帳號、選擇職業，完成新手教學
+    - 和其他玩家組隊進副本打怪，撿起掉落的裝備和代幣
+    - 綁定錢包後，可以把代幣 / NFT 拿到官方市場或交易所賣
+  tips: 遊戲還在搶先體驗 (Early Access) 階段，內容會持續更新
+  links:
+    - {label: 官網, url: "https://bigtime.gg"}
+
+catizen:
+  updated: 2026-11-29
+  backing: top
+  backers: ["Binance Labs（現 YZi Labs）"]
+  summary: 在 Telegram 裡就能玩的養貓小遊戲：把相同的貓合成更高級的貓，經營貓咪咖啡廳賺金幣。
+  gameplay:
+    - 把兩隻同等級的貓拖在一起合成更高級的貓，等級越高產出的金幣越多
+    - 用金幣買新貓、升級設施；離線時也會自動賺
+    - 另外有很多小遊戲和活動（Catizen 已變成 Telegram 遊戲中心）
+  earn:
+    - 做任務、參加活動、衝排行榜可以拿 CATI 代幣或空投資格
+    - 遊戲內可以用 Telegram Stars / TON 加購，但不是必要
+  platform: Telegram（手機或電腦版都可以）
+  cost: free
+  cost_note: 免費玩；加購道具是選擇性的
+  difficulty: 1
+  time: 每天打開幾次，每次 3～5 分鐘
+  steps:
+    - 在 Telegram 打開官方機器人 https://t.me/catizenbot（注意帳號名稱，小心假冒）
+    - 按「Play」開始遊戲，把一樣的貓拖在一起合成
+    - 用賺到的金幣購買新貓、升級咖啡廳
+    - 每天完成「任務 (Tasks)」和簽到，參加限時活動
+    - 綁定 TON 錢包（例如 Telegram 內建 Wallet 或 Tonkeeper），才能領代幣獎勵
+  tips: 這類遊戲收益不高，適合當作零碎時間的小額收入
+  links:
+    - {label: 官方 Telegram 遊戲, url: "https://t.me/catizenbot"}
+
+notcoin:
+  updated: 2026-11-29
+  summary: 曾經爆紅的 Telegram「點擊挖礦」遊戲，2024 年已經發幣；現在主要是做任務、參加社群活動。
+  gameplay:
+    - 早期玩法是一直點畫面上的硬幣賺幣，發幣後這個大型挖礦活動已經結束
+    - 現在 bot 裡主要是「任務 / Explore」：加入頻道、試用新應用程式來拿獎勵
+  earn:
+    - 完成任務可以拿少量 NOT 或其他項目的獎勵，可提領到 TON 錢包
+    - 坦白說：現在能賺的不多，比較適合順手做任務
+  platform: Telegram
+  cost: free
+  cost_note: 免費
+  difficulty: 1
+  time: 每次 5 分鐘左右
+  steps:
+    - 在 Telegram 打開官方機器人 https://t.me/notcoin_bot
+    - 看看「任務 / Explore」有沒有新任務，照說明完成
+    - 綁定 TON 錢包，把拿到的 NOT 提領出來
+  tips: 任務常常要你加入別的頻道或試用別的 App，請只點信得過的，不要輸入助記詞
+  links:
+    - {label: 官方 Telegram, url: "https://t.me/notcoin_bot"}
+
+loaded-lions:
+  updated: 2026-11-29
+  backing: top
+  backers: ["Crypto.com（官方推出）"]
+  summary: Crypto.com 推出的放置經營遊戲「Mane City」：在土地上蓋商店、經營事業、衝金幣排行榜。
+  gameplay:
+    - 一開始會拿到一塊土地和起始資金，在上面蓋各種商店、事業
+    - 事業會持續產出金幣 (Gold)，升級建築、裝飾你的獅子豪宅
+    - 有賽季排行榜，比誰的金幣產量高
+  earn:
+    - 賽季排名可以拿獎勵和兌換券 (Voucher)，兌換券可以換成鏈上代幣
+    - 可以在市場上賣遊戲道具
+    - 在 Crypto.com App 質押 LION 代幣也能拿獎勵（需要先買 LION）
+  platform: 瀏覽器、手機（iOS / Android）
+  cost: free
+  cost_note: 不用 NFT 也能免費玩；質押 LION 才需要投入資金
+  difficulty: 1
+  time: 每天幾分鐘收金幣、升級
+  steps:
+    - 到官網 https://loadedlions.com 找「Mane City」遊戲入口，或在手機商店下載
+    - 用 Google 或 Apple 帳號登入
+    - 在送你的土地上蓋第一間商店，照新手教學升級
+    - 每天回來收金幣、擴建，留意賽季排行榜
+    - 賽季結束領取排名獎勵與兌換券
+  tips: 放置遊戲重點是「每天記得上線」，早期多蓋高產出建築
+  links:
+    - {label: 官網, url: "https://loadedlions.com"}
+
+capybobo:
+  updated: 2026-11-29
+  backing: notable
+  backers: ["Pluto Vision Labs（領投 800 萬美元）"]
+  summary: Telegram 上的放置 RPG：養水豚角色、闖地下城關卡、做任務拿獎勵。
+  gameplay:
+    - 培養可愛的水豚角色，讓牠們自動戰鬥、推進地下城關卡
+    - 完成每日任務、參加季節活動拿資源和獎勵
+  earn:
+    - 任務和活動可以拿 PYBOBO 代幣等獎勵（代幣在 Solana / TON / Kaia 上）
+    - 遊戲評測建議把代幣當「額外小獎勵」，不要當成主要收入
+  platform: Telegram
+  cost: free
+  cost_note: 免費開始，不用先花錢
+  difficulty: 1
+  time: 每天幾分鐘
+  steps:
+    - 到官網 https://capybobo.io 點官方連結，在 Telegram 打開遊戲
+    - 跟著新手教學養第一隻水豚、打第一個關卡
+    - 每天完成任務、收取離線獎勵
+    - 綁定錢包，參加活動領取代幣獎勵
+  tips: 2025 年獲得 800 萬美元融資，但玩法偏簡單，適合休閒玩
+  links:
+    - {label: 官網, url: "https://capybobo.io"}
+
+aria-ai:
+  updated: 2026-11-29
+  summary: 日系動漫風的手機動作 RPG，加入 AI 遊戲主持人，另外有 Telegram 小遊戲。
+  gameplay:
+    - 第三人稱動作 RPG，在開放世界探索、戰鬥、過生活模擬劇情
+    - 用轉蛋 (Gacha) 抽角色和道具（花鑽石 Diamonds）
+    - AI 會依玩家行為調整事件和難度
+  earn:
+    - 賽季排行榜前段玩家可以拿遊戲道具或代幣空投
+    - Telegram 小遊戲也有活動獎勵
+  platform: 手機（iOS / Android）、Telegram 小遊戲
+  cost: free
+  cost_note: 可免費玩；轉蛋儲值是選擇性的（小心花太多）
+  difficulty: 2
+  time: 每天 30 分鐘左右
+  steps:
+    - 到官網 https://playariagame.com 找手機版下載連結或 Telegram 小遊戲入口
+    - 註冊帳號，完成新手教學
+    - 每天做任務、參加賽季活動衝排行榜
+    - 綁定錢包，賽季結束領取獎勵
+  warnings:
+    - 這款資料較少，目前營運狀況請先看官方 X / Telegram 是否還在更新
+  links:
+    - {label: 官網, url: "https://playariagame.com"}
+
+fren-pet:
+  updated: 2026-11-29
+  summary: 在 Base 鏈上養電子寵物：每天餵食、訓練、和別人的寵物對戰，有機會分到 ETH。
+  gameplay:
+    - 領養一隻寵物，每天餵食、照顧，讓牠保持健康
+    - 訓練攻擊 / 防禦能力，每 30 分鐘可以挑戰其他玩家的寵物搶積分
+    - 每天可以轉一次轉盤拿積分，還有骰子等小遊戲
+  earn:
+    - 根據遊戲表現，可以分到 ETH 獎勵（來自 FP 代幣交易稅的一部分）
+    - FP 是遊戲代幣，價值沒有保證
+  platform: 手機或電腦瀏覽器（網頁版，可加到手機主畫面）
+  cost: gas_only
+  cost_note: 用 Email / X / Apple 登入會自動建立錢包，每天免費 10 次操作；玩更多約需每月 2 美元的 ETH 手續費
+  difficulty: 2
+  time: 每天數次，每次幾分鐘
+  steps:
+    - 打開官網 https://frenpet.xyz ，用 Email、X 或 Apple 帳號登入（會自動幫你建錢包）
+    - 領養第一隻寵物，先餵食
+    - 每天轉轉盤、訓練寵物
+    - 等寵物夠強，開始挑戰別人的寵物賺積分
+    - 想玩更多次，可以存少量 Base 鏈上的 ETH 當手續費
+  warnings:
+    - 這款 2023～2024 年最熱門，規則可能已調整，請以官方文件為準
+  links:
+    - {label: 官網, url: "https://frenpet.xyz"}
+
+nexpace:
+  updated: 2026-11-29
+  backing: top
+  backers: ["Nexon（楓之谷開發商，大型上市遊戲公司）"]
+  summary: 「楓之谷」官方推出的區塊鏈版本 MapleStory N：一樣打怪練功，打到的裝備可以變成 NFT 賣錢。
+  gameplay:
+    - 經典楓之谷玩法：創角色、打怪、解任務、打 Boss、練等級
+    - 遊戲貨幣 NESO 可以靠打怪、任務、Boss 取得
+    - 裝備、角色可以做成 NFT，和其他玩家交易
+  earn:
+    - 打怪賺 NESO，NESO 和 NXPC 代幣之間有兌換機制
+    - 打到的稀有裝備做成 NFT 在官方市場賣
+  platform: 電腦（Windows）
+  cost: free
+  cost_note: 免費建角色、免費玩，不需要先有加密貨幣
+  difficulty: 2
+  time: 跟一般 MMORPG 一樣，越肝越多
+  steps:
+    - 到官網 https://msu.io 下載 MapleStory N
+    - 註冊帳號並建立角色，玩法和楓之谷一樣
+    - 打怪、解任務、打 Boss，累積 NESO 和裝備
+    - 想變現：綁定錢包，把裝備做成 NFT 在官方市場賣，或把 NESO 換成 NXPC
+  warnings:
+    - 有報導指出 2026 年 9 月官方曾暫停主要市場的 NXPC 交易，變現前請先確認官方公告
+    - 部分國家 / 地區可能無法遊玩
+  links:
+    - {label: 官網, url: "https://msu.io"}
+
+audiera:
+  updated: 2026-11-29
+  summary: 經典跳舞遊戲「勁舞團 (Audition)」的區塊鏈新版：跟著節奏按鍵跳舞對戰。
+  gameplay:
+    - 手機版：跟著音樂節奏按方向鍵，和其他玩家跳舞對戰
+    - Telegram 小遊戲：快速的點擊小遊戲
+    - 也支援藍牙跳舞墊，真的動起來跳也能拿獎勵
+  earn:
+    - 遊戲會累積點擊 / 步數點數 (Tap Credits、Step Credits)，之後可以換成 BEAT 代幣
+    - 質押 BEAT 可以投票選歌並拿獎勵
+  platform: 手機（iOS / Android）、Telegram、藍牙跳舞墊
+  cost: free
+  cost_note: 免費玩；買造型道具、質押才需要 BEAT
+  difficulty: 2
+  time: 每天 15～30 分鐘
+  steps:
+    - 到官網 https://audiera.fi 找手機版下載或 Telegram 小遊戲連結
+    - 註冊帳號，先玩練習模式熟悉節奏
+    - 每天跳舞累積點數，參加對戰和活動
+    - 綁定錢包，把點數兌換成 BEAT
+  warnings:
+    - 這類邊玩邊賺遊戲在獎勵減少後人氣常會下滑，代幣也有解鎖賣壓
+  links:
+    - {label: 官網, url: "https://audiera.fi"}
+
+gmt:
+  updated: 2026-11-29
+  backing: top
+  backers: ["Binance Labs（現 YZi Labs）", "Sequoia 紅杉中國"]
+  summary: STEPN「邊走邊賺」：穿上 NFT 運動鞋出門走路或跑步，就能賺代幣。
+  gameplay:
+    - 在 App 裡裝備 NFT 運動鞋，到戶外走路 / 慢跑，手機 GPS 記錄你的移動
+    - 每天的能量有上限（1 點能量約 5 分鐘），能量用完就賺不到
+    - 鞋子會磨損，需要花代幣修理
+  earn:
+    - 移動時賺 GST 代幣；鞋子升到 30 級後才開始賺 GMT
+    - GMT 的產出在 2026 年 1 月已經減半
+  platform: 手機（iOS / Android）
+  cost: paid
+  cost_note: 必須先買 NFT 運動鞋才能賺（價格隨市場波動，可能數十到數百美元），還有修鞋等維護費
+  difficulty: 2
+  time: 每天 5～30 分鐘出門走路 / 跑步（看能量多少）
+  steps:
+    - 在手機商店下載「STEPN」，用 Email 註冊並啟用帳號
+    - 在 App 內建立錢包，存入少量加密貨幣
+    - 在 App 市場買一雙最便宜的 NFT 運動鞋（先買便宜的試試）
+    - 每天到戶外走路或跑步，用完當天能量
+    - 把賺到的 GST 拿去修鞋、升級，或換成其他幣
+  warnings:
+    - 需要先花錢買鞋，代幣價格下跌時可能回不了本
+    - 用 GPS 作弊會被封號
+  links:
+    - {label: 官網, url: "https://stepn.com"}
+
+moca:
+  updated: 2026-11-29
+  backing: top
+  backers: ["Animoca Brands（母公司）"]
+  summary: Animoca Brands（大型遊戲投資公司）旗下的身分 / 積分平台：建立 Moca ID，做各合作遊戲的任務累積積分。
+  gameplay:
+    - 不是單一遊戲，而是 Animoca 生態的「通行證」：用 Moca ID 參加旗下和合作項目的任務
+    - 完成任務累積積分 (Realm Points)，提升身分等級
+  earn:
+    - 積分高的人在代幣活動（MocaDrop 等）有優先資格或額外獎勵
+    - 質押 MOCA 代幣或 Moca NFT 可以產生「質押力」，用來參加 MocaDrop 拿其他新項目的代幣
+  platform: 網頁、手機瀏覽器
+  cost: free
+  cost_note: 做任務免費；質押 MOCA 參加 MocaDrop 才需要投入資金
+  difficulty: 2
+  time: 每週幾次、每次 10～20 分鐘
+  steps:
+    - 到官網 https://www.moca.network 建立 Moca ID（可用 Google / Email）
+    - 到任務頁面完成合作項目的任務，累積積分
+    - 關注 MocaDrop 活動公告，有興趣再質押 MOCA 參加
+  warnings:
+    - 舊的空投規則（例如積分門檻）不一定適用，請以最新公告為準
+  links:
+    - {label: 官網, url: "https://www.moca.network"}
+
+immutable:
+  updated: 2026-11-29
+  backing: top
+  backers: ["Temasek 淡馬錫", "Coinbase Ventures"]
+  summary: 大型遊戲區塊鏈 Immutable 的任務平台「Immutable Play」：玩合作遊戲做任務賺寶石，用寶石抽每週獎品。
+  gameplay:
+    - 在 Immutable Play 上有很多合作遊戲（例如 Guild of Guardians、Gods Unchained 等）
+    - 每個遊戲有自己的任務（登入、過關、達成成就），完成可拿寶石 (Gems)
+  earn:
+    - 寶石可以換鑰匙 / 轉獎品轉盤，參加每週抽獎（獎品包含代幣、NFT）
+    - 特定遊戲的任務活動常有數百顆寶石的額外獎勵
+  platform: 網頁 + 各遊戲（電腦 / 手機）
+  cost: free
+  cost_note: 免費
+  difficulty: 1
+  time: 每天 10～30 分鐘
+  steps:
+    - 到 https://play.immutable.com 用 Immutable Passport 登入（Email / Google）
+    - 每天先領取免費寶石（如果有）
+    - 挑一款有任務的遊戲下載來玩，完成任務拿寶石
+    - 用寶石換鑰匙或轉轉盤，參加每週抽獎
+  warnings:
+    - 獎勵規則常改（例如每日寶石已改成浮動獎勵），以平台最新說明為準
+  links:
+    - {label: Immutable Play, url: "https://play.immutable.com"}
+
+carv:
+  updated: 2026-11-29
+  backing: notable
+  backers: ["Tribe Capital", "IOSG Ventures"]
+  summary: 遊戲數據平台 CARV 的「CARV Play」：在上面玩遊戲、做每週任務累積經驗，換 CARV 代幣。
+  gameplay:
+    - CARV Play 是遊戲入口網站 / App，收錄數百款遊戲
+    - 參加「Infinite Play」活動：玩你喜歡的遊戲、完成每週任務拿經驗值 (EXP)
+  earn:
+    - 依你的經驗值佔所有人的比例，分配 CARV 代幣
+    - 質押 CARV 可以換成 veCARV（不可轉讓，用於治理和其他獎勵）
+  platform: 網頁、手機 App
+  cost: free
+  cost_note: 玩遊戲、做任務免費；質押才需要 CARV
+  difficulty: 2
+  time: 每週幾次
+  steps:
+    - 到官網 https://carv.io 進入 CARV Play，用錢包或社群帳號註冊
+    - 找到「Infinite Play」活動，挑你喜歡的遊戲
+    - 每週完成指定任務累積經驗值
+    - 活動結算後領取 CARV 獎勵
+  warnings:
+    - 部分國家 / 地區不能參加獎勵活動
+    - 2026 年 10 月有大量代幣解鎖，價格可能波動
+  links:
+    - {label: 官網, url: "https://carv.io"}
+
+deapcoin:
+  updated: 2026-11-29
+  summary: 日本 / 新加坡公司 DEA 的遊戲平台「PlayMining」：玩平台上的小遊戲賺 DEAPcoin (DEP)。
+  gameplay:
+    - 平台上有多款網頁遊戲，主力是《JobTribes》：用「職業」主題的卡牌對戰
+    - 另有《Lucky Farmer》、《PicTrée》等（各遊戲是否仍營運請看平台）
+  earn:
+    - 遊戲依賽季分數發放 DEP 代幣
+    - 遊戲內的 NFT 卡牌 / 道具可以在 PlayMining 市場賣
+  platform: 瀏覽器（電腦 / 手機）
+  cost: free
+  cost_note: 多數遊戲可免費玩；有 NFT 卡牌的玩家收益較高
+  difficulty: 2
+  time: 每天 15～30 分鐘
+  steps:
+    - 到 https://playmining.com 註冊 PlayMining 帳號
+    - 在遊戲列表選《JobTribes》等遊戲開始玩
+    - 每個賽季衝分數，賽季結束依排名拿 DEP
+    - 想變現：綁定錢包，把 DEP 提領到交易所
+  warnings:
+    - 部分舊遊戲可能已停止更新，玩之前先看是否還有賽季活動
+  links:
+    - {label: PlayMining, url: "https://playmining.com"}
+
+# ── DeFi 項目 ────────────────────────────────────────────
+
+symbiotic:
+  updated: 2026-11-29
+  backing: top
+  backers: ["Paradigm", "cyber.Fund"]
+  summary: 以太坊上的「再質押」協議：把 ETH 等資產存進去幫其他網路提供安全性，累積積分，可能未來發幣空投。
+  gameplay:
+    - 你存入資產（例如 wstETH 等質押型 ETH）到 Symbiotic 金庫
+    - 這些資產會被用來保護其他區塊鏈服務，你因此累積積分 (Points) 和合作項目獎勵
+  earn:
+    - 累積 Symbiotic 積分，若未來發幣可能依積分空投（官方尚未確認）
+    - 部分金庫還有合作項目的額外代幣獎勵
+  cost: deposit
+  cost_note: 需要存入 ETH 類資產，存越多、越久積分越多
+  difficulty: 3
+  time: 存入後放著即可，偶爾查看
+  steps:
+    - 準備 MetaMask / Rabby 錢包和 ETH（或 wstETH 等質押型 ETH）
+    - 打開 https://app.symbiotic.fi 連接錢包
+    - 選一個有積分加成、而且你信任的金庫存入資產
+    - 也可以透過 Pendle、ether.fi 等合作協議間接參與，同時拿多方積分
+    - 定期到官方 Dune 看板或 App 查看積分
+  warnings:
+    - 已經累積積分兩年多仍沒發幣，空投不保證
+    - 再質押有「罰沒 (Slashing)」風險，可能損失部分本金
+  links:
+    - {label: App, url: "https://app.symbiotic.fi"}
+
+saturn:
+  updated: 2026-11-29
+  backing: top
+  backers: ["YZi Labs（前 Binance Labs）", "Sora Ventures"]
+  summary: 生息穩定幣協議：把 USDC 換成 USDat（再質押成 sUSDat）賺利息，同時累積 Gravity 積分。
+  gameplay:
+    - USDat 是以美國國債代幣為擔保的穩定幣；質押成 sUSDat 後，收益來自 Strategy 公司的 STRC 數位信貸，目標年化 11% 以上
+    - 持有 / 使用 USDat、sUSDat 會累積 Gravity Points 積分
+  earn:
+    - 利息收益（以實際為準，曾出現 7.8% 等較低數字）
+    - 積分在 Curve、Pendle 等指定地方使用時有 7～20 倍加成
+  cost: deposit
+  cost_note: 需要存入穩定幣（USDC）
+  difficulty: 3
+  time: 存入後放著即可
+  steps:
+    - 準備以太坊錢包和 USDC
+    - 打開 https://app.saturn.credit 連接錢包，把 USDC 換成 USDat
+    - 想要收益：把 USDat 質押成 sUSDat
+    - 想多拿積分：到 Curve 提供 USDat/USDC 流動性或使用 Pendle 市場（風險較高）
+    - 在 App 的 Portfolio 頁面查看積分
+  warnings:
+    - 積分官方說「沒有金錢價值」，規則隨時可能改
+    - sUSDat 收益來自股票型信貸產品，不是零風險
+  links:
+    - {label: App, url: "https://app.saturn.credit"}
+
+doppler:
+  updated: 2026-11-29
+  summary: XRP 收益平台：把 XRP 存進金庫，由專業交易策略幫你賺利息，並累積 Doppler 積分。
+  gameplay:
+    - 存入 XRP 到 Doppler 金庫，資產交給合格託管機構，用套利等交易策略賺收益
+  earn:
+    - XRP 計價的利息收益（不是保證收益）
+    - Doppler Points 積分，未來可能有獎勵
+  cost: deposit
+  cost_note: 需要存入 XRP；贖回通常要等約 7～8 天
+  difficulty: 2
+  time: 存入後放著即可
+  steps:
+    - 準備支援 XRP Ledger 的錢包（例如 Xaman）和 XRP
+    - 打開 https://app.doppler.finance 連接錢包
+    - 選擇 XRP 金庫存入
+    - 定期查看收益和積分
+  warnings:
+    - 屬於「中心化 + 去中心化」混合模式，有託管機構和交易策略風險
+  links:
+    - {label: App, url: "https://app.doppler.finance"}

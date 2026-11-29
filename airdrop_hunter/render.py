@@ -1,7 +1,10 @@
 """輸出：docs/data.json（網頁資料）、docs/index.html（網頁）、docs/AIRDROPS.md（GitHub 上直接看的清單）。"""
 from __future__ import annotations
 
+import functools
 import json
+
+import yaml
 from datetime import timedelta
 import shutil
 from pathlib import Path
@@ -49,6 +52,52 @@ def _main_link(raw: dict, analysis: dict) -> str | None:
     return next((u for l in analysis.get("official_links", []) if (u := safe_url(l.get("url")))), None)
 
 
+GUIDES_PATH = ROOT / "data" / "guides.yaml"
+_guides: dict | None = None
+
+
+def guides() -> dict:
+    """人工整理的玩法 / 教學（data/guides.yaml）。"""
+    global _guides
+    if _guides is None:
+        try:
+            _guides = yaml.safe_load(GUIDES_PATH.read_text(encoding="utf-8")) or {}
+        except (OSError, yaml.YAMLError):
+            _guides = {}
+    return _guides
+
+
+def apply_guide(out: dict, g: dict) -> None:
+    """用人工整理的內容覆蓋自動分析（步驟、費用、難度、玩法…）。"""
+    for k in ("summary", "steps", "tips", "cost_note"):
+        if g.get(k):
+            out[k] = g[k]
+    if g.get("cost") in COST_ZH:
+        out["cost_type"], out["cost_zh"] = g["cost"], COST_ZH[g["cost"]]
+    if g.get("difficulty") in DIFF_ZH:
+        out["difficulty"], out["difficulty_zh"] = g["difficulty"], DIFF_ZH[g["difficulty"]]
+    if g.get("time"):
+        out["time_commitment"] = g["time"]
+    out["gameplay"] = g.get("gameplay") or []
+    out["earn"] = g.get("earn") or []
+    out["platform"] = g.get("platform") or ""
+    out["risks"] = list(dict.fromkeys((g.get("warnings") or []) + out["risks"]))
+    seen = {l["url"] for l in out["links"]}
+    extra = [{"label": l["label"], "url": u} for l in g.get("links") or []
+             if (u := safe_url(l.get("url"))) and u not in seen]
+    out["links"] = extra + out["links"]
+    if extra and not out["main_link"]:
+        out["main_link"] = extra[0]["url"]
+    if g.get("backing") in LEVEL_ZH:
+        out["backing_level"], out["backing_zh"] = g["backing"], LEVEL_ZH[g["backing"]]
+        mine = g.get("backers") or []
+        low = " ".join(mine).lower()
+        out["backers"] = mine + [b for b in out["backers"] if b.lower() not in low]   # 去掉大小寫不同的重複
+        if out["backing_note"] == "未找到公開的投資方資料。":
+            out["backing_note"] = ""
+    out["guide_updated"] = str(g.get("updated") or "")
+
+
 def deadline_info(raw_deadline: str | None, now=None) -> dict:
     """把 'TBA'、'2026-11-11T00:00:00+00:00' 之類的截止時間轉成中文與剩餘天數。"""
     now = now or now_utc()
@@ -85,15 +134,22 @@ def recommend_score(p: dict) -> int:
         s += 4                                        # 快截止了，提醒一下
     if not p["steps"]:
         s -= 10
+    if p.get("guide_updated"):
+        s += 5                                        # 有人工整理的完整教學
     return max(1, min(100, round(s)))
 
 
 def public_project(rec: dict) -> dict:
     out = _public_project(rec)
+    a = rec.get("analysis") or {}
+    out.update(gameplay=a.get("gameplay") or [], earn=a.get("how_to_earn") or [], platform=a.get("platform") or "",
+               guide_updated="")
+    if g := guides().get(rec["key"]):
+        apply_guide(out, g)
     # 詞彙表修正（連線你的錢包 → 連接錢包…），舊資料不用重新翻譯也能立即改善
     for k in ("summary", "reward", "distribution", "cost_note", "backing_note", "tips", "time_commitment"):
         out[k] = polish(out[k] or "")
-    for k in ("steps", "notes", "risks"):
+    for k in ("steps", "notes", "risks", "gameplay", "earn"):
         out[k] = [polish(x) for x in out[k]]
     out["recommend"] = recommend_score(out)
     return out
@@ -169,8 +225,22 @@ def public_post(p: dict) -> dict:
     }
 
 
+@functools.lru_cache(maxsize=1)
+def _exclusions() -> tuple[set, set]:
+    try:
+        cfg = yaml.safe_load((ROOT / "config" / "sources.yaml").read_text(encoding="utf-8")) or {}
+    except (OSError, yaml.YAMLError):
+        cfg = {}
+    return set(cfg.get("exclude_projects") or []), set((cfg.get("defillama") or {}).get("exclude_categories") or [])
+
+
+def _excluded(rec: dict) -> bool:
+    keys, cats = _exclusions()
+    return rec["key"] in keys or rec["raw"].get("extra", {}).get("category") in cats
+
+
 def build_public(store: Store) -> dict:
-    projects = [public_project(r) for r in store.projects.values() if "raw" in r]
+    projects = [public_project(r) for r in store.projects.values() if "raw" in r and not _excluded(r)]
     projects.sort(key=lambda p: (p["status"] == "ended", -p["recommend"], -p["score"]))
     posts = [public_post(p) for p in store.posts.values() if p.get("relevant", True)]
     posts.sort(key=lambda p: p["published"] or "", reverse=True)

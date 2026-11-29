@@ -223,3 +223,15 @@ def test_deadline_info_and_recommend():
     bad = render.recommend_score({**base, "backing_level": "none_known", "confirmed": "speculative", "cost_type": "deposit",
                                   "difficulty": 5, "risk_level": "high"})
     assert good > 70 and bad < 10 and render.recommend_score({**base, "status": "ended"}) == 0
+
+
+def test_guides_file_is_valid():
+    import yaml
+    from pathlib import Path
+    g = yaml.safe_load((Path(__file__).resolve().parents[1] / "data" / "guides.yaml").read_text(encoding="utf-8"))
+    for key, v in g.items():
+        assert v.get("summary") and len(v.get("steps", [])) >= 3, key
+        for f in ("gameplay", "earn", "steps", "warnings"):
+            assert all(isinstance(x, str) for x in v.get(f, [])), (key, f)   # 避免 YAML 把「a: b」當成字典
+        assert v.get("cost") in (None, "free", "gas_only", "deposit", "paid", "unknown"), key
+        assert all(l["url"].startswith("https://") for l in v.get("links", [])), key

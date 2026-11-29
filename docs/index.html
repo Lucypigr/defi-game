@@ -84,6 +84,8 @@ ol.steps li::before{content:counter(s);width:24px;height:24px;border-radius:50%;
 .card ol.steps li span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .more-steps{color:var(--muted);font-size:13px;margin:6px 0 0 34px}
 .nosteps{color:var(--muted);font-size:14px;margin:0}
+.playline{margin:0;font-size:14px;background:var(--accent-soft);border-radius:10px;padding:8px 10px;line-height:1.55}
+.playline b{color:var(--accent)}
 .actions{display:flex;gap:8px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:10px;padding:9px 14px;font-weight:700;font-size:15px;text-decoration:none;cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);flex:1}
@@ -174,6 +176,7 @@ footer{color:var(--muted);font-size:12.5px;padding:30px 0 40px}
       <button class="qchip" data-q="confirmed" aria-pressed="false">✅ 官方已確認</button>
       <button class="qchip" data-q="claimable" aria-pressed="false">🎁 現在可領取</button>
       <button class="qchip" data-q="upcoming" aria-pressed="false">⏳ 即將 / 潛在</button>
+      <button class="qchip" data-q="guide" aria-pressed="false">✍️ 有完整攻略</button>
       <button class="qchip" data-q="new" aria-pressed="false">🆕 最近 3 天新增</button>
     </div>
     <div class="row">
@@ -318,6 +321,7 @@ footer{color:var(--muted);font-size:12.5px;padding:30px 0 40px}
       el("span", { class: "badge " + tone.status(p.status), text: p.status_zh }),
       p.confirmed === "confirmed" ? el("span", { class: "badge good", text: "✅ 官方已確認" }) : null,
       isNew(p) ? el("span", { class: "badge bad", text: "🆕 新" }) : null,
+      p.guide_updated ? el("span", { class: "badge info", title: `人工研究整理（${p.guide_updated}）`, text: "✍️ 完整攻略" }) : null,
       p.days_left != null && p.days_left >= 0 && p.days_left <= 14 ? el("span", { class: "badge warn", text: p.days_left < 1 ? "⏰ 今天截止" : `⏰ 剩 ${p.days_left} 天` }) : null,
     ];
   }
@@ -344,6 +348,7 @@ footer{color:var(--muted);font-size:12.5px;padding:30px 0 40px}
         star),
       progressBar(p),
       p.summary ? el("p", { class: "summary", text: p.summary }) : null,
+      p.gameplay && p.gameplay.length ? el("p", { class: "playline" }, el("b", { text: p.kind === "p2e" ? "🎮 怎麼玩：" : "⚙️ 怎麼運作：" }), p.gameplay[0]) : null,
       tiles(p),
       el("div", { class: "howto" },
         el("p", { class: "howto-title", text: "📋 如何進行" }),
@@ -373,6 +378,9 @@ footer{color:var(--muted);font-size:12.5px;padding:30px 0 40px}
           p.recommend ? el("span", { class: "rec " + recClass(p.recommend) }, "👍 推薦指數 ", el("b", { text: p.recommend }), el("span", { class: "meta", text: reasons(p) ? "　" + reasons(p) : "" })) : el("span"),
           el("button", { class: "star", id: "detailStar", type: "button", "aria-pressed": String(isTracked(p)), onclick: e => { toggleTrack(p); e.currentTarget.setAttribute("aria-pressed", String(isTracked(p))); e.currentTarget.textContent = isTracked(p) ? "★ 追蹤中" : "☆ 加入追蹤"; render(); } }, isTracked(p) ? "★ 追蹤中" : "☆ 加入追蹤")),
         p.summary ? box("📝 項目介紹", el("p", { text: p.summary })) : null,
+        box(p.kind === "p2e" ? "🎮 這個遊戲怎麼玩" : "⚙️ 這個項目怎麼運作", list(p.gameplay),
+          p.platform ? el("p", { class: "meta", style: "margin-top:8px", text: "📱 平台：" + p.platform }) : null),
+        box("💰 怎麼賺錢", list(p.earn)),
         tiles(p),
         p.main_link ? el("div", { class: "actions" }, link(p.main_link, "🚀 前往參與（官方網站）", "btn primary")) : null,
         box("📋 如何進行（做完一步就打勾，進度會自動儲存）", p.steps.length
@@ -403,6 +411,7 @@ footer{color:var(--muted);font-size:12.5px;padding:30px 0 40px}
             el("dt", { text: "費用" }), el("dd", { text: `${p.cost_zh}${p.cost_note ? "：" + p.cost_note : ""}` }),
             el("dt", { text: "難度" }), el("dd", {}, el("span", { class: "stars", text: stars(p.difficulty) }), ` ${p.difficulty_zh}${p.difficulty_note ? "（" + p.difficulty_note + "）" : ""}`),
             p.time_commitment ? [el("dt", { text: "需要時間" }), el("dd", { text: p.time_commitment })] : null,
+            p.platform ? [el("dt", { text: "平台" }), el("dd", { text: p.platform })] : null,
             p.requirements.length ? [el("dt", { text: "需要準備" }), el("dd", { text: p.requirements.join("、") })] : null,
             p.chains.length ? [el("dt", { text: "鏈 / 生態" }), el("dd", { text: p.chains.slice(0, 6).join("、") })] : null)),
         box("🏦 背後支撐",
@@ -417,7 +426,7 @@ footer{color:var(--muted);font-size:12.5px;padding:30px 0 40px}
         box("🔗 官方連結", p.links.length ? el("div", { class: "linkbtns" }, p.links.map(l => link(l.url, l.label, "btn"))) : el("p", { text: "暫無" })),
         related.length ? box("📰 相關情報", el("ul", {}, related.slice(0, 6).map(r => el("li", {}, link(r.url, r.title || r.summary.slice(0, 50)) || r.title, el("span", { class: "meta", text: ` · ${r.channel} · ${fmtDate(r.published)}` }))))) : null,
         box("📚 資料來源", el("div", { class: "chips" }, p.sources.map(s => link(s.url, s.name, "badge") || el("span", { class: "badge", text: s.name }))),
-          el("p", { class: "meta", style: "margin-top:8px", text: `${p.analysis_by === "ai" ? "由 AI 分析整理" : "自動整理（機器翻譯，僅供參考）"} · 首次發現 ${fmtTime(p.first_seen)} · 最後確認 ${fmtTime(p.last_seen)}` }))));
+          el("p", { class: "meta", style: "margin-top:8px", text: `${p.guide_updated ? "✍️ 玩法與步驟為人工研究整理（" + p.guide_updated + "），遊戲規則可能變動" : p.analysis_by === "ai" ? "由 AI 分析整理" : "自動整理（機器翻譯，僅供參考）"} · 首次發現 ${fmtTime(p.first_seen)} · 最後確認 ${fmtTime(p.last_seen)}` }))));
     const dlg = $("#detail");
     if (!dlg.open) dlg.showModal();
     sheet.querySelector(".sheet-body").scrollTop = 0;
@@ -436,6 +445,7 @@ footer{color:var(--muted);font-size:12.5px;padding:30px 0 40px}
     claimable: p => p.status === "claimable",
     upcoming: p => p.status === "upcoming" || p.status === "potential",
     new: p => isNew(p),
+    guide: p => !!p.guide_updated,
   };
   function renderProjects() {
     const q = $("#q").value.trim().toLowerCase();

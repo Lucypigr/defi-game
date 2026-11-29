@@ -41,6 +41,12 @@ Each step starts with a verb and says exactly where to go (include the official 
 what to click or do. Never leave steps empty: if the raw data has no guide, write practical steps from \
 the project type and official links (`template_steps` is a starting point you should improve).
 - notes: short extra details worth knowing (points rules, boosts, minimums, eligibility, dates).
+- gameplay: explain how the game or protocol actually works, as if to someone who has never seen it — \
+the core loop, modes, what the player does. Do the research for the reader (use web search); never \
+tell them to "go learn the gameplay on the website".
+- how_to_earn: exactly where rewards come from (leaderboards, drops, points → token, NFT sales, \
+staking) and what is needed to earn (free vs. NFT purchase).
+- platform: where it runs (PC / mobile / browser / Telegram …).
 - status / confirmed: "confirmed" only if the team officially announced a token or airdrop.
 - risk_level and risks: point out unconfirmed airdrops, capital at risk, sybil filters, KYC, and any \
 scam signals (asks for seed phrase/private key, upfront payment, fake claim sites, guaranteed returns). \
