@@ -1,6 +1,6 @@
 # 空投 / P2E 項目清單
 
-最後更新：2026-11-30T00:18:32+00:00（自動產生，請勿手動修改）
+最後更新：2026-11-30T13:44:18+00:00（自動產生，請勿手動修改）
 
 > ⚠️ 本清單由程式自動整理，不構成投資建議。任何要求你提供助記詞 / 私鑰的都是詐騙。
 
@@ -16,7 +16,7 @@
 | [Backpack](https://backpack.exchange/bp-claim) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | 檢查你的 Backpack ($BP) 空投分配並領取你的份額。 |
 | [BitRobot](https://app.youform.com/forms/omzetnvh) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | BitRobot 的建立是為了利用加密貨幣激勵來推進嵌入式人工智慧研究。加入 TeleArms 候補名單，幫助教導機器人如何移動、抓取物體以及與物體互動，並獲得獎勵。 |
 | [Perle Labs](https://app.perle.xyz/) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | Perle Labs 正在為高風險的人工智慧系統建立經過人工驗證的資料基礎設施。為第一季的可驗證人工智慧訓練做出貢獻。 |
-| [TermiX](https://www.agent.family) | 進行中 | 頂級機構支持 | ★★ | 免費 | 低 | TermiX是一個鏈上市場，人工智慧代理可以透過區塊鏈找到工作、完成任務並接收付款。該專案從 YZi Labs（幣安實驗室）籌集了 100 萬美元，目前正在進行積分活動，積分預計將 |
+| [TermiX](https://docs.termix.ai/skill/overview) | 進行中 | 頂級機構支持 | ★★ | 免費 | 低 | TermiX是一個鏈上市場，人工智慧代理可以透過區塊鏈找到工作、完成任務並接收付款。該專案從 YZi Labs（幣安實驗室）籌集了 100 萬美元，目前正在進行積分活動，積分預計將 |
 | [Dow Protocol](https://app.dowprotocol.com/points) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | DowProtocol 是一個用於支付和現實世界資產的鏈上平臺。 |
 | [RateX](https://claim.rate-x.io/) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | RateX空投頁面已上線。超過 42,000 個地址符合資格，涵蓋所有獲得 RateX 積分的使用者的 84%。檢查你的分配並領取你的空投。 |
 | [DoubleZero](https://doublezero.xyz/ecosystem#ambassadors) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | DoubleZero是專為高效能區塊鏈設計的全球光纖網路。透過製作教育內容並透過社群管道分享來支援 DoubleZero。 |
@@ -44,7 +44,7 @@
 | [Saturn](https://app.saturn.credit) | 潛在空投（未確認） | 頂級機構支持 | ★★★ | 需投入資金 | 中 | 生息穩定幣協議：把 USDC 換成 USDat（再質押成 sUSDat）賺利息，同時累積 Gravity 積分。 |
 | [Variational](https://omni.variational.io/) | 進行中 | 頂級機構支持 | ★★★★ | 需投入資金 | 中 | Variational是一個為點對點衍生性商品交易提供基礎設施的協定。透過持續的活動維持 Omni 的獎勵等級，從而獲得更高的積分。 |
 | [Symbiotic](https://app.symbiotic.fi) | 潛在空投（未確認） | 頂級機構支持 | ★★★ | 需投入資金 | 中 | 以太坊上的「再質押」協議：把 ETH 等資產存進去幫其他網路提供安全性，累積積分，可能未來發幣空投。 |
-| [Solarious](https://solarious.us/) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | Solarious 正在持續銷售 SOLAR，這是 Solarious Layer-1 區塊鏈的原生代幣。此次發售提供 20,000,000 SOLAR，佔 10 億 SOLAR  |
+| [Solarious](https://solarious.us/docs/whitepaper.pdf) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | Solarious 正在持續銷售 SOLAR，這是 Solarious Layer-1 區塊鏈的原生代幣。此次發售提供 20,000,000 SOLAR，佔 10 億 SOLAR  |
 | [OP_NET](https://opnet.org/portal) | 進行中 | 未知 / 無公開投資方 | ★★ | 免費 | 中 | OP_NET 正在比特幣 Layer1 上建立智慧合約。加入 Odyssey 測試網活動。完成鏈上和社交任務即可賺取積分。 |
 | [junk.fun](https://dropstab.com/coins/junk-fun) | 進行中 | 未知 / 無公開投資方 | ★★ | 免費 | 中 | Junk.Fun 是一個基於 Solana 的平臺，你可以在其中銷毀毫無價值的代幣和 NFT。清理你的錢包並透過寶箱和各種任務賺取真正的獎勵。 |
 | [Byzanlink](https://forms.gle/xZmS7m8uL8k5gutD7) | 進行中 | 有投資方 | ★★ | 未知 | 低 | Byzanlink 正在開發現實世界資產代幣化基礎設施。 Byzanlink大使計畫邀請建造者、創作者和社群成員參與其中。 |
@@ -59,7 +59,7 @@
 | [Bullpen](https://dropstab.com/coins/bullpen) | 進行中 | 未知 / 無公開投資方 | ★★★★ | 需投入資金 | 高 | Bullpen是鏈上市場的非託管交易終端。與平臺互動並賺取積分。 |
 | [Ventuals](https://app.ventuals.com/markets) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Ventuals 建立在 Hyperliquid 成熟的 perps 訂單基礎設施之上。從交易活動中賺取積分，並透過持有 vHYPE 獲得提升。 |
 | [Nado](https://app.nado.xyz/perpetuals) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Nado是一個去中心化交易所，將現貨交易、永續合約和貨幣市場整合到一個平臺中。加入公開測試第 1 季並開始賺取積分。 |
-| [Tydro](https://app.tydro.com/) | 進行中 | 未知 / 無公開投資方 | ★★★★ | 需投入資金 | 高 | Tydro 是 Ink 的原生借貸協議 - 一個信貸市場，旨在使 Ink 上的每項資產都具有生產力。提供和借用資產來賺取與未來 INK 空投相關的積分。 |
+| [Tydro](https://tydro.com/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Tydro是一個針對鏈上資本市場的非託管借貸協議。由 Aave 支援並基於 Ink 構建 |
 | [infiniFi](https://x.com/infiniFi) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | infiniFi 正在透過在鏈上重建現代銀行基礎設施來構建去中心化金融的未來。透過將流動性和非流動性資產合併到具有透明部分準備金的資本效率系統中，infiniFi 可以在不增加系統 |
 | [Current](https://www.current.finance/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Current是Sui上所有未來資產的資本效率層。一鍵倍增收益，隔離借貸市場，你的資金從未如此辛苦。 |
 | [Dango](https://dango.exchange/trade) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Dango是DeFi交易平臺，建立在自己的區塊鏈上，用於快速、公平、無縫的加密貨幣交易。在 Dango 上交易 Perps 並賺取積分。 |
@@ -84,7 +84,6 @@
 | [Moca Network](https://www.moca.network) | 進行中 | 頂級機構支持 | ★★ | 免費 | 中 | Animoca Brands（大型遊戲投資公司）旗下的身分 / 積分平台：建立 Moca ID，做各合作遊戲的任務累積積分。 |
 | [Pudgy Penguins](https://www.pudgyworld.com/) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | 《Pudgy世界》是Pudgy Penguins團隊的一款全新遊戲。客製化你的外觀，潛入故事驅動的任務，收集魚並與朋友聯絡。 |
 | [Illuvium](https://illuvium.io) | 進行中 | 頂級機構支持 | ★★★ | 免費 | 中 | 高畫質的 3D 科幻遊戲，目前能玩的是「Illuvium Arena」自走棋對戰；開放世界的 Overworld 正在重做。 |
-| [Ronin](https://creators.roninchain.com/) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | RON 是 Ronin 鏈的生態系統代幣。它最終將用於支付 Axie Infinity 和鏈上託管的未來遊戲/產品的 Gas 費並保護網路安全。 |
 | [Capybobo](https://capybobo.io) | 進行中 | 知名機構支持 | ★ | 免費 | 中 | Telegram 上的放置 RPG：養水豚角色、闖地下城關卡、做任務拿獎勵。 |
 | [CARV](https://carv.io) | 進行中 | 知名機構支持 | ★★ | 免費 | 中 | 遊戲數據平台 CARV 的「CARV Play」：在上面玩遊戲、做每週任務累積經驗，換 CARV 代幣。 |
 | [GMT](https://stepn.com) | 進行中 | 頂級機構支持 | ★★ | 需付費 / 購買 | 中 | STEPN「邊走邊賺」：穿上 NFT 運動鞋出門走路或跑步，就能賺代幣。 |
@@ -96,3 +95,4 @@
 | [Pixie Chess](https://www.pixiechess.xyz/) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Pixie Chess 是由 Paradigm 支援的新版本國際象棋。收集獨特的棋子並參加錦標賽來賺取真錢。 |
 | [Big Time](https://bigtime.gg) | 進行中 | 未知 / 無公開投資方 | ★★★ | 免費 | 中 | 多人動作 RPG：組隊穿越時空打副本、刷裝備，遊戲本身免費，打怪會掉落代幣和 NFT。 |
 | [Fren Pet](https://frenpet.xyz) | 進行中 | 未知 / 無公開投資方 | ★★ | 僅需 Gas 手續費 | 中 | 在 Base 鏈上養電子寵物：每天餵食、訓練、和別人的寵物對戰，有機會分到 ETH。 |
+| [Ronin](https://roninchain.com) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | RON 是 Ronin 鏈的生態系統代幣。它最終將用於支付 Axie Infinity 和鏈上託管的未來遊戲/產品的 Gas 費並保護網路安全。 |
