@@ -1,6 +1,6 @@
 # 空投 / P2E 項目清單
 
-最後更新：2026-12-03T02:21:25+00:00（自動產生，請勿手動修改）
+最後更新：2026-12-04T04:20:52+00:00（自動產生，請勿手動修改）
 
 > ⚠️ 本清單由程式自動整理，不構成投資建議。任何要求你提供助記詞 / 私鑰的都是詐騙。
 
@@ -37,8 +37,8 @@
 | [dMeet](https://x.com/dMeetApp/status/2049840703690154343?s=20) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | dMeet是一個去中心化的人工智慧驅動的通訊平臺。該團隊宣佈為活躍使用者分配 260 萬美元的獎勵。更多詳情請參閱官方公告（https://x.com/dMeetApp/statu |
 | [PlutonAI](https://www.plutonai.net/waitlist) | 進行中 | 有投資方 | ★ | 免費 | 低 | PlutonAI正在建構DeFAI的對話層。第 1 波前往現已開放。加入候補名單以確保你的席位。 |
 | [Base](https://era.guild.xyz/base) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | 加入 Base Guild - 一個由為建立全球經濟做出貢獻的建設者、創造者、交易者和入職人員組成的社群。完成任務以獲得獨特的角色。 |
-| [xStocks](https://dropstab.com/coins/xstocks) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | xStocks 將交易量最大的美國股票和 ETF 引入鏈上。 xPoints 測量你與 xStocks 互動時的所有 DeFi 活動。 |
 | [Dreamcash](https://dropstab.com/coins/dreamcash) | 進行中 | 頂級機構支持 | ★★★★★ | 需投入資金 | 中 | Dreamcash是Hyperliquid的交易介面。加入第 1 季，每週即可分享 20 萬美元的 USDT 獎勵。使用Dreamcash產品累積XP。 |
+| [xStocks](https://dropstab.com/coins/xstocks) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | xStocks 將交易量最大的美國股票和 ETF 引入鏈上。 xPoints 測量你與 xStocks 互動時的所有 DeFi 活動。 |
 | [Perena](https://dropstab.com/coins/perena) | 進行中 | 頂級機構支持 | ★★★★★ | 需投入資金 | 中 | Perena 是一家穩定銀行，提供可組合貨幣支援的流動儲蓄代幣。透過第 1 季的各種活動和里程碑賺取花瓣和徽章。 |
 | [StandX](https://dropstab.com/coins/standx) | 進行中 | 頂級機構支持 | ★★★★ | 需投入資金 | 中 | StandX 是跨 BNB 和 Solana 主網執行的 Perps DEX，由其原生收益 DUSD 提供支援。開始在平臺上進行交易以獲得積分。 |
 | [Saturn](https://app.saturn.credit) | 潛在空投（未確認） | 頂級機構支持 | ★★★ | 需投入資金 | 中 | 生息穩定幣協議：把 USDC 換成 USDat（再質押成 sUSDat）賺利息，同時累積 Gravity 積分。 |
@@ -61,14 +61,14 @@
 | [Nado](https://app.nado.xyz/perpetuals) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Nado是一個去中心化交易所，將現貨交易、永續合約和貨幣市場整合到一個平臺中。加入公開測試第 1 季並開始賺取積分。 |
 | [Tydro](https://app.tydro.com/) | 進行中 | 未知 / 無公開投資方 | ★★★★ | 需投入資金 | 高 | Tydro 是 Ink 的原生借貸協議 - 一個信貸市場，旨在使 Ink 上的每項資產都具有生產力。提供和借用資產來賺取與未來 INK 空投相關的積分。 |
 | [Current](https://www.current.finance/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Current是Sui上所有未來資產的資本效率層。一鍵倍增收益，隔離借貸市場，你的資金從未如此辛苦。 |
-| [infiniFi](https://x.com/infiniFi) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | infiniFi 正在透過在鏈上重建現代銀行基礎設施來構建去中心化金融的未來。透過將流動性和非流動性資產合併到具有透明部分準備金的資本效率系統中，infiniFi 可以在不增加系統 |
 | [Dango](https://dango.exchange/trade) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Dango是DeFi交易平臺，建立在自己的區塊鏈上，用於快速、公平、無縫的加密貨幣交易。在 Dango 上交易 Perps 並賺取積分。 |
+| [infiniFi](https://x.com/infiniFi) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | infiniFi 正在透過在鏈上重建現代銀行基礎設施來構建去中心化金融的未來。透過將流動性和非流動性資產合併到具有透明部分準備金的資本效率系統中，infiniFi 可以在不增加系統 |
 | [Curvance](https://app.curvance.com) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Curvance是Monad的超高效借貸層，幫助使用者賺取更多收益並獲得簡單的一鍵槓桿。 |
 | [b14g](https://www.b14g.xyz/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | b14g 是 Bitcoin 的模組化雙質押層，允許協議使用 BTC 及其原生代幣保護其網路，從而減少拋售壓力、提高代幣效用並提高永續性。 |
-| [Firelight](https://firelight.finance/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Firelight是Flare上的鏈上DeFi覆蓋協定。 Staked FXRP 支援針對特定協議故障的承保，事件由獨立風險聯盟驗證，且質押資本可能會大幅削減以支付資金。 |
 | [Yuzu Money](https://app.yuzu.money) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | 一種超額抵押的穩定幣，由精心策劃的鏈上策略支援，旨在提供 DeFi 中最高的收益率。使用者可以抵押 yzUSD 來獲得有收益的 syzUSD。 yzPP 的存款人接受基礎策略的首次 |
-| [Project 0](https://x.com/project0) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Project 0 是一家 DeFi 原生主要經紀公司，允許使用者在多個場所以其整個 DeFi 投資組合進行借款。 |
 | [3F](https://www.3f.xyz/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | 3F 是一種基於 Morpho 建立的保險庫協議，可讓你利用代幣化 RWA 的槓桿風險。 |
+| [Firelight](https://firelight.finance/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Firelight是Flare上的鏈上DeFi覆蓋協定。 Staked FXRP 支援針對特定協議故障的承保，事件由獨立風險聯盟驗證，且質押資本可能會大幅削減以支付資金。 |
+| [Project 0](https://x.com/project0) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Project 0 是一家 DeFi 原生主要經紀公司，允許使用者在多個場所以其整個 DeFi 投資組合進行借款。 |
 | [ArenaDAO](https://arenadao.live/en/?utm_source=dropstab&utm_medium=display&utm_campaign=paid_media_jul&utm_content=article) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | ArenaDAO（https://arenadao.live/）是 BNB 鏈上的遊戲化 DeFi 協議，其中兩個 meme 代幣在競技場中進行正面競爭。使用者可以加入任何一方，在 |
 
 ## P2E 邊玩邊賺遊戲（21）
@@ -94,5 +94,5 @@
 | [DEAPCOIN](https://playmining.com) | 進行中 | 未知 / 無公開投資方 | ★★ | 免費 | 中 | 日本 / 新加坡公司 DEA 的遊戲平台「PlayMining」：玩平台上的小遊戲賺 DEAPcoin (DEP)。 |
 | [Audiera](https://audiera.fi) | 進行中 | 未知 / 無公開投資方 | ★★ | 免費 | 中 | 經典跳舞遊戲「勁舞團 (Audition)」的區塊鏈新版：跟著節奏按鍵跳舞對戰。 |
 | [Pixie Chess](https://www.pixiechess.xyz/) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Pixie Chess 是由 Paradigm 支援的新版本國際象棋。收集獨特的棋子並參加錦標賽來賺取真錢。 |
-| [Big Time](https://bigtime.gg) | 進行中 | 未知 / 無公開投資方 | ★★★ | 免費 | 中 | 多人動作 RPG：組隊穿越時空打副本、刷裝備，遊戲本身免費，打怪會掉落代幣和 NFT。 |
 | [Fren Pet](https://frenpet.xyz) | 進行中 | 未知 / 無公開投資方 | ★★ | 僅需 Gas 手續費 | 中 | 在 Base 鏈上養電子寵物：每天餵食、訓練、和別人的寵物對戰，有機會分到 ETH。 |
+| [Big Time](https://bigtime.gg) | 進行中 | 未知 / 無公開投資方 | ★★★ | 免費 | 中 | 多人動作 RPG：組隊穿越時空打副本、刷裝備，遊戲本身免費，打怪會掉落代幣和 NFT。 |
