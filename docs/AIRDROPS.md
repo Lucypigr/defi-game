@@ -1,6 +1,6 @@
 # 空投 / P2E 項目清單
 
-最後更新：2026-12-04T14:54:20+00:00（自動產生，請勿手動修改）
+最後更新：2026-12-04T22:32:33+00:00（自動產生，請勿手動修改）
 
 > ⚠️ 本清單由程式自動整理，不構成投資建議。任何要求你提供助記詞 / 私鑰的都是詐騙。
 
@@ -53,8 +53,8 @@
 | [Doppler Finance](https://x.com/doppler_fi) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★ | 需投入資金 | 中 | XRP 收益平台：把 XRP 存進金庫，由專業交易策略幫你賺利息，並累積 Doppler 積分。 |
 | [Shift DeFi](https://shiftdefi.com/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★ | 未知 | 中 | 非託管 DeFi 平臺為投資組合建構、風險管理和鏈上收益提供製度方法 |
 | [Noon](https://app.noon.capital) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★ | 未知 | 中 | Noon 是一種收益最佳化協議，可產生 Delta 中性回報，最大化治理代幣效用，並確保公平、可持續的價值分配 |
-| [Project X](https://www.prjx.com) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★ | 未知 | 中 | Project X 建立在這樣的信念之上：科技正變得越來越商品化，而 DeFi 的下一個時代將透過在分發、激勵設計和使用者體驗方面的創新來贏得。 |
 | [Mantle Restaking](https://x.com/mETHProtocol) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★ | 未知 | 中 | Ethereum 上的液體 Restaking |
+| [Project X](https://www.prjx.com) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★ | 未知 | 中 | Project X 建立在這樣的信念之上：科技正變得越來越商品化，而 DeFi 的下一個時代將透過在分發、激勵設計和使用者體驗方面的創新來贏得。 |
 | [Flop Labs](https://faucet.flop.network/) | 進行中 | 未知 / 無公開投資方 | ★★★★★ | 需投入資金 | 高 | FLOP Network 是一個去中心化的第 1 層區塊鏈，專為人工智慧驅動的經濟而設計。它建立了一個鏈上市場，人工智慧代理可以從 GPU 提供者購買運算能力，而驗證器則驗證已完成 |
 | [Bullpen](https://dropstab.com/coins/bullpen) | 進行中 | 未知 / 無公開投資方 | ★★★★ | 需投入資金 | 高 | Bullpen是鏈上市場的非託管交易終端。與平臺互動並賺取積分。 |
 | [Ventuals](https://app.ventuals.com/markets) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Ventuals 建立在 Hyperliquid 成熟的 perps 訂單基礎設施之上。從交易活動中賺取積分，並透過持有 vHYPE 獲得提升。 |
@@ -66,18 +66,18 @@
 | [Curvance](https://app.curvance.com) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Curvance是Monad的超高效借貸層，幫助使用者賺取更多收益並獲得簡單的一鍵槓桿。 |
 | [b14g](https://www.b14g.xyz/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | b14g 是 Bitcoin 的模組化雙質押層，允許協議使用 BTC 及其原生代幣保護其網路，從而減少拋售壓力、提高代幣效用並提高永續性。 |
 | [3F](https://www.3f.xyz/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | 3F 是一種基於 Morpho 建立的保險庫協議，可讓你利用代幣化 RWA 的槓桿風險。 |
-| [Firelight](https://firelight.finance/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Firelight是Flare上的鏈上DeFi覆蓋協定。 Staked FXRP 支援針對特定協議故障的承保，事件由獨立風險聯盟驗證，且質押資本可能會大幅削減以支付資金。 |
 | [Project 0](https://x.com/project0) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Project 0 是一家 DeFi 原生主要經紀公司，允許使用者在多個場所以其整個 DeFi 投資組合進行借款。 |
 | [Yuzu Money](https://app.yuzu.money) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | 一種超額抵押的穩定幣，由精心策劃的鏈上策略支援，旨在提供 DeFi 中最高的收益率。使用者可以抵押 yzUSD 來獲得有收益的 syzUSD。 yzPP 的存款人接受基礎策略的首次 |
+| [Firelight](https://firelight.finance/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Firelight是Flare上的鏈上DeFi覆蓋協定。 Staked FXRP 支援針對特定協議故障的承保，事件由獨立風險聯盟驗證，且質押資本可能會大幅削減以支付資金。 |
 | [ArenaDAO](https://arenadao.live/en/?utm_source=dropstab&utm_medium=display&utm_campaign=paid_media_jul&utm_content=article) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | ArenaDAO（https://arenadao.live/）是 BNB 鏈上的遊戲化 DeFi 協議，其中兩個 meme 代幣在競技場中進行正面競爭。使用者可以加入任何一方，在 |
 
-## P2E 邊玩邊賺遊戲（21）
+## P2E 邊玩邊賺遊戲（22）
 
 | 項目 | 狀態 | 支撐 | 難度 | 費用 | 風險 | 簡介 |
 |---|---|---|---|---|---|---|
 | [Immutable](https://play.immutable.com) | 進行中 | 頂級機構支持 | ★ | 免費 | 中 | 大型遊戲區塊鏈 Immutable 的任務平台「Immutable Play」：玩合作遊戲做任務賺寶石，用寶石抽每週獎品。 |
-| [Loaded Lions](https://loadedlions.com) | 進行中 | 頂級機構支持 | ★ | 免費 | 中 | Crypto.com 推出的放置經營遊戲「Mane City」：在土地上蓋商店、經營事業、衝金幣排行榜。 |
 | [Catizen](https://t.me/catizenbot) | 進行中 | 頂級機構支持 | ★ | 免費 | 中 | 在 Telegram 裡就能玩的養貓小遊戲：把相同的貓合成更高級的貓，經營貓咪咖啡廳賺金幣。 |
+| [Loaded Lions](https://loadedlions.com) | 進行中 | 頂級機構支持 | ★ | 免費 | 中 | Crypto.com 推出的放置經營遊戲「Mane City」：在土地上蓋商店、經營事業、衝金幣排行榜。 |
 | [Axie Infinity](https://axieinfinity.com) | 進行中 | 頂級機構支持 | ★★ | 免費 | 中 | 最有名的區塊鏈遊戲：收集叫「Axie」的可愛小怪獸，組 3 隻隊伍用卡牌回合制對戰。 |
 | [The Sandbox](https://www.sandbox.game) | 進行中 | 頂級機構支持 | ★★ | 免費 | 中 | 像「當個創世神 (Minecraft)」的方塊風元宇宙，裡面有很多品牌和創作者做的小遊戲，靠參加「賽季活動」賺 SAND。 |
 | [Nexpace](https://msu.io) | 進行中 | 頂級機構支持 | ★★ | 免費 | 中 | 「楓之谷」官方推出的區塊鏈版本 MapleStory N：一樣打怪練功，打到的裝備可以變成 NFT 賣錢。 |
@@ -87,6 +87,7 @@
 | [Ronin](https://creators.roninchain.com/) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | RON 是 Ronin 鏈的生態系統代幣。它最終將用於支付 Axie Infinity 和鏈上託管的未來遊戲/產品的 Gas 費並保護網路安全。 |
 | [Capybobo](https://capybobo.io) | 進行中 | 知名機構支持 | ★ | 免費 | 中 | Telegram 上的放置 RPG：養水豚角色、闖地下城關卡、做任務拿獎勵。 |
 | [CARV](https://carv.io) | 進行中 | 知名機構支持 | ★★ | 免費 | 中 | 遊戲數據平台 CARV 的「CARV Play」：在上面玩遊戲、做每週任務累積經驗，換 CARV 代幣。 |
+| [HYBUX](https://hyfoundation.io/) | 進行中 | 頂級機構支持 | ★ | 需付費 / 購買 | 中 | HYTOPIA 是使用者生成遊戲的下一代發展 - 一個開放的、創作者優先的平臺，任何人都可以立即在瀏覽器中建立、分享和玩遊戲。 HYTOPIA 由 Temptranquil 和 A |
 | [GMT](https://stepn.com) | 進行中 | 頂級機構支持 | ★★ | 需付費 / 購買 | 中 | STEPN「邊走邊賺」：穿上 NFT 運動鞋出門走路或跑步，就能賺代幣。 |
 | [Decentraland](https://decentraland.org) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | 3D 虛擬世界（元宇宙），可以免費逛街、參加演唱會和活動、玩小遊戲，偏社交娛樂，賺錢機會比較少。 |
 | [Notcoin](https://t.me/notcoin_bot) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | 曾經爆紅的 Telegram「點擊挖礦」遊戲，2024 年已經發幣；現在主要是做任務、參加社群活動。 |

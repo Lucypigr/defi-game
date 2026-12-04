@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-04T14:54:20+00:00",
+ "updated_at": "2026-12-04T22:32:33+00:00",
  "last_run": {
-  "at": "2026-12-04T14:52:01+00:00",
+  "at": "2026-12-04T22:30:23+00:00",
   "mode": "rules",
   "collected_projects": 78,
-  "collected_posts": 114,
-  "new_projects": 0,
-  "new_posts": 21,
+  "collected_posts": 120,
+  "new_projects": 1,
+  "new_posts": 19,
   "ai_calls": 0
  },
  "projects": [
@@ -96,13 +96,13 @@
    "social_only": false,
    "market": {
     "symbol": "IMX",
-    "price_usd": 0.085134,
-    "market_cap_usd": 77001429,
-    "change_24h_pct": -4.19348
+    "price_usd": 0.079154,
+    "market_cap_usd": 71588267,
+    "change_24h_pct": -11.77408
    },
-   "score": 46.4,
+   "score": 45.6,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [
@@ -195,7 +195,7 @@
    "market": {},
    "score": 85.0,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -281,116 +281,13 @@
    "market": {},
    "score": 77.5,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
    "earn": [],
    "platform": "",
    "guide_updated": "",
-   "recommend": 93
-  },
-  {
-   "key": "loaded-lions",
-   "name": "Loaded Lions",
-   "kind": "p2e",
-   "status": "ongoing",
-   "status_zh": "進行中",
-   "confirmed": "confirmed",
-   "confirmed_zh": "官方已確認",
-   "summary": "Crypto.com 推出的放置經營遊戲「Mane City」：在土地上蓋商店、經營事業、衝金幣排行榜。",
-   "backing_level": "top",
-   "backing_zh": "頂級機構支持",
-   "backers": [
-    "Crypto.com（官方推出）"
-   ],
-   "backing_note": "",
-   "funds_raised_usd": null,
-   "difficulty": 1,
-   "difficulty_zh": "非常簡單",
-   "difficulty_note": "",
-   "time_commitment": "每天幾分鐘收金幣、升級",
-   "cost_type": "free",
-   "cost_zh": "免費",
-   "cost_note": "不用 NFT 也能免費玩；質押 LION 才需要投入資金",
-   "steps": [
-    "到官網 https://loadedlions.com 找「Mane City」遊戲入口，或在手機商店下載",
-    "用 Google 或 Apple 帳號登入",
-    "在送你的土地上蓋第一間商店，照新手教學升級",
-    "每天回來收金幣、擴建，留意賽季排行榜",
-    "賽季結束領取排名獎勵與兌換券"
-   ],
-   "notes": [],
-   "main_link": "https://loadedlions.com/",
-   "reward": "未公布",
-   "distribution": "可能以 NFT 或白名單形式發放，詳見官方公告。",
-   "requirements": [
-    "錢包 (Wallet)"
-   ],
-   "deadline": "未公布",
-   "deadline_zh": "未公布",
-   "days_left": null,
-   "risk_level": "medium",
-   "risk_zh": "中",
-   "risks": [
-    "需要投入資金，有本金虧損 / 智能合約風險。"
-   ],
-   "tips": "放置遊戲重點是「每天記得上線」，早期多蓋高產出建築",
-   "chains": [
-    "cronos"
-   ],
-   "tags": [
-    "gaming",
-    "$LION"
-   ],
-   "links": [
-    {
-     "label": "官網",
-     "url": "https://loadedlions.com"
-    },
-    {
-     "label": "官網",
-     "url": "https://loadedlions.com/"
-    },
-    {
-     "label": "X (Twitter)",
-     "url": "https://x.com/LoadedLions_CDC"
-    },
-    {
-     "label": "Discord",
-     "url": "https://discord.com/invite/cryptocom"
-    }
-   ],
-   "sources": [
-    {
-     "name": "CoinGecko",
-     "url": "https://www.coingecko.com/en/coins/loaded-lions"
-    }
-   ],
-   "social_only": false,
-   "market": {
-    "symbol": "LION",
-    "price_usd": 0.00074511,
-    "market_cap_usd": 22860047,
-    "change_24h_pct": 2.15103
-   },
-   "score": 26.8,
-   "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
-   "analysis_by": "rules",
-   "related_posts": [],
-   "gameplay": [
-    "一開始會拿到一塊土地和起始資金，在上面蓋各種商店、事業",
-    "事業會持續產出金幣 (Gold)，升級建築、裝飾你的獅子豪宅",
-    "有賽季排行榜，比誰的金幣產量高"
-   ],
-   "earn": [
-    "賽季排名可以拿獎勵和兌換券 (Voucher)，兌換券可以換成鏈上代幣",
-    "可以在市場上賣遊戲道具",
-    "在 Crypto.com App 質押 LION 代幣也能拿獎勵（需要先買 LION）"
-   ],
-   "platform": "瀏覽器、手機（iOS / Android）",
-   "guide_updated": "2026-11-29",
    "recommend": 93
   },
   {
@@ -474,13 +371,13 @@
    "social_only": false,
    "market": {
     "symbol": "CATI",
-    "price_usd": 0.03389276,
-    "market_cap_usd": 22842948,
-    "change_24h_pct": -4.94158
+    "price_usd": 0.03268566,
+    "market_cap_usd": 22029948,
+    "change_24h_pct": -9.11479
    },
-   "score": 26.7,
+   "score": 27.0,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [
@@ -493,6 +390,109 @@
     "遊戲內可以用 Telegram Stars / TON 加購，但不是必要"
    ],
    "platform": "Telegram（手機或電腦版都可以）",
+   "guide_updated": "2026-11-29",
+   "recommend": 93
+  },
+  {
+   "key": "loaded-lions",
+   "name": "Loaded Lions",
+   "kind": "p2e",
+   "status": "ongoing",
+   "status_zh": "進行中",
+   "confirmed": "confirmed",
+   "confirmed_zh": "官方已確認",
+   "summary": "Crypto.com 推出的放置經營遊戲「Mane City」：在土地上蓋商店、經營事業、衝金幣排行榜。",
+   "backing_level": "top",
+   "backing_zh": "頂級機構支持",
+   "backers": [
+    "Crypto.com（官方推出）"
+   ],
+   "backing_note": "",
+   "funds_raised_usd": null,
+   "difficulty": 1,
+   "difficulty_zh": "非常簡單",
+   "difficulty_note": "",
+   "time_commitment": "每天幾分鐘收金幣、升級",
+   "cost_type": "free",
+   "cost_zh": "免費",
+   "cost_note": "不用 NFT 也能免費玩；質押 LION 才需要投入資金",
+   "steps": [
+    "到官網 https://loadedlions.com 找「Mane City」遊戲入口，或在手機商店下載",
+    "用 Google 或 Apple 帳號登入",
+    "在送你的土地上蓋第一間商店，照新手教學升級",
+    "每天回來收金幣、擴建，留意賽季排行榜",
+    "賽季結束領取排名獎勵與兌換券"
+   ],
+   "notes": [],
+   "main_link": "https://loadedlions.com/",
+   "reward": "未公布",
+   "distribution": "可能以 NFT 或白名單形式發放，詳見官方公告。",
+   "requirements": [
+    "錢包 (Wallet)"
+   ],
+   "deadline": "未公布",
+   "deadline_zh": "未公布",
+   "days_left": null,
+   "risk_level": "medium",
+   "risk_zh": "中",
+   "risks": [
+    "需要投入資金，有本金虧損 / 智能合約風險。"
+   ],
+   "tips": "放置遊戲重點是「每天記得上線」，早期多蓋高產出建築",
+   "chains": [
+    "cronos"
+   ],
+   "tags": [
+    "gaming",
+    "$LION"
+   ],
+   "links": [
+    {
+     "label": "官網",
+     "url": "https://loadedlions.com"
+    },
+    {
+     "label": "官網",
+     "url": "https://loadedlions.com/"
+    },
+    {
+     "label": "X (Twitter)",
+     "url": "https://x.com/LoadedLions_CDC"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.com/invite/cryptocom"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CoinGecko",
+     "url": "https://www.coingecko.com/en/coins/loaded-lions"
+    }
+   ],
+   "social_only": false,
+   "market": {
+    "symbol": "LION",
+    "price_usd": 0.0006957,
+    "market_cap_usd": 21343973,
+    "change_24h_pct": -7.70545
+   },
+   "score": 26.1,
+   "first_seen": "2026-10-11T02:29:14+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
+   "analysis_by": "rules",
+   "related_posts": [],
+   "gameplay": [
+    "一開始會拿到一塊土地和起始資金，在上面蓋各種商店、事業",
+    "事業會持續產出金幣 (Gold)，升級建築、裝飾你的獅子豪宅",
+    "有賽季排行榜，比誰的金幣產量高"
+   ],
+   "earn": [
+    "賽季排名可以拿獎勵和兌換券 (Voucher)，兌換券可以換成鏈上代幣",
+    "可以在市場上賣遊戲道具",
+    "在 Crypto.com App 質押 LION 代幣也能拿獎勵（需要先買 LION）"
+   ],
+   "platform": "瀏覽器、手機（iOS / Android）",
    "guide_updated": "2026-11-29",
    "recommend": 93
   },
@@ -587,13 +587,13 @@
    "social_only": false,
    "market": {
     "symbol": "AXS",
-    "price_usd": 0.577645,
-    "market_cap_usd": 101433068,
-    "change_24h_pct": -3.29103
+    "price_usd": 0.543082,
+    "market_cap_usd": 95370828,
+    "change_24h_pct": -10.12751
    },
    "score": 48.5,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [
@@ -697,13 +697,13 @@
    "social_only": false,
    "market": {
     "symbol": "SAND",
-    "price_usd": 0.03193049,
-    "market_cap_usd": 93800278,
-    "change_24h_pct": -3.357
+    "price_usd": 0.02997026,
+    "market_cap_usd": 88042471,
+    "change_24h_pct": -9.87589
    },
-   "score": 48.0,
+   "score": 47.9,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [
@@ -796,13 +796,13 @@
    "social_only": false,
    "market": {
     "symbol": "NXPC",
-    "price_usd": 0.114908,
-    "market_cap_usd": 26013694,
-    "change_24h_pct": -6.53141
+    "price_usd": 0.103628,
+    "market_cap_usd": 23453453,
+    "change_24h_pct": -15.29945
    },
-   "score": 30.0,
+   "score": 28.1,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [
@@ -901,13 +901,13 @@
    "social_only": false,
    "market": {
     "symbol": "MOCA",
-    "price_usd": 0.0050336,
-    "market_cap_usd": 24421089,
-    "change_24h_pct": -4.00109
+    "price_usd": 0.00473801,
+    "market_cap_usd": 22975304,
+    "change_24h_pct": -11.4766
    },
-   "score": 28.1,
+   "score": 27.8,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [
@@ -1006,7 +1006,7 @@
    "market": {},
    "score": 93.0,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [
     "telegram:airdrops_io/8092",
@@ -1095,7 +1095,7 @@
    "market": {},
    "score": 89.0,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [
     "telegram:airdrops_io/8086",
@@ -1185,18 +1185,16 @@
    ],
    "social_only": false,
    "market": {},
-   "score": 87.0,
+   "score": 85.0,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
-   "related_posts": [
-    "telegram:airdropfind/129807"
-   ],
+   "related_posts": [],
    "gameplay": [],
    "earn": [],
    "platform": "",
    "guide_updated": "",
-   "recommend": 87
+   "recommend": 86
   },
   {
    "key": "illuvium",
@@ -1284,13 +1282,13 @@
    "social_only": false,
    "market": {
     "symbol": "ILV",
-    "price_usd": 2.03,
-    "market_cap_usd": 16864185,
-    "change_24h_pct": -3.38167
+    "price_usd": 1.99,
+    "market_cap_usd": 16514000,
+    "change_24h_pct": -6.55851
    },
-   "score": 20.0,
+   "score": 20.2,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [
@@ -1402,13 +1400,13 @@
    "social_only": false,
    "market": {
     "symbol": "RON",
-    "price_usd": 0.0327115,
-    "market_cap_usd": 25266418,
-    "change_24h_pct": -3.67625
+    "price_usd": 0.03078067,
+    "market_cap_usd": 23775477,
+    "change_24h_pct": -10.42029
    },
    "score": 90.0,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -1497,7 +1495,7 @@
    "market": {},
    "score": 85.0,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -1590,7 +1588,7 @@
    "market": {},
    "score": 60.0,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -1679,13 +1677,13 @@
    "social_only": false,
    "market": {
     "symbol": "PYBOBO",
-    "price_usd": 0.00032761,
-    "market_cap_usd": 48383623,
-    "change_24h_pct": -0.77942
+    "price_usd": 0.00031919,
+    "market_cap_usd": 47123037,
+    "change_24h_pct": -4.07069
    },
-   "score": 40.4,
+   "score": 40.5,
    "first_seen": "2026-10-11T10:01:16+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [
@@ -1785,7 +1783,7 @@
    "market": {},
    "score": 43.6,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -1872,7 +1870,7 @@
    "market": {},
    "score": 15.0,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [
     "telegram:airdropfind/130130",
@@ -1955,7 +1953,7 @@
    "market": {},
    "score": 40.7,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [
     "telegram:airdrops_io/8080",
@@ -2046,13 +2044,13 @@
    "social_only": false,
    "market": {
     "symbol": "CARV",
-    "price_usd": 0.0221726,
-    "market_cap_usd": 16532460,
-    "change_24h_pct": -3.7906
+    "price_usd": 0.02068712,
+    "market_cap_usd": 15435748,
+    "change_24h_pct": -11.56296
    },
-   "score": 19.5,
+   "score": 18.9,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [
@@ -2150,7 +2148,7 @@
    "market": {},
    "score": 30.1,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -2158,6 +2156,97 @@
    "platform": "",
    "guide_updated": "",
    "recommend": 78
+  },
+  {
+   "key": "hybux",
+   "name": "HYBUX",
+   "kind": "p2e",
+   "status": "ongoing",
+   "status_zh": "進行中",
+   "confirmed": "confirmed",
+   "confirmed_zh": "官方已確認",
+   "summary": "HYTOPIA 是使用者生成遊戲的下一代發展 - 一個開放的、創作者優先的平臺，任何人都可以立即在瀏覽器中建立、分享和玩遊戲。 HYTOPIA 由 Temptranquil 和 ArkDev 於 2021 年創立，誕生於對創作自由的堅定承諾。在推出 HYTOPIA 之前，創辦人幫助 Minecraft 創作者建立和銷售數位資產。當微軟的 NFT 政策結束了這個生態系統時，他們開始建立一個平臺，讓創作者永遠不會再失去所有權。\n如今，HYTOPIA 為開發人員提供了使用 JavaScript 和 TypeScript 等熟悉的 Web 技術在幾天（有時是幾個小時！）而不是幾週內建立多人遊戲的工具。它的瀏覽器原生 e",
+   "backing_level": "top",
+   "backing_zh": "頂級機構支持",
+   "backers": [
+    "microsoft"
+   ],
+   "backing_note": "",
+   "funds_raised_usd": null,
+   "difficulty": 1,
+   "difficulty_zh": "非常簡單",
+   "difficulty_note": "",
+   "time_commitment": "一次性完成即可",
+   "cost_type": "paid",
+   "cost_zh": "需付費 / 購買",
+   "cost_note": "需要購買代幣或 NFT 才能遊玩。",
+   "steps": [
+    "打開官網 https://hyfoundation.io/，找到「Play / 開始遊戲」或下載連結（網頁 / 手機 / PC）",
+    "建立或連接遊戲支援的錢包（base 鏈）；部分遊戲也可以先用 Email 登入",
+    "下載或開啟遊戲並註冊帳號，先玩免費模式熟悉規則",
+    "透過任務、對戰、排名、活動等賺取 $HYBUX 代幣或 NFT 道具",
+    "如果需要先買 NFT / 代幣才能開始賺，先算好回本時間再投入",
+    "把賺到的 $HYBUX 轉到有上架的交易所（CoinGecko 頁面有列出）賣出換成 USDT"
+   ],
+   "notes": [],
+   "main_link": "https://hyfoundation.io/",
+   "reward": "未公布",
+   "distribution": "可能以 NFT 或白名單形式發放，詳見官方公告。",
+   "requirements": [
+    "錢包 (Wallet)"
+   ],
+   "deadline": "未公布",
+   "deadline_zh": "未公布",
+   "days_left": null,
+   "risk_level": "medium",
+   "risk_zh": "中",
+   "risks": [
+    "需要投入資金，有本金虧損 / 智能合約風險。"
+   ],
+   "tips": "",
+   "chains": [
+    "base"
+   ],
+   "tags": [
+    "gaming",
+    "$HYBUX"
+   ],
+   "links": [
+    {
+     "label": "官網",
+     "url": "https://hyfoundation.io/"
+    },
+    {
+     "label": "X (Twitter)",
+     "url": "https://x.com/hy_fdn"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.com/invite/hyfoundation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CoinGecko",
+     "url": "https://www.coingecko.com/en/coins/hybux"
+    }
+   ],
+   "social_only": false,
+   "market": {
+    "symbol": "HYBUX",
+    "price_usd": 0.00490554,
+    "market_cap_usd": 21358799
+   },
+   "score": 26.2,
+   "first_seen": "2026-12-04T22:30:23+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
+   "analysis_by": "rules",
+   "related_posts": [],
+   "gameplay": [],
+   "earn": [],
+   "platform": "",
+   "guide_updated": "",
+   "recommend": 76
   },
   {
    "key": "doublezero",
@@ -2239,7 +2328,7 @@
    "market": {},
    "score": 85.0,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -2324,7 +2413,7 @@
    "market": {},
    "score": 0.0,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -2525,7 +2614,7 @@
    "market": {},
    "score": 74.9,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -2609,7 +2698,7 @@
    "market": {},
    "score": 18.2,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -2690,13 +2779,11 @@
    ],
    "social_only": false,
    "market": {},
-   "score": 3.6,
+   "score": 1.6,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
-   "related_posts": [
-    "telegram:airdrops_io/8060"
-   ],
+   "related_posts": [],
    "gameplay": [],
    "earn": [],
    "platform": "",
@@ -2775,7 +2862,7 @@
    "market": {},
    "score": 0.8,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -2862,13 +2949,13 @@
    "social_only": false,
    "market": {
     "symbol": "MANA",
-    "price_usd": 0.052417,
-    "market_cap_usd": 102646445,
-    "change_24h_pct": -1.78664
+    "price_usd": 0.050255,
+    "market_cap_usd": 98415607,
+    "change_24h_pct": -7.37503
    },
-   "score": 48.7,
+   "score": 48.6,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [
@@ -2952,7 +3039,7 @@
    "market": {},
    "score": 44.3,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -3034,13 +3121,13 @@
    "social_only": false,
    "market": {
     "symbol": "NOT",
-    "price_usd": 0.00025065,
-    "market_cap_usd": 24921803,
-    "change_24h_pct": -8.52899
+    "price_usd": 0.0002363,
+    "market_cap_usd": 23492091,
+    "change_24h_pct": -13.39933
    },
-   "score": 28.7,
+   "score": 28.1,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [
@@ -3130,13 +3217,13 @@
    "social_only": false,
    "market": {
     "symbol": "ARIA",
-    "price_usd": 0.208745,
-    "market_cap_usd": 38200280,
-    "change_24h_pct": -3.59815
+    "price_usd": 0.21755,
+    "market_cap_usd": 39811808,
+    "change_24h_pct": -3.61454
    },
-   "score": 37.4,
+   "score": 38.5,
    "first_seen": "2026-11-02T11:09:34+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [
@@ -3234,11 +3321,12 @@
    ],
    "social_only": false,
    "market": {},
-   "score": 89.0,
+   "score": 91.0,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [
+    "telegram:airdropfind/130290",
     "telegram:airdrops_io/8079",
     "telegram:icodrops/25341"
    ],
@@ -3327,13 +3415,13 @@
    "social_only": false,
    "market": {
     "symbol": "DEP",
-    "price_usd": 0.00092973,
-    "market_cap_usd": 27754991,
-    "change_24h_pct": -1.97093
+    "price_usd": 0.00093496,
+    "market_cap_usd": 27911390,
+    "change_24h_pct": -1.10897
    },
-   "score": 31.7,
+   "score": 32.6,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [
@@ -3438,7 +3526,7 @@
    "market": {},
    "score": 78.2,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -3537,7 +3625,7 @@
    "market": {},
    "score": 77.8,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -3625,13 +3713,13 @@
    "social_only": false,
    "market": {
     "symbol": "BEAT",
-    "price_usd": 0.053567,
-    "market_cap_usd": 20115417,
-    "change_24h_pct": -9.04516
+    "price_usd": 0.04625394,
+    "market_cap_usd": 17372729,
+    "change_24h_pct": -22.1127
    },
-   "score": 24.2,
+   "score": 21.6,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [
@@ -3730,7 +3818,7 @@
    "market": {},
    "score": 72.8,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -3825,7 +3913,7 @@
    "market": {},
    "score": 64.1,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -3909,7 +3997,7 @@
    "market": {},
    "score": 85.0,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -4000,7 +4088,7 @@
    "market": {},
    "score": 50.8,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -4154,20 +4242,20 @@
      "url": "https://bigtime.gg"
     },
     {
-     "label": "官網",
-     "url": "https://bigtime.gg/"
-    },
-    {
-     "label": "X (Twitter)",
-     "url": "https://x.com/playbigtime"
+     "label": "Discord",
+     "url": "https://discord.com/invite/bigtime"
     },
     {
      "label": "Telegram",
      "url": "https://t.me/playbigtime"
     },
     {
-     "label": "Discord",
-     "url": "https://discord.com/invite/bigtime"
+     "label": "X (Twitter)",
+     "url": "https://x.com/playbigtime"
+    },
+    {
+     "label": "官網",
+     "url": "https://bigtime.gg/"
     }
    ],
    "sources": [
@@ -4381,7 +4469,7 @@
    "market": {},
    "score": 40.4,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -4454,7 +4542,7 @@
    "market": {},
    "score": 0.0,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -4528,7 +4616,7 @@
    "market": {},
    "score": 4.0,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -4607,7 +4695,7 @@
    "market": {},
    "score": 95.0,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [
     "telegram:airdropfind/130253",
@@ -4703,7 +4791,7 @@
    "market": {},
    "score": 66.7,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -4781,7 +4869,7 @@
    "market": {},
    "score": 84.8,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -4876,7 +4964,7 @@
    "market": {},
    "score": 62.9,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -4962,7 +5050,7 @@
    "market": {},
    "score": 26.5,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -5023,8 +5111,8 @@
    "tips": "",
    "chains": [
     "Ethereum",
-    "Binance",
-    "Monad"
+    "Monad",
+    "Binance"
    ],
    "tags": [
     "Stablecoin Wrapper",
@@ -5052,11 +5140,11 @@
    ],
    "social_only": false,
    "market": {
-    "tvl_usd": 110884110
+    "tvl_usd": 109604462
    },
    "score": 42.2,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [
     "telegram:airdrops_io/8085",
@@ -5175,7 +5263,7 @@
    "market": {},
    "score": 22.2,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [
     "telegram:airdrops_io/8096",
@@ -5369,7 +5457,7 @@
    "market": {},
    "score": 12.0,
    "first_seen": "2026-10-19T13:17:18+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -5458,7 +5546,7 @@
    "market": {},
    "score": 34.0,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -5542,7 +5630,7 @@
    "market": {},
    "score": 12.7,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -5629,7 +5717,7 @@
    "market": {},
    "score": 8.4,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -5698,7 +5786,7 @@
    "market": {},
    "score": 40.7,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [
     "telegram:airdropfind/130060",
@@ -5784,7 +5872,7 @@
    "market": {},
    "score": 17.1,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [
     "telegram:airdropfind/129889",
@@ -5958,11 +6046,11 @@
    ],
    "social_only": false,
    "market": {
-    "tvl_usd": 77664322
+    "tvl_usd": 77672956
    },
    "score": 31.6,
    "first_seen": "2026-11-09T19:49:44+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -6018,9 +6106,11 @@
    "tips": "",
    "chains": [
     "Ethereum",
-    "Sophon",
-    "zkSync Era",
-    "TAC"
+    "Base",
+    "Sui",
+    "Berachain",
+    "Starknet",
+    "Hyperliquid L1"
    ],
    "tags": [
     "Yield",
@@ -6044,94 +6134,11 @@
    ],
    "social_only": false,
    "market": {
-    "tvl_usd": 38668990
+    "tvl_usd": 37925310
    },
    "score": 30.8,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
-   "analysis_by": "rules",
-   "related_posts": [],
-   "gameplay": [],
-   "earn": [],
-   "platform": "",
-   "guide_updated": "",
-   "recommend": 23
-  },
-  {
-   "key": "project-x",
-   "name": "Project X",
-   "kind": "defi",
-   "status": "potential",
-   "status_zh": "潛在空投（未確認）",
-   "confirmed": "unconfirmed",
-   "confirmed_zh": "官方未確認",
-   "summary": "Project X 建立在這樣的信念之上：科技正變得越來越商品化，而 DeFi 的下一個時代將透過在分發、激勵設計和使用者體驗方面的創新來贏得。",
-   "backing_level": "none_known",
-   "backing_zh": "未知 / 無公開投資方",
-   "backers": [],
-   "backing_note": "未找到公開的投資方資料。",
-   "funds_raised_usd": null,
-   "difficulty": 2,
-   "difficulty_zh": "簡單",
-   "difficulty_note": "",
-   "time_commitment": "一次性完成即可",
-   "cost_type": "unknown",
-   "cost_zh": "未知",
-   "cost_note": "資訊不足，請以官方說明為準。",
-   "steps": [
-    "打開官網 https://www.prjx.com（先確認網址和官方 X 帳號 @prjx_hl 公布的一致，避免進到釣魚網站）",
-    "準備錢包（MetaMask、Rabby 等），在 Hyperliquid L1 鏈上準備要使用的資金與少量 Gas 手續費",
-    "連接錢包後，在平台上兌換 (Swap) 代幣，或提供流動性 (LP) 賺取手續費",
-    "持續使用一段時間（例如每週互動、維持部位不要馬上撤出），累積鏈上紀錄：回溯型空投通常看使用時間、金額和次數",
-    "追蹤官方 X / Discord，留意積分活動 (Points)、快照 (Snapshot) 或代幣發行 (TGE) 公告"
-   ],
-   "notes": [],
-   "main_link": "https://www.prjx.com",
-   "reward": "未公布",
-   "distribution": "官方尚未公布，通常是代幣發行時空投到錢包或開放 Claim。",
-   "requirements": [
-    "錢包 (Wallet)"
-   ],
-   "deadline": "未公布",
-   "deadline_zh": "未公布",
-   "days_left": null,
-   "risk_level": "medium",
-   "risk_zh": "中",
-   "risks": [
-    "官方尚未確認會空投，可能白做工。",
-    "查無知名投資方，請自行查證團隊背景。"
-   ],
-   "tips": "",
-   "chains": [
-    "Hyperliquid L1"
-   ],
-   "tags": [
-    "Dexs",
-    "no-token"
-   ],
-   "links": [
-    {
-     "label": "官網",
-     "url": "https://www.prjx.com"
-    },
-    {
-     "label": "X (Twitter)",
-     "url": "https://x.com/prjx_hl"
-    }
-   ],
-   "sources": [
-    {
-     "name": "DefiLlama",
-     "url": "https://defillama.com/protocol/project-x"
-    }
-   ],
-   "social_only": false,
-   "market": {
-    "tvl_usd": 32883522
-   },
-   "score": 30.7,
-   "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -6224,6 +6231,89 @@
    "recommend": 23
   },
   {
+   "key": "project-x",
+   "name": "Project X",
+   "kind": "defi",
+   "status": "potential",
+   "status_zh": "潛在空投（未確認）",
+   "confirmed": "unconfirmed",
+   "confirmed_zh": "官方未確認",
+   "summary": "Project X 建立在這樣的信念之上：科技正變得越來越商品化，而 DeFi 的下一個時代將透過在分發、激勵設計和使用者體驗方面的創新來贏得。",
+   "backing_level": "none_known",
+   "backing_zh": "未知 / 無公開投資方",
+   "backers": [],
+   "backing_note": "未找到公開的投資方資料。",
+   "funds_raised_usd": null,
+   "difficulty": 2,
+   "difficulty_zh": "簡單",
+   "difficulty_note": "",
+   "time_commitment": "一次性完成即可",
+   "cost_type": "unknown",
+   "cost_zh": "未知",
+   "cost_note": "資訊不足，請以官方說明為準。",
+   "steps": [
+    "打開官網 https://www.prjx.com（先確認網址和官方 X 帳號 @prjx_hl 公布的一致，避免進到釣魚網站）",
+    "準備錢包（MetaMask、Rabby 等），在 Hyperliquid L1 鏈上準備要使用的資金與少量 Gas 手續費",
+    "連接錢包後，在平台上兌換 (Swap) 代幣，或提供流動性 (LP) 賺取手續費",
+    "持續使用一段時間（例如每週互動、維持部位不要馬上撤出），累積鏈上紀錄：回溯型空投通常看使用時間、金額和次數",
+    "追蹤官方 X / Discord，留意積分活動 (Points)、快照 (Snapshot) 或代幣發行 (TGE) 公告"
+   ],
+   "notes": [],
+   "main_link": "https://www.prjx.com",
+   "reward": "未公布",
+   "distribution": "官方尚未公布，通常是代幣發行時空投到錢包或開放 Claim。",
+   "requirements": [
+    "錢包 (Wallet)"
+   ],
+   "deadline": "未公布",
+   "deadline_zh": "未公布",
+   "days_left": null,
+   "risk_level": "medium",
+   "risk_zh": "中",
+   "risks": [
+    "官方尚未確認會空投，可能白做工。",
+    "查無知名投資方，請自行查證團隊背景。"
+   ],
+   "tips": "",
+   "chains": [
+    "Hyperliquid L1"
+   ],
+   "tags": [
+    "Dexs",
+    "no-token"
+   ],
+   "links": [
+    {
+     "label": "官網",
+     "url": "https://www.prjx.com"
+    },
+    {
+     "label": "X (Twitter)",
+     "url": "https://x.com/prjx_hl"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DefiLlama",
+     "url": "https://defillama.com/protocol/project-x"
+    }
+   ],
+   "social_only": false,
+   "market": {
+    "tvl_usd": 32389341
+   },
+   "score": 30.6,
+   "first_seen": "2026-10-11T02:29:14+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
+   "analysis_by": "rules",
+   "related_posts": [],
+   "gameplay": [],
+   "earn": [],
+   "platform": "",
+   "guide_updated": "",
+   "recommend": 23
+  },
+  {
    "key": "flop",
    "name": "Flop Labs",
    "kind": "defi",
@@ -6299,7 +6389,7 @@
    "market": {},
    "score": 103.1,
    "first_seen": "2026-11-26T03:34:38+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [
     "telegram:airdrops_io/8094",
@@ -6394,7 +6484,7 @@
    "market": {},
    "score": 85.0,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -6475,7 +6565,7 @@
    "market": {},
    "score": 85.0,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -6560,7 +6650,7 @@
    "market": {},
    "score": 80.3,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [
     "telegram:airdrops_io/8063"
@@ -6659,11 +6749,11 @@
    ],
    "social_only": false,
    "market": {
-    "tvl_usd": 530948688
+    "tvl_usd": 532923772
    },
-   "score": 45.6,
+   "score": 45.7,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -6743,19 +6833,19 @@
    ],
    "social_only": false,
    "market": {
-    "tvl_usd": 41791872
+    "tvl_usd": 40149606
    },
    "score": 40.8,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [
+    "telegram:airdropfind/130281",
     "telegram:airdropfind/130258",
     "telegram:airdropfind/130211",
     "telegram:airdrops_io/8079",
     "telegram:binance_announcements/9170",
-    "telegram:icodrops/25318",
-    "telegram:icodrops/25316"
+    "telegram:icodrops/25318"
    ],
    "gameplay": [],
    "earn": [],
@@ -6839,7 +6929,7 @@
    "market": {},
    "score": 35.1,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -7007,11 +7097,11 @@
    ],
    "social_only": false,
    "market": {
-    "tvl_usd": 133621159
+    "tvl_usd": 132732641
    },
    "score": 32.7,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -7093,11 +7183,11 @@
    ],
    "social_only": false,
    "market": {
-    "tvl_usd": 112571377
+    "tvl_usd": 106384184
    },
-   "score": 32.3,
+   "score": 32.1,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -7177,95 +7267,11 @@
    ],
    "social_only": false,
    "market": {
-    "tvl_usd": 44898186
+    "tvl_usd": 44897976
    },
    "score": 30.9,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
-   "analysis_by": "rules",
-   "related_posts": [],
-   "gameplay": [],
-   "earn": [],
-   "platform": "",
-   "guide_updated": "",
-   "recommend": 1
-  },
-  {
-   "key": "firelight",
-   "name": "Firelight",
-   "kind": "defi",
-   "status": "potential",
-   "status_zh": "潛在空投（未確認）",
-   "confirmed": "unconfirmed",
-   "confirmed_zh": "官方未確認",
-   "summary": "Firelight是Flare上的鏈上DeFi覆蓋協定。 Staked FXRP 支援針對特定協議故障的承保，事件由獨立風險聯盟驗證，且質押資本可能會大幅削減以支付資金。",
-   "backing_level": "none_known",
-   "backing_zh": "未知 / 無公開投資方",
-   "backers": [],
-   "backing_note": "未找到公開的投資方資料。",
-   "funds_raised_usd": null,
-   "difficulty": 3,
-   "difficulty_zh": "中等",
-   "difficulty_note": "",
-   "time_commitment": "一次性完成即可",
-   "cost_type": "deposit",
-   "cost_zh": "需投入資金",
-   "cost_note": "需要存入 / 交易資金才能累積資格。",
-   "steps": [
-    "打開官網 https://firelight.finance/（先確認網址和官方 X 帳號 @Firelightfi 公布的一致，避免進到釣魚網站）",
-    "準備錢包（MetaMask、Rabby 等），在 Flare 鏈上準備要使用的資金與少量 Gas 手續費",
-    "連接錢包後，購買保險或提供承保資金",
-    "持續使用一段時間（例如每週互動、維持部位不要馬上撤出），累積鏈上紀錄：回溯型空投通常看使用時間、金額和次數",
-    "追蹤官方 X / Discord，留意積分活動 (Points)、快照 (Snapshot) 或代幣發行 (TGE) 公告"
-   ],
-   "notes": [],
-   "main_link": "https://firelight.finance/",
-   "reward": "未公布",
-   "distribution": "官方尚未公布，通常是代幣發行時空投到錢包或開放 Claim。",
-   "requirements": [
-    "錢包 (Wallet)"
-   ],
-   "deadline": "未公布",
-   "deadline_zh": "未公布",
-   "days_left": null,
-   "risk_level": "high",
-   "risk_zh": "高",
-   "risks": [
-    "官方尚未確認會空投，可能白做工。",
-    "需要投入資金，有本金虧損 / 智能合約風險。",
-    "查無知名投資方，請自行查證團隊背景。"
-   ],
-   "tips": "",
-   "chains": [
-    "Flare"
-   ],
-   "tags": [
-    "Insurance",
-    "no-token"
-   ],
-   "links": [
-    {
-     "label": "官網",
-     "url": "https://firelight.finance/"
-    },
-    {
-     "label": "X (Twitter)",
-     "url": "https://x.com/Firelightfi"
-    }
-   ],
-   "sources": [
-    {
-     "name": "DefiLlama",
-     "url": "https://defillama.com/protocol/firelight"
-    }
-   ],
-   "social_only": false,
-   "market": {
-    "tvl_usd": 44789558
-   },
-   "score": 30.9,
-   "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -7431,11 +7437,95 @@
    ],
    "social_only": false,
    "market": {
-    "tvl_usd": 44649987
+    "tvl_usd": 43139522
    },
    "score": 30.9,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
+   "analysis_by": "rules",
+   "related_posts": [],
+   "gameplay": [],
+   "earn": [],
+   "platform": "",
+   "guide_updated": "",
+   "recommend": 1
+  },
+  {
+   "key": "firelight",
+   "name": "Firelight",
+   "kind": "defi",
+   "status": "potential",
+   "status_zh": "潛在空投（未確認）",
+   "confirmed": "unconfirmed",
+   "confirmed_zh": "官方未確認",
+   "summary": "Firelight是Flare上的鏈上DeFi覆蓋協定。 Staked FXRP 支援針對特定協議故障的承保，事件由獨立風險聯盟驗證，且質押資本可能會大幅削減以支付資金。",
+   "backing_level": "none_known",
+   "backing_zh": "未知 / 無公開投資方",
+   "backers": [],
+   "backing_note": "未找到公開的投資方資料。",
+   "funds_raised_usd": null,
+   "difficulty": 3,
+   "difficulty_zh": "中等",
+   "difficulty_note": "",
+   "time_commitment": "一次性完成即可",
+   "cost_type": "deposit",
+   "cost_zh": "需投入資金",
+   "cost_note": "需要存入 / 交易資金才能累積資格。",
+   "steps": [
+    "打開官網 https://firelight.finance/（先確認網址和官方 X 帳號 @Firelightfi 公布的一致，避免進到釣魚網站）",
+    "準備錢包（MetaMask、Rabby 等），在 Flare 鏈上準備要使用的資金與少量 Gas 手續費",
+    "連接錢包後，購買保險或提供承保資金",
+    "持續使用一段時間（例如每週互動、維持部位不要馬上撤出），累積鏈上紀錄：回溯型空投通常看使用時間、金額和次數",
+    "追蹤官方 X / Discord，留意積分活動 (Points)、快照 (Snapshot) 或代幣發行 (TGE) 公告"
+   ],
+   "notes": [],
+   "main_link": "https://firelight.finance/",
+   "reward": "未公布",
+   "distribution": "官方尚未公布，通常是代幣發行時空投到錢包或開放 Claim。",
+   "requirements": [
+    "錢包 (Wallet)"
+   ],
+   "deadline": "未公布",
+   "deadline_zh": "未公布",
+   "days_left": null,
+   "risk_level": "high",
+   "risk_zh": "高",
+   "risks": [
+    "官方尚未確認會空投，可能白做工。",
+    "需要投入資金，有本金虧損 / 智能合約風險。",
+    "查無知名投資方，請自行查證團隊背景。"
+   ],
+   "tips": "",
+   "chains": [
+    "Flare"
+   ],
+   "tags": [
+    "Insurance",
+    "no-token"
+   ],
+   "links": [
+    {
+     "label": "官網",
+     "url": "https://firelight.finance/"
+    },
+    {
+     "label": "X (Twitter)",
+     "url": "https://x.com/Firelightfi"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DefiLlama",
+     "url": "https://defillama.com/protocol/firelight"
+    }
+   ],
+   "social_only": false,
+   "market": {
+    "tvl_usd": 42140689
+   },
+   "score": 30.8,
+   "first_seen": "2026-10-11T02:29:14+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -7515,7 +7605,7 @@
    "market": {},
    "score": 3.4,
    "first_seen": "2026-10-11T02:29:14+00:00",
-   "last_seen": "2026-12-04T14:52:01+00:00",
+   "last_seen": "2026-12-04T22:30:23+00:00",
    "analysis_by": "rules",
    "related_posts": [],
    "gameplay": [],
@@ -8274,14 +8364,14 @@
    "last_seen": "2026-10-13T10:37:13+00:00",
    "analysis_by": "rules",
    "related_posts": [
+    "telegram:airdropfind/130283",
     "telegram:airdrops_io/8085",
     "telegram:airdropfind/130145",
     "telegram:airdropfind/130102",
     "telegram:airdropfind/130095",
     "telegram:airdropfind/130068",
     "telegram:airdropfind/130066",
-    "telegram:airdropfind/130017",
-    "telegram:airdrops_io/8068"
+    "telegram:airdropfind/130017"
    ],
    "gameplay": [],
    "earn": [],
@@ -8553,12 +8643,12 @@
    "last_seen": "2026-10-13T10:37:13+00:00",
    "analysis_by": "rules",
    "related_posts": [
+    "telegram:airdrops_io/8099",
     "telegram:icodrops/25389",
     "news:CBMid0FVX3lxTFBpcnJUV3I3U0JGekJSVzdmeDdFMy02V0JWU1JTSG9kOWFrdzBIUTFjLTVOYnhYN29uby1NRGxGc3RkMk1SaHYweC1mZzdFLV9FdFFHdzh4RG5ma0tOUFlKYXZIZG9RVmxfZnkxbGNjWGRtb1V6ei1F",
     "telegram:airdrops_io/8080",
     "telegram:icodrops/25356",
-    "telegram:airdrops_io/8065",
-    "telegram:icodrops/25317"
+    "telegram:airdrops_io/8065"
    ],
    "gameplay": [],
    "earn": [],
@@ -9364,7 +9454,7 @@
    ],
    "deadline": "2026-10-29T18:00:00+00:00",
    "deadline_zh": "2026/10/29（已截止）",
-   "days_left": -35,
+   "days_left": -36,
    "risk_level": "medium",
    "risk_zh": "中",
    "risks": [
@@ -11614,6 +11704,120 @@
  ],
  "posts": [
   {
+   "id": "telegram:airdropfind/130290",
+   "source": "telegram",
+   "channel": "airdropfind",
+   "url": "https://t.me/airdropfind/130290",
+   "published": "2026-12-04T21:51:32+00:00",
+   "title": "Kiedex TGE 落後了，兄弟，開發者得到了 Liquid Entry BETECEH，就像哈哈📖 來源：https://t.me/ki",
+   "summary": "Kiedex TGE 落後了，兄弟，開發者得到了 Liquid Entry BETECEH，就像哈哈📖 來源：https://t.me/kiedex/59",
+   "original": "Kiedex TGE Mundur bang Devnya kena Liquid Entry BETECEH keknya wkwk 📖 Source: https://t.me/kiedex/59",
+   "projects": [
+    "liquid"
+   ]
+  },
+  {
+   "id": "telegram:airdropfind/130289",
+   "source": "telegram",
+   "channel": "airdropfind",
+   "url": "https://t.me/airdropfind/130289",
+   "published": "2026-12-04T21:33:00+00:00",
+   "title": "DogeOS 有了新的任務線合作夥伴 ➡️ 現已完成：https://quest.dogeos.com/quests 📖 來源：https:",
+   "summary": "DogeOS 有了新的任務線合作夥伴 ➡️ 現已完成：https://quest.dogeos.com/quests 📖 來源：https://x.com/superstakefun/status/2126881055508722151",
+   "original": "DogeOS Have New Questline Partners ➡️ Complete Now: https://quest.dogeos.com/quests 📖 Source: https://x.com/superstakefun/status/2126881055508722151",
+   "projects": []
+  },
+  {
+   "id": "telegram:airdropfind/130288",
+   "source": "telegram",
+   "channel": "airdropfind",
+   "url": "https://t.me/airdropfind/130288",
+   "published": "2026-12-04T20:55:27+00:00",
+   "title": "更新 One Football Club x FanPass 第 2 天 ➡️ 前往：http://fanpass.onefootball.",
+   "summary": "更新 One Football Club x FanPass 第 2 天 ➡️ 前往：http://fanpass.onefootball.com/quests ➖ 完成每日簽到 ➖ 完成 Advent 2 任務 ➖ 下載應用程式 ➖ 使用同一電子郵件登入 ➖ 閱讀一篇文章 ➖ 完成",
+   "original": "Update One Football Club x FanPass Day 2 ➡️ Go To : http://fanpass.onefootball.com/quests ➖ Completed Daily Check-in ➖ Completed Advent 2 Task ➖ Download App ➖ Login whit Same Email ➖ Read an article ➖ Done",
+   "projects": []
+  },
+  {
+   "id": "telegram:airdropfind/130287",
+   "source": "telegram",
+   "channel": "airdropfind",
+   "url": "https://t.me/airdropfind/130287",
+   "published": "2026-12-04T20:35:33+00:00",
+   "title": "更新 Etherbubu 新任務 Etherbubu x The Republic ➡️ 在此完成：https://etherbubu.co",
+   "summary": "更新 Etherbubu 新任務 Etherbubu x The Republic ➡️ 在此完成：https://etherbubu.com/journeys/explore-the-republic 📖 來源：https://x.com/EtherBubu/status/2128127067673727103",
+   "original": "Update Etherbubu New Quest Etherbubu x The Republic ➡️ Completed Here : https://etherbubu.com/journeys/explore-the-republic 📖 Source : https://x.com/EtherBubu/status/2128127067673727103",
+   "projects": []
+  },
+  {
+   "id": "telegram:airdrops_io/8099",
+   "source": "telegram",
+   "channel": "airdrops_io",
+   "url": "https://t.me/airdrops_io/8099",
+   "published": "2026-12-04T19:31:13+00:00",
+   "title": "🛰 空投每週雷達 · 11 月 21 日 → 11 月 27 日 XTEN 分發於 11 月 29 日開始，LayerZero 的零主網於 ",
+   "summary": "🛰 空投每週雷達 · 11 月 21 日 → 11 月 27 日 XTEN 分發於 11 月 29 日開始，LayerZero 的零主網於 11 月 30 日與 ATLAS 一起上線。 VAR 在 Hyperliquid 上有預上市，但尚未在那裡交易。 FLOP 和 GenLayer 開放了他們的測試網，$BUZZ…",
+   "original": "🛰 AIRDROP WEEKLY RADAR · Nov 21 → Nov 27 XTEN distribution starts Nov 29, and LayerZero’s Zero mainnet goes live with ATLAS on Nov 30. VAR has a pre-market on Hyperliquid, but it’s not trading there yet. FLOP and GenLayer opened their testnets, and $BUZZ…",
+   "projects": [
+    "hyperliquid"
+   ]
+  },
+  {
+   "id": "telegram:airdropfind/130285",
+   "source": "telegram",
+   "channel": "airdropfind",
+   "url": "https://t.me/airdropfind/130285",
+   "published": "2026-12-04T19:25:32+00:00",
+   "title": "Elyon鏈密碼：HIDDENCOIN https://airdrop.elyon.network/campaigns/find-the-s",
+   "summary": "Elyon鏈密碼：HIDDENCOIN https://airdrop.elyon.network/campaigns/find-the-secret-code-4",
+   "original": "Elyon Chain Secret Code: HIDDENCOIN https://airdrop.elyon.network/campaigns/find-the-secret-code-4",
+   "projects": []
+  },
+  {
+   "id": "telegram:airdropfind/130284",
+   "source": "telegram",
+   "channel": "airdropfind",
+   "url": "https://t.me/airdropfind/130284",
+   "published": "2026-12-04T18:40:32+00:00",
+   "title": "更新 Chainers 50OO USDT 贈品！第 2 部分已上線 🪂 註冊：https://x.com/ChainersGame/sta",
+   "summary": "更新 Chainers 50OO USDT 贈品！第 2 部分已上線 🪂 註冊：https://x.com/ChainersGame/status/2127780855741370638 ➖ 關注 X ➖ 完成簡單任務 ➖ 放下你的 ERC-20 錢包並標記 3 個朋友 ➖ 完成 📜 截止日期：12 月 4 日",
+   "original": "Update Chainers 50OO USDT GIVEAWAY! PART 2 Is Live 🪂 Register : https://x.com/ChainersGame/status/2127780855741370638 ➖ Follow X ➖ Completed Simple Task ➖ Drop your ERC-20 Wallet and Tag 3 Friend ➖ Done 📜 Deadline: December 4",
+   "projects": []
+  },
+  {
+   "id": "telegram:airdropfind/130282",
+   "source": "telegram",
+   "channel": "airdropfind",
+   "url": "https://t.me/airdropfind/130282",
+   "published": "2026-12-04T17:20:29+00:00",
+   "title": "Moss 私人測試版早期前往",
+   "summary": "Moss 私人測試版早期前往\n🏷 獎勵：最多可贏得 10,000+ USDT 和有限的 OG Pass NFT。\n🪂 註冊：https://beta.moss.site/og-pass-draw\n➖ 使用X登入\n➖ 完成所有任務\n➖ 完成\n📖來源：https://x.com/MossAI_Official/status/2128823340009943227",
+   "original": "Moss Private Beta Early Acces\n🏷 Reward : up to 10,000+ USDT and limited OG Pass NFTs to be won.\n🪂 Register : https://beta.moss.site/og-pass-draw\n➖ Login with X \n➖ Complete All Task\n➖ Done\n📖source: https://x.com/MossAI_Official/status/2128823340009943227",
+   "projects": []
+  },
+  {
+   "id": "telegram:airdrops_io/8098",
+   "source": "telegram",
+   "channel": "airdrops_io",
+   "url": "https://t.me/airdrops_io/8098",
+   "published": "2026-12-04T16:32:14+00:00",
+   "title": "🚨 MEXC 透過 2 場活動免費贈送 30 美元",
+   "summary": "🚨 MEXC 透過 2 場活動免費贈送 30 美元\n前 500 名期貨達到 $10K 即可獲得高達 1,000 USDT 的期貨獎金\n1️⃣ 停放 100 美元 24 小時 → 6 個 USDT（或 25 個 USDT NVDA 位置）\n2️⃣ $100 現貨量 → 12 USDT\n3️⃣ $5K 期貨量 → 12 USDT\n💰 VERITY $70K（截至 UTC 時間 12 月 5 日 08:00） · XTEN $70K（截至 12 月 10 日） · 需要 KYC\n⚠️ 獎勵僅限前 1,300 位使用者，因此遲到 = $0\n🔗airdrops.io/mexc/",
+   "original": "🚨 MEXC gives FREE $30 by 2 campaigns\nThe first 500 to hit $10K in futures can grab up to 1,000 USDT in futures bonus\n1️⃣ Park $100 for 24h → 6 USDT (or a 25 USDT NVDA position)\n2️⃣ $100 spot volume → 12 USDT\n3️⃣ $5K futures volume → 12 USDT\n💰 VERITY $70K (ends Dec 5, 08:00 UTC) · XTEN $70K (ends Dec 10) · KYC required\n⚠️ Rewards are capped to the first 1,300 users, so being late = $0\n🔗 airdrops.io/mexc/",
+   "projects": []
+  },
+  {
+   "id": "telegram:airdropfind/130279",
+   "source": "telegram",
+   "channel": "airdropfind",
+   "url": "https://t.me/airdropfind/130279",
+   "published": "2026-12-04T16:20:35+00:00",
+   "title": "新候補名單：Playkami",
+   "summary": "新候補名單：Playkami\n🪂 註冊：waitlist.playkami.io\n➖ 提交郵件\n➖ 提交電話號碼（可選）\n➖ 完成",
+   "original": "New Waitlist : Playkami \n🪂 Register : waitlist.playkami.io\n➖ Submit Email \n➖ Submit phone number ( optional )\n➖ Done",
+   "projects": []
+  },
+  {
    "id": "telegram:airdrops_io/8097",
    "source": "telegram",
    "channel": "airdrops_io",
@@ -11649,6 +11853,17 @@
     "risex",
     "variational"
    ]
+  },
+  {
+   "id": "news:CBMid0FVX3lxTFBETlNLRF93SHZva2RtbDVwdzJVSmFmUlhsX1RJYjB6ZVpXc2pQOEZ4aU40b21GbjRWNU96NjRDZC1rZ2NhMzNqcXBPLVdKcFVyWXRRN0tmV3hodFU2b1UxTUhXMDJsRGZhSkNOYlhFc2dQbWw1TXY4",
+   "source": "news",
+   "channel": "Google News 空投",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBETlNLRF93SHZva2RtbDVwdzJVSmFmUlhsX1RJYjB6ZVpXc2pQOEZ4aU40b21GbjRWNU96NjRDZC1rZ2NhMzNqcXBPLVdKcFVyWXRRN0tmV3hodFU2b1UxTUhXMDJsRGZhSkNOYlhFc2dQbWw1TXY4?oc=5",
+   "published": "2026-12-04T12:41:00+00:00",
+   "title": "Qern TGE 解釋：代幣分配、空投和發布狀態 - CoinGabbar",
+   "summary": "Qern TGE 解釋：代幣分配、空投與啟動狀態 CoinGabbar",
+   "original": "Qern TGE Explained: Token Distribution, Airdrop and Launch Status - CoinGabbar\nQern TGE Explained: Token Distribution, Airdrop and Launch Status    CoinGabbar",
+   "projects": []
   },
   {
    "id": "telegram:Airdrop/7409",
@@ -11705,6 +11920,17 @@
    "title": "更新集會新活動分享你的冬季貼文➡️在這裡完成：https://app.rally.fun/campaigns/0x6A3A5058a31a6",
    "summary": "更新集會新活動分享你的冬季貼文➡️在這裡完成：https://app.rally.fun/campaigns/0x6A3A5058a31a67BC84D5cc65f25c4C38ab58A7B3📖來源：https://x.com/RallyOnChain/status/2128544149188272232",
    "original": "Update Rally New Campaign Share Your Winter Post ➡️ Completed Here : https://app.rally.fun/campaigns/0x6A3A5058a31a67BC84D5cc65f25c4C38ab58A7B3 📖 Source : https://x.com/RallyOnChain/status/2128544149188272232",
+   "projects": []
+  },
+  {
+   "id": "news:CBMisAFBVV95cUxQVDgwcVRjbjU5REpLcFBCN0dKMm1zVks0TktvWDgtN3AzVEREY3Q2NWtPNVcwTFJDdkFUSlJ0UWVKWGotWjdoSzZCdzlmNVAwRklHRjM0bWdaMk9Uend2WXRNbWp6ZjJQUXJ5eG5mVTA3NTN6bHZUU0RFVENBZ0ZHN3R1Y05KQmNwanQwLWhVblV5Wk9kc2llbG9Gd3plVHMzVkFoVTNSNC1Ldm82enpPdA",
+   "source": "news",
+   "channel": "Google News 空投",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVDgwcVRjbjU5REpLcFBCN0dKMm1zVks0TktvWDgtN3AzVEREY3Q2NWtPNVcwTFJDdkFUSlJ0UWVKWGotWjdoSzZCdzlmNVAwRklHRjM0bWdaMk9Uend2WXRNbWp6ZjJQUXJ5eG5mVTA3NTN6bHZUU0RFVENBZ0ZHN3R1Y05KQmNwanQwLWhVblV5Wk9kc2llbG9Gd3plVHMzVkFoVTNSNC1Ldm82enpPdA?oc=5",
+   "published": "2026-12-04T07:49:59+00:00",
+   "title": "RUJI 向符合條件的使用者空投已完成 - MEXC",
+   "summary": "RUJI 向符合條件的使用者空投已完成 MEXC",
+   "original": "RUJI Airdrop Distribution to Eligible Users Completed - MEXC\nRUJI Airdrop Distribution to Eligible Users Completed    MEXC",
    "projects": []
   },
   {
@@ -13267,6 +13493,17 @@
    "title": "新候補名單：Globe (LayerZero Eco) ➡️ 註冊：https://globemarkets.xyz/?ref=V5VQ3L",
    "summary": "新候補名單：Globe (LayerZero Eco) ➡️ 註冊：https://globemarkets.xyz/?ref=V5VQ3L ➖ 提交電子郵件並驗證 ➖ 連線你的 X 帳戶 ➖ 完成 在 11 月 30 日 ATLAS 上線之前名單上的每個人都成為創始交易者。 📖 來源：https://x.com/globe…",
    "original": "New Waitlist: Globe (LayerZero Eco) ➡️ Register: https://globemarkets.xyz/?ref=V5VQ3L ➖ Submit email & verify ➖ Connect your X account ➖ Done Everyone on the list before ATLAS goes live on 30 Nov becomes a Founding Trader. 📖 Source: https://x.com/globe…",
+   "projects": []
+  },
+  {
+   "id": "news:CBMiZEFVX3lxTFBGNU9SS0FzUzJvbVZYTzZCakhjQ0kxdzlVSkxNUG5ET1BHa1pQRkI0ZzJYRjdQSjl1N1U5enp2VU1ITnFNZkJyMmV3T2hqeUJUNi1jcy02Znh2V0tLRVFabjhBN1Q",
+   "source": "news",
+   "channel": "Google News 空投",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGNU9SS0FzUzJvbVZYTzZCakhjQ0kxdzlVSkxNUG5ET1BHa1pQRkI0ZzJYRjdQSjl1N1U5enp2VU1ITnFNZkJyMmV3T2hqeUJUNi1jcy02Znh2V0tLRVFabjhBN1Q?oc=5",
+   "published": "2026-11-29T20:43:27+00:00",
+   "title": "2026 年即將到來的 Solana 大型空投以及如何領取它們 - Cryptonews",
+   "summary": "2026 年即將到來的 Solana 大型空投以及如何領取它們 Cryptonews",
+   "original": "Big Upcoming Solana Airdrops in 2026 & How to Claim Them - Cryptonews\nBig Upcoming Solana Airdrops in 2026 & How to Claim Them    Cryptonews",
    "projects": []
   },
   {
@@ -14886,151 +15123,6 @@
    "title": "幣安大富翁：黑色星期五狂歡、感恩節，分割 1,000,000 USDC",
    "summary": "幣安大富翁：黑色星期五狂歡、感恩節，分割 1,000,000 USDC\n活動期間，交易、推薦、Earn、Square等產品完成指定任務即可獲得USDC獎勵。任務完成後，獎勵將累積到你的活動進度中。達到相應的獎勵等級即可領取該等級的獎勵，每位使用者最多可獲得 100 USDC。活動總獎池價值 1,000,000 USDC。獎勵遵循先到先得的原則，送完為止。\n👉🏻在這裡瞭解更多\n免責宣告：此功能不適用於",
    "original": "THE BIG BINANCE BONANZA: Black Friday Frenzy, Thanksgiving Giving, Share in 1,000,000 USDC\nDuring the Promotion Period, complete designated tasks on trading, referral, Earn, Square, and other products to earn USDC rewards. Once a task is completed, rewards will be accumulated toward your campaign progress. Reach the corresponding reward tier to claim rewards for that tier, with a maximum of 100 USDC per user. The total campaign prize pool is worth 1,000,000 USDC. Rewards are available on a first-come, first-served basis while supplies last.\n👉🏻Learn more here\nDisclaimer: This is not available f",
-   "projects": []
-  },
-  {
-   "id": "telegram:airdropfind/129964",
-   "source": "telegram",
-   "channel": "airdropfind",
-   "url": "https://t.me/airdropfind/129964",
-   "published": "2026-11-25T09:46:17+00:00",
-   "title": "POLYX 白名單現已開放。",
-   "summary": "POLYX 白名單現已開放。\n你在 Polygon 上的活動可能比你想像的更有價值。\n➡️ 檢查資格：getpolyx.xyz\n➖ 貼上你的地址\n➖ 完成X個任務（只需點選）\n➖ 鎖好你的錢包\n➖ 完成\n📖來源：https://x.com/polyx_market/status/2125408585949794813",
-   "original": "POLYX whitelist is now open.\nYour activity on Polygon could be worth more than you think.\n➡️ Check Eligibility: getpolyx.xyz\n➖ Paste your address\n➖ Complete X tasks (just click)\n➖ Lock in your wallet\n➖ Done\n📖 Source: https://x.com/polyx_market/status/2125408585949794813",
-   "projects": []
-  },
-  {
-   "id": "news:CBMikwFBVV95cUxOSWtweXI2QWFrSmJyOUpOeVNHdFNsSDF5b1dEOGh4Rk95X2F5OHN0U2NnWXRBRnNFajlPZDZFeTZ1SlM1NFd4WU52XzJZekdUQkxxeTZMLTlROW01OXVSLWhTdE9OanBFWUxycUtSMEpRTjByeG1xYnhTTDlqVUoyc2ttaHRJME1UV1c5YnBwT0QxNTg",
-   "source": "news",
-   "channel": "Google News 空投",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSWtweXI2QWFrSmJyOUpOeVNHdFNsSDF5b1dEOGh4Rk95X2F5OHN0U2NnWXRBRnNFajlPZDZFeTZ1SlM1NFd4WU52XzJZekdUQkxxeTZMLTlROW01OXVSLWhTdE9OanBFWUxycUtSMEpRTjByeG1xYnhTTDlqVUoyc2ttaHRJME1UV1c5YnBwT0QxNTg?oc=5",
-   "published": "2026-11-25T09:32:25+00:00",
-   "title": "Lia Labs：瞭解 $LIA 代幣功能和空投計畫 - CoinGabbar",
-   "summary": "Lia Labs：瞭解 $LIA 代幣功能和空投計畫 CoinGabbar",
-   "original": "Lia Labs: Understanding $LIA Token Features and Airdrop Plans - CoinGabbar\nLia Labs: Understanding $LIA Token Features and Airdrop Plans    CoinGabbar",
-   "projects": []
-  },
-  {
-   "id": "telegram:airdropfind/129963",
-   "source": "telegram",
-   "channel": "airdropfind",
-   "url": "https://t.me/airdropfind/129963",
-   "published": "2026-11-25T09:10:14+00:00",
-   "title": "提醒 Qern 籌集了 1000 萬美元 還剩 18 天 早期 QEN 空投仍在進行中，您可以在這裡加入：https://t.me/aird",
-   "summary": "提醒 Qern 籌集了 1000 萬美元 還剩 18 天 早期 QEN 空投仍在進行中，你可以在這裡加入：https://t.me/airdropfind/128569 📖 來源：https://x.com/QernApp/status/2121901519205443",
-   "original": "Reminder Qern Raised $10M 18 DAYS LEFT Early-stage QEN Airdrop on Airdrop Still Live,You Can Join Here : https://t.me/airdropfind/128569 📖 Source : https://x.com/QernApp/status/2121901519205544391",
-   "projects": []
-  },
-  {
-   "id": "telegram:binance_announcements/9167",
-   "source": "telegram",
-   "channel": "binance_announcements",
-   "url": "https://t.me/binance_announcements/9167",
-   "published": "2026-11-25T09:02:10+00:00",
-   "title": "現貨交易比賽第11季：交易瓜分高達5,000,000 NIGHT代幣券",
-   "summary": "現貨交易比賽第11季：交易瓜分高達5,000,000 NIGHT代幣券\n幣安很高興推出現貨交易錦標賽，符合條件的使用者將有機會分享總獎金池為 5,000,000 NIGHT 的代幣代金券！ \n此外，幣安還推出限時「衝刺獎勵」——交易越多，額外獎勵就越高！\n👉🏻在這裡瞭解更多\n免責宣告：這不適用於歐洲經濟區的使用者。",
-   "original": "Spot Trading Tournament Season 11: Trade to Share Up to 5,000,000 NIGHT Token Vouchers\nBinance is thrilled to launch a Spot Trading Tournament where eligible users will have a chance to share a total prize pool of 5,000,000 NIGHT in token vouchers! \nIn addition, Binance is introducing a “Sprint Reward” for a limited period – the more you trade, the higher your extra rewards!\n👉🏻 Learn more here \nDisclaimer: This is not available for users in the EEA.",
-   "projects": []
-  },
-  {
-   "id": "telegram:airdropfind/129962",
-   "source": "telegram",
-   "channel": "airdropfind",
-   "url": "https://t.me/airdropfind/129962",
-   "published": "2026-11-25T08:40:42+00:00",
-   "title": "新候補名單：Globe（LayerZero Eco）",
-   "summary": "新候補名單：Globe（LayerZero Eco）\n➡️註冊：https://globemarkets.xyz/?ref=V5VQ3L\n➖ 提交電子郵件並驗證\n➖ 連線你的 X 帳戶\n➖ 完成\n在 11 月 30 日 ATLAS 上線之前名單上的每個人都成為創始交易員。\n📖來源：https://x.com/globemkts/status/2125247317234299148",
-   "original": "New Waitlist: Globe (LayerZero Eco)\n➡️ Register: https://globemarkets.xyz/?ref=V5VQ3L\n➖ Submit email & verify\n➖ Connect your X account\n➖ Done\nEveryone on the list before ATLAS goes live on 30 Nov becomes a Founding Trader.\n📖 Source: https://x.com/globemkts/status/2125247317234299148",
-   "projects": []
-  },
-  {
-   "id": "telegram:airdropfind/129961",
-   "source": "telegram",
-   "channel": "airdropfind",
-   "url": "https://t.me/airdropfind/129961",
-   "published": "2026-11-25T08:10:13+00:00",
-   "title": "新 RLP 活動上線 4 個新活動，每個活動有 60,000 個 RLP，從您在加密貨幣中最幸運的一天到您最糟糕的黑色星期五購買！ 5 個 ",
-   "summary": "新 RLP 活動上線 4 個新活動，每個活動有 60,000 個 RLP，從你在加密貨幣中最幸運的一天到你最糟糕的黑色星期五購買！ 5 個 RLP 活動已於今天開始最後一次活動，因此請在週五之前再次發布。我們走吧！ app.rally.fun/活動…",
-   "original": "New Rlp Campaigns Are Live 4 new campaigns with 60,000 RLPs each, from your luckiest day in crypto to your worst Black Friday buy! And the 5 RLP campaigns already live start their last period today, so post again before Friday. Let's gooo! app.rally.fun/campaigns…",
-   "projects": []
-  },
-  {
-   "id": "telegram:airdropfind/129958",
-   "source": "telegram",
-   "channel": "airdropfind",
-   "url": "https://t.me/airdropfind/129958",
-   "published": "2026-11-25T06:33:51+00:00",
-   "title": "新測試網：Buzzchain 測試線上線 🪂 報名：https://testnet.buzzchain.xyz/ ➖ 連線帳戶 X ➖ 連線",
-   "summary": "新測試網：Buzzchain 測試線上線 🪂 報名：https://testnet.buzzchain.xyz/ ➖ 連線帳戶 X ➖ 連線新錢包 ➖ 領取水龍頭（Faucet，免費領測試幣） ETH Sepolia ➖ 前往驗證器 ➖ 領取 BUZZ 和權益 ➖ 完成",
-   "original": "New Testnet : Buzzchain Testnet Live 🪂 Register : https://testnet.buzzchain.xyz/ ➖ Connect Account X ➖ Connect New Wallet ➖ Claim Faucet ETH Sepolia ➖ Go to Validator ➖ Claim BUZZ and Stake ➖ Done",
-   "projects": []
-  },
-  {
-   "id": "telegram:binance_announcements/9165",
-   "source": "telegram",
-   "channel": "binance_announcements",
-   "url": "https://t.me/binance_announcements/9165",
-   "published": "2026-11-25T05:52:17+00:00",
-   "title": "幣安錢包推出扭蛋：開啟禮包並展示真實的分級集換式卡牌",
-   "summary": "幣安錢包推出扭蛋：開啟禮包並展示真實的分級集換式卡牌\n幣安錢包整合了對 Renaiss 協議的前往，以啟動 Gacha，這是一種開包功能，可將收藏交易卡帶入你的幣安錢包。支付一定的價格即可開啟包裝，並展示一張真實的、經過專業分級的實體卡。你持有的是實體卡的鏈上數位證書，可以在BNB智慧鏈上驗證。\n👉🏻在這裡瞭解更多\n免責宣告：這不適用於歐洲經濟區的使用者。",
-   "original": "Introducing Gacha on Binance Wallet: Open Packs and Reveal Real, Graded Trading Cards\nBinance Wallet has integrated access to the Renaiss Protocol to launch Gacha, a pack-opening feature that brings collectible trading cards to your Binance Wallet. Pay a set price to open a pack and reveal a real, professionally graded physical card. What you hold is the on-chain digital certificate of that physical card, verifiable on BNB Smart Chain.\n👉🏻 Learn more here \nDisclaimer: This is not available for users in the EEA.",
-   "projects": []
-  },
-  {
-   "id": "telegram:airdropfind/129957",
-   "source": "telegram",
-   "channel": "airdropfind",
-   "url": "https://t.me/airdropfind/129957",
-   "published": "2026-11-25T05:45:01+00:00",
-   "title": "更新 Hooja Mint 遷移至 OpenSea 在該平臺上的兩次鑄幣測試失敗後，Hooja 不再透過 UnVault 啟動，並已將其鑄幣",
-   "summary": "更新 Hooja Mint 遷移至 OpenSea 在該平臺上的兩次鑄幣測試失敗後，Hooja 不再透過 UnVault 啟動，並已將其鑄幣遷移至 OpenSea。 • GTD 和 FCFS 現貨保持不變 • NFT 和代幣分配保持原樣 • 檢查…",
-   "original": "Update Hooja Mint Moves to OpenSea Hooja is no longer launching through UnVault and has moved its mint to OpenSea, after two failed test mints on that platform. • GTD and FCFS spots carry over unchanged • NFTs and token allocations stay as they are • Check…",
-   "projects": []
-  },
-  {
-   "id": "telegram:airdropfind/129956",
-   "source": "telegram",
-   "channel": "airdropfind",
-   "url": "https://t.me/airdropfind/129956",
-   "published": "2026-11-25T05:15:01+00:00",
-   "title": "更新 Zxoxo 第 1 季快照：11 月 24 日，23:59 UTC。重要的是： • mZXO 在鏈上宣告 • mZXO 透過 Laye",
-   "summary": "更新 Zxoxo 第 1 季快照：11 月 24 日，23:59 UTC。重要的是： • mZXO 在鏈上宣告 • mZXO 透過 LayerZero 封包傳送，1.25x • 裝置挖礦 • 存取訊號 TGE：11 月 30 日，上市價格為 0.04 美元。 60% 在 TGE 上解鎖，其餘的則在 60 天內流通。 📖 來源：...",
-   "original": "Update Zxoxo Season 1 snapshot: 24 Nov, 23:59 UTC. What counts: • mZXO claimed on-chain • mZXO sent by LayerZero packet, 1.25x • Device mining • Access signal TGE: 30 Nov. Listing at $0.04. 60% unlocks at TGE, the rest streams over 60 days. 📖 Source:…",
-   "projects": []
-  },
-  {
-   "id": "telegram:icodrops/25344",
-   "source": "telegram",
-   "channel": "ICODrops",
-   "url": "https://t.me/icodrops/25344",
-   "published": "2026-11-25T05:06:41+00:00",
-   "title": "Polymarket 在協議 V2 上推出第一個市場",
-   "summary": "Polymarket 在協議 V2 上推出第一個市場\n第一個 V2 市場涵蓋山寨幣和天氣。 Polymarket 要求整合商在推出期間支援 V1 和 V2。針對 5 分鐘 BTC 上漲/下跌市場的 15 分鐘 V2 測試視窗定於 11 月 24 日 18:00 UTC。\nhttps://x.com/Polymarket/status/2124951396776829228",
-   "original": "Polymarket launches its first markets on Protocol V2\nThe first V2 markets cover altcoins and weather. Polymarket asked integrators to support V1 and V2 during the rollout. A 15-minute V2 test window for five-minute BTC up/down markets is set for November 24 at 18:00 UTC.\nhttps://x.com/Polymarket/status/2124951396776829228",
-   "projects": [
-    "polymarket"
-   ]
-  },
-  {
-   "id": "telegram:icodrops/25343",
-   "source": "telegram",
-   "channel": "ICODrops",
-   "url": "https://t.me/icodrops/25343",
-   "published": "2026-11-25T04:35:55+00:00",
-   "title": "LayerZero 在 Zero 主網之前開放 ZRO 質押",
-   "summary": "LayerZero 在 Zero 主網之前開放 ZRO 質押\nLayerZero 基金會表示，它將按照與其他參與者相同的條件質押 1 億個 ZRO。創世前權益將於 11 月 30 日產生 Zero 的第一個區塊，屆時獎勵開始累積。所有股份將於 2027 年 3 月 31 日解鎖。\nhttps://x.com/LayerZero_Core/status/2124918575127462399",
-   "original": "LayerZero opens ZRO staking ahead of Zero mainnet\nThe LayerZero Foundation says it will stake 100M ZRO on the same terms as other participants. Pre-genesis stake will produce Zero’s first blocks on November 30, when rewards start accruing. All stake unlocks March 31, 2027.\nhttps://x.com/LayerZero_Core/status/2124918575127462399",
-   "projects": []
-  },
-  {
-   "id": "telegram:airdropfind/129946",
-   "source": "telegram",
-   "channel": "airdropfind",
-   "url": "https://t.me/airdropfind/129946",
-   "published": "2026-11-25T04:10:09+00:00",
-   "title": "更新 Asentum 我們的生態系統充滿了賺取 XP 的其他方式，從去中心化交易到遊戲和預測市場。",
-   "summary": "更新 Asentum 我們的生態系統充滿了賺取 XP 的其他方式，從去中心化交易到遊戲和預測市場。",
-   "original": "Update Asentum Our ecosystem is full of additional ways to earn XP, from decentralized trading to games and prediction markets.",
    "projects": []
   }
  ]
