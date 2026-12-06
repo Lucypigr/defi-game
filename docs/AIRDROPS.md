@@ -1,6 +1,6 @@
 # 空投 / P2E 項目清單
 
-最後更新：2026-12-05T18:01:22+00:00（自動產生，請勿手動修改）
+最後更新：2026-12-06T00:10:24+00:00（自動產生，請勿手動修改）
 
 > ⚠️ 本清單由程式自動整理，不構成投資建議。任何要求你提供助記詞 / 私鑰的都是詐騙。
 
@@ -67,11 +67,11 @@
 | [3F](https://www.3f.xyz/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | 3F 是一種基於 Morpho 建立的保險庫協議，可讓你利用代幣化 RWA 的槓桿風險。 |
 | [Project 0](https://x.com/project0) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Project 0 是一家 DeFi 原生主要經紀公司，允許使用者在多個場所以其整個 DeFi 投資組合進行借款。 |
 | [Yuzu Money](https://app.yuzu.money) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | 一種超額抵押的穩定幣，由精心策劃的鏈上策略支援，旨在提供 DeFi 中最高的收益率。使用者可以抵押 yzUSD 來獲得有收益的 syzUSD。 yzPP 的存款人接受基礎策略的首次 |
-| [Fira](https://www.fira.money/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Fixed-rate lending and borrowing, onchain. Lock rates. Sell yield. Exit anytime. |
+| [Fira](https://www.fira.money/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | 鏈上固定利率借貸。鎖定利率。賣出收益率。隨時退出。 |
 | [Firelight](https://firelight.finance/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Firelight是Flare上的鏈上DeFi覆蓋協定。 Staked FXRP 支援針對特定協議故障的承保，事件由獨立風險聯盟驗證，且質押資本可能會大幅削減以支付資金。 |
 | [ArenaDAO](https://arenadao.live/en/?utm_source=dropstab&utm_medium=display&utm_campaign=paid_media_jul&utm_content=article) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | ArenaDAO（https://arenadao.live/）是 BNB 鏈上的遊戲化 DeFi 協議，其中兩個 meme 代幣在競技場中進行正面競爭。使用者可以加入任何一方，在 |
 
-## P2E 邊玩邊賺遊戲（22）
+## P2E 邊玩邊賺遊戲（23）
 
 | 項目 | 狀態 | 支撐 | 難度 | 費用 | 風險 | 簡介 |
 |---|---|---|---|---|---|---|
@@ -97,3 +97,4 @@
 | [Pixie Chess](https://www.pixiechess.xyz/) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Pixie Chess 是由 Paradigm 支援的新版本國際象棋。收集獨特的棋子並參加錦標賽來賺取真錢。 |
 | [Fren Pet](https://frenpet.xyz) | 進行中 | 未知 / 無公開投資方 | ★★ | 僅需 Gas 手續費 | 中 | 在 Base 鏈上養電子寵物：每天餵食、訓練、和別人的寵物對戰，有機會分到 ETH。 |
 | [Big Time](https://bigtime.gg) | 進行中 | 未知 / 無公開投資方 | ★★★ | 免費 | 中 | 多人動作 RPG：組隊穿越時空打副本、刷裝備，遊戲本身免費，打怪會掉落代幣和 NFT。 |
+| [Power Protocol](https://www.coingecko.com/en/coins/power-protocol) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | 遊戲已上線，代幣已在交易所流通（玩遊戲賺取代幣 / NFT） |
