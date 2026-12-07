@@ -1,6 +1,6 @@
 # 空投 / P2E 項目清單
 
-最後更新：2026-12-06T17:54:44+00:00（自動產生，請勿手動修改）
+最後更新：2026-12-07T00:16:23+00:00（自動產生，請勿手動修改）
 
 > ⚠️ 本清單由程式自動整理，不構成投資建議。任何要求你提供助記詞 / 私鑰的都是詐騙。
 
@@ -23,9 +23,9 @@
 | [Browser Cash](https://www.browser.cash/) | 進行中 | 頂級機構支持 | ★★★ | 免費 | 低 | Browser Cash是一個建構分散式瀏覽器網路的網路超級智慧實驗室。下載Browser Cash應用程式開始被動賺錢。 |
 | [Solayer](https://forms.gle/uZLcUpiveckkExsZ7) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | Solayer 正在 Solana 上原生建構重質押網路。加入 Basement——由創作者、教育者和社群建設者組成的集體，為 Solayer 奠定基礎。 |
 | [Strata](https://dropstab.com/coins/strata) | 進行中 | 知名機構支持 | ★ | 免費 | 低 | Strata 是一個將結構化收益產品引入任何鏈上或鏈下收益策略的協議。作為流動性提供者加入 Strata 積分計劃，以在未來賺取獎勵。 |
+| [Cycles](https://beta.cycles.money/auth/login) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | Cycles（https://beta.cycles.money/auth/login）是一個專為多邊債務清理和流動性最佳化而設計的開放協議。該團隊目前正在執行測試版，讓早期使用者 |
 | [FOMO](https://t.me/fomo/app?startapp) | 進行中 | 知名機構支持 | ★ | 免費 | 低 | 目前，FOMO（https://t.me/fomo/app?startapp）處於內測階段。若要申請永續交易封閉測試版，請加入候補名單。 |
 | [SimpleChain](https://task.simplechain.com/) | 進行中 | 知名機構支持 | ★ | 免費 | 低 | SimpleChain 是 RWA 的機構作業系統。測試網活動正式上線 - 完成測試網任務，賺取積分，並有資格獲得未來的代幣分配。 |
-| [Cycles](https://beta.cycles.money/auth/login) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | Cycles（https://beta.cycles.money/auth/login）是一個專為多邊債務清理和流動性最佳化而設計的開放協議。該團隊目前正在執行測試版，讓早期使用者 |
 | [Liquid](https://tryliquid.xyz/) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Liquid 將交易、收益和新聞整合到專為速度、透明度和高階使用者設計的無縫行動體驗中。在行動應用程式中進行交易並賺取積分。 |
 | [BULK](https://x.com/bulktrade/status/2061445961621086244?s=20) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Bulk Trade（https://early.bulk.trade/deposit?ref=dropstab）是一個基於 Solana 的永續 DEX，目前正在進行早期存款活動 |
 | [Extended (prev. X10)](https://app.extended.exchange/perp) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Extended 是一個 Perp DEX，由前 Revolut 團隊建造。透過自然交易活動賺取積分、提供流動性並邀請朋友。 |
@@ -66,9 +66,9 @@
 | [b14g](https://www.b14g.xyz/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | b14g 是 Bitcoin 的模組化雙質押層，允許協議使用 BTC 及其原生代幣保護其網路，從而減少拋售壓力、提高代幣效用並提高永續性。 |
 | [3F](https://www.3f.xyz/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | 3F 是一種基於 Morpho 建立的保險庫協議，可讓你利用代幣化 RWA 的槓桿風險。 |
 | [Project 0](https://x.com/project0) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Project 0 是一家 DeFi 原生主要經紀公司，允許使用者在多個場所以其整個 DeFi 投資組合進行借款。 |
-| [Firelight](https://firelight.finance/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Firelight是Flare上的鏈上DeFi覆蓋協定。 Staked FXRP 支援針對特定協議故障的承保，事件由獨立風險聯盟驗證，且質押資本可能會大幅削減以支付資金。 |
 | [Yuzu Money](https://app.yuzu.money) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | 一種超額抵押的穩定幣，由精心策劃的鏈上策略支援，旨在提供 DeFi 中最高的收益率。使用者可以抵押 yzUSD 來獲得有收益的 syzUSD。 yzPP 的存款人接受基礎策略的首次 |
 | [Fira](https://www.fira.money/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | 鏈上固定利率借貸。鎖定利率。賣出收益率。隨時退出。 |
+| [Firelight](https://firelight.finance/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Firelight是Flare上的鏈上DeFi覆蓋協定。 Staked FXRP 支援針對特定協議故障的承保，事件由獨立風險聯盟驗證，且質押資本可能會大幅削減以支付資金。 |
 | [ArenaDAO](https://arenadao.live/en/?utm_source=dropstab&utm_medium=display&utm_campaign=paid_media_jul&utm_content=article) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | ArenaDAO（https://arenadao.live/）是 BNB 鏈上的遊戲化 DeFi 協議，其中兩個 meme 代幣在競技場中進行正面競爭。使用者可以加入任何一方，在 |
 
 ## P2E 邊玩邊賺遊戲（23）
