@@ -1,23 +1,24 @@
 # 空投 / P2E 項目清單
 
-最後更新：2026-12-07T22:54:51+00:00（自動產生，請勿手動修改）
+最後更新：2026-12-08T10:58:30+00:00（自動產生，請勿手動修改）
 
 > ⚠️ 本清單由程式自動整理，不構成投資建議。任何要求你提供助記詞 / 私鑰的都是詐騙。
 
 
-## DeFi / 加密貨幣空投（61）
+## DeFi / 加密貨幣空投（62）
 
 | 項目 | 狀態 | 支撐 | 難度 | 費用 | 風險 | 簡介 |
 |---|---|---|---|---|---|---|
 | [Arcium](https://rtg.arcium.com/) | 可領取 | 頂級機構支持 | ★★ | 未知 | 低 | Arcium正在建構一個加密且完全去中心化的超級電腦。 RTG 入口網站和資格檢查器已上線。第一波資格現已揭曉 - 探索 RTG 並獲得下一波資格。 |
 | [Superform](https://claim.superformfoundation.org/) | 可領取 | 頂級機構支持 | ★★ | 未知 | 低 | Superform 是一款跨鏈收益路由器，其建置使你不必擔心橋樑或網路。 $UP代幣現已上線，你可以領取空投。 |
+| [MX Token](https://www.mexc.com/token-airdrop?utm_source=dropstab&utm_medium=listing) | 進行中 | 知名機構支持 | ★★ | 免費 | 低 | MEXC Airdrop+ (https://www.mexc.com/token-airdrop?utm_source=dropstab&utm_medium=listing)  |
 | [Kaito](https://kaito.ai/studio) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | Kaito Studio是Kaito AI推出的策劃創作者行銷平臺。開始作為大使為專案做出貢獻，以獲得各種獎勵。 |
 | [Polymarket](https://polymarket.com/perps) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | 世界上最大的預測市場正在推出自己的perps。加入候補名單即可搶先體驗。 |
 | [Backpack](https://backpack.exchange/bp-claim) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | 檢查你的 Backpack ($BP) 空投分配並領取你的份額。 |
 | [BitRobot](https://app.youform.com/forms/omzetnvh) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | BitRobot 的建立是為了利用加密貨幣激勵來推進嵌入式人工智慧研究。加入 TeleArms 候補名單，幫助教導機器人如何移動、抓取物體以及與物體互動，並獲得獎勵。 |
 | [Perle Labs](https://app.perle.xyz/) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | Perle Labs 正在為高風險的人工智慧系統建立經過人工驗證的資料基礎設施。為第一季的可驗證人工智慧訓練做出貢獻。 |
-| [Dow Protocol](https://app.dowprotocol.com/points) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | DowProtocol 是一個用於支付和現實世界資產的鏈上平臺。 |
 | [TermiX](https://www.agent.family) | 進行中 | 頂級機構支持 | ★★ | 免費 | 低 | TermiX是一個鏈上市場，人工智慧代理可以透過區塊鏈找到工作、完成任務並接收付款。該專案從 YZi Labs（幣安實驗室）籌集了 100 萬美元，目前正在進行積分活動，積分預計將 |
+| [Dow Protocol](https://app.dowprotocol.com/points) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | DowProtocol 是一個用於支付和現實世界資產的鏈上平臺。 |
 | [RateX](https://claim.rate-x.io/) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | RateX空投頁面已上線。超過 42,000 個地址符合資格，涵蓋所有獲得 RateX 積分的使用者的 84%。檢查你的分配並領取你的空投。 |
 | [DoubleZero](https://doublezero.xyz/ecosystem#ambassadors) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | DoubleZero是專為高效能區塊鏈設計的全球光纖網路。透過製作教育內容並透過社群管道分享來支援 DoubleZero。 |
 | [Browser Cash](https://www.browser.cash/) | 進行中 | 頂級機構支持 | ★★★ | 免費 | 低 | Browser Cash是一個建構分散式瀏覽器網路的網路超級智慧實驗室。下載Browser Cash應用程式開始被動賺錢。 |
@@ -53,12 +54,12 @@
 | [Doppler Finance](https://x.com/doppler_fi) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★ | 需投入資金 | 中 | XRP 收益平台：把 XRP 存進金庫，由專業交易策略幫你賺利息，並累積 Doppler 積分。 |
 | [Shift DeFi](https://shiftdefi.com/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★ | 未知 | 中 | 非託管 DeFi 平臺為投資組合建構、風險管理和鏈上收益提供製度方法 |
 | [Noon](https://app.noon.capital) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★ | 未知 | 中 | Noon 是一種收益最佳化協議，可產生 Delta 中性回報，最大化治理代幣效用，並確保公平、可持續的價值分配 |
-| [Project X](https://x.com/prjx_hl) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★ | 未知 | 中 | Project X 建立在這樣的信念之上：科技正變得越來越商品化，而 DeFi 的下一個時代將透過在分發、激勵設計和使用者體驗方面的創新來贏得。 |
+| [Project X](https://www.prjx.com) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★ | 未知 | 中 | Project X 建立在這樣的信念之上：科技正變得越來越商品化，而 DeFi 的下一個時代將透過在分發、激勵設計和使用者體驗方面的創新來贏得。 |
 | [Flop Labs](https://faucet.flop.network/) | 進行中 | 未知 / 無公開投資方 | ★★★★★ | 需投入資金 | 高 | FLOP Network 是一個去中心化的第 1 層區塊鏈，專為人工智慧驅動的經濟而設計。它建立了一個鏈上市場，人工智慧代理可以從 GPU 提供者購買運算能力，而驗證器則驗證已完成 |
 | [Bullpen](https://dropstab.com/coins/bullpen) | 進行中 | 未知 / 無公開投資方 | ★★★★ | 需投入資金 | 高 | Bullpen是鏈上市場的非託管交易終端。與平臺互動並賺取積分。 |
 | [Ventuals](https://app.ventuals.com/markets) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Ventuals 建立在 Hyperliquid 成熟的 perps 訂單基礎設施之上。從交易活動中賺取積分，並透過持有 vHYPE 獲得提升。 |
 | [Nado](https://app.nado.xyz/perpetuals) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Nado是一個去中心化交易所，將現貨交易、永續合約和貨幣市場整合到一個平臺中。加入公開測試第 1 季並開始賺取積分。 |
-| [Tydro](https://app.tydro.com/) | 進行中 | 未知 / 無公開投資方 | ★★★★ | 需投入資金 | 高 | Tydro 是 Ink 的原生借貸協議 - 一個信貸市場，旨在使 Ink 上的每項資產都具有生產力。提供和借用資產來賺取與未來 INK 空投相關的積分。 |
+| [Tydro](https://tydro.com/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Tydro是一個針對鏈上資本市場的非託管借貸協議。由 Aave 支援並基於 Ink 構建 |
 | [Current](https://www.current.finance/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Current是Sui上所有未來資產的資本效率層。一鍵倍增收益，隔離借貸市場，你的資金從未如此辛苦。 |
 | [Dango](https://dango.exchange/trade) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Dango是DeFi交易平臺，建立在自己的區塊鏈上，用於快速、公平、無縫的加密貨幣交易。在 Dango 上交易 Perps 並賺取積分。 |
 | [infiniFi](https://x.com/infiniFi) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | infiniFi 正在透過在鏈上重建現代銀行基礎設施來構建去中心化金融的未來。透過將流動性和非流動性資產合併到具有透明部分準備金的資本效率系統中，infiniFi 可以在不增加系統 |
