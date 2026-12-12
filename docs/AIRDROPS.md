@@ -1,6 +1,6 @@
 # 空投 / P2E 項目清單
 
-最後更新：2026-12-11T09:17:15+00:00（自動產生，請勿手動修改）
+最後更新：2026-12-12T02:34:47+00:00（自動產生，請勿手動修改）
 
 > ⚠️ 本清單由程式自動整理，不構成投資建議。任何要求你提供助記詞 / 私鑰的都是詐騙。
 
@@ -30,8 +30,8 @@
 | [Liquid](https://tryliquid.xyz/) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Liquid 將交易、收益和新聞整合到專為速度、透明度和高階使用者設計的無縫行動體驗中。在行動應用程式中進行交易並賺取積分。 |
 | [BULK](https://x.com/bulktrade/status/2061445961621086244?s=20) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Bulk Trade（https://early.bulk.trade/deposit?ref=dropstab）是一個基於 Solana 的永續 DEX，目前正在進行早期存款活動 |
 | [Extended (prev. X10)](https://app.extended.exchange/perp) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Extended 是一個 Perp DEX，由前 Revolut 團隊建造。透過自然交易活動賺取積分、提供流動性並邀請朋友。 |
+| [predict.fun](https://dropstab.com/coins/predict-fun) | 進行中 | 頂級機構支持 | ★★★★ | 需投入資金 | 中 | Predict.fun是一個專注於預測市場的平臺。透過與平臺互動（出價、持倉）開始賺取預測點 (PP)。 |
 | [N1 Chain (ex. Layer N)](https://app.n1.xyz/rewards?page=points) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | N1Chain 是一個 Layer 1 區塊鏈，專為快速且可擴充套件的鏈上應用程式而建立。 N1 積分是一項獎勵計劃，每週發放 7,500 萬積分，持續 26 週。 |
-| [predict.fun (Pre-Market)](https://dropstab.com/coins/predict-fun) | 進行中 | 頂級機構支持 | ★★★★ | 需投入資金 | 中 | Predict.fun是一個專注於預測市場的平臺。透過與平臺互動（出價、持倉）開始賺取預測點 (PP)。 |
 | [Valantis](https://dropstab.com/coins/valantis) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Valantis 是 LST 特定的 DEX，圍繞著自己的本地 LST stHYPE。所有 stHYPE 活動和 Valantis 池都有資格每週賺取積分。 |
 | [worm.wtf](https://www.worm.wtf/) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Worm.wtf 是 Solana 上的一個由創作者驅動的平臺，使任何人都可以啟動無需許可的預測市場。交易你的見解並建立你自己的預測市場。 |
 | [D3](https://app.doma.xyz/) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | D3 的使命是透過無縫連線 Web 1-3 徹底改變域名產業。 《多瑪》第 0 季已上線。與主網互動並賺取積分。 |
@@ -66,12 +66,12 @@
 | [b14g](https://www.b14g.xyz/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | b14g 是 Bitcoin 的模組化雙質押層，允許協議使用 BTC 及其原生代幣保護其網路，從而減少拋售壓力、提高代幣效用並提高永續性。 |
 | [3F](https://www.3f.xyz/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | 3F 是一種基於 Morpho 建立的保險庫協議，可讓你利用代幣化 RWA 的槓桿風險。 |
 | [Project 0](https://x.com/project0) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Project 0 是一家 DeFi 原生主要經紀公司，允許使用者在多個場所以其整個 DeFi 投資組合進行借款。 |
+| [Firelight](https://firelight.finance/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Firelight是Flare上的鏈上DeFi覆蓋協定。 Staked FXRP 支援針對特定協議故障的承保，事件由獨立風險聯盟驗證，且質押資本可能會大幅削減以支付資金。 |
 | [Yuzu Money](https://app.yuzu.money) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | 一種超額抵押的穩定幣，由精心策劃的鏈上策略支援，旨在提供 DeFi 中最高的收益率。使用者可以抵押 yzUSD 來獲得有收益的 syzUSD。 yzPP 的存款人接受基礎策略的首次 |
 | [Fira](https://www.fira.money/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | 鏈上固定利率借貸。鎖定利率。賣出收益率。隨時退出。 |
-| [Firelight](https://firelight.finance/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Firelight是Flare上的鏈上DeFi覆蓋協定。 Staked FXRP 支援針對特定協議故障的承保，事件由獨立風險聯盟驗證，且質押資本可能會大幅削減以支付資金。 |
 | [ArenaDAO](https://arenadao.live/en/?utm_source=dropstab&utm_medium=display&utm_campaign=paid_media_jul&utm_content=article) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | ArenaDAO（https://arenadao.live/）是 BNB 鏈上的遊戲化 DeFi 協議，其中兩個 meme 代幣在競技場中進行正面競爭。使用者可以加入任何一方，在 |
 
-## P2E 邊玩邊賺遊戲（23）
+## P2E 邊玩邊賺遊戲（22）
 
 | 項目 | 狀態 | 支撐 | 難度 | 費用 | 風險 | 簡介 |
 |---|---|---|---|---|---|---|
@@ -87,14 +87,13 @@
 | [Ronin](https://creators.roninchain.com/) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | RON 是 Ronin 鏈的生態系統代幣。它最終將用於支付 Axie Infinity 和鏈上託管的未來遊戲/產品的 Gas 費並保護網路安全。 |
 | [Capybobo](https://capybobo.io) | 進行中 | 知名機構支持 | ★ | 免費 | 中 | Telegram 上的放置 RPG：養水豚角色、闖地下城關卡、做任務拿獎勵。 |
 | [CARV](https://carv.io) | 進行中 | 知名機構支持 | ★★ | 免費 | 中 | 遊戲數據平台 CARV 的「CARV Play」：在上面玩遊戲、做每週任務累積經驗，換 CARV 代幣。 |
-| [HYBUX](https://discord.com/invite/hyfoundation) | 進行中 | 頂級機構支持 | ★ | 需付費 / 購買 | 中 | HYTOPIA 是使用者生成遊戲的下一代發展 - 一個開放的、創作者優先的平臺，任何人都可以立即在瀏覽器中建立、分享和玩遊戲。 HYTOPIA 由 Temptranquil 和 A |
 | [GMT](https://stepn.com) | 進行中 | 頂級機構支持 | ★★ | 需付費 / 購買 | 中 | STEPN「邊走邊賺」：穿上 NFT 運動鞋出門走路或跑步，就能賺代幣。 |
+| [HYBUX](https://discord.com/invite/hyfoundation) | 進行中 | 頂級機構支持 | ★ | 需付費 / 購買 | 中 | HYTOPIA 是使用者生成遊戲的下一代發展 - 一個開放的、創作者優先的平臺，任何人都可以立即在瀏覽器中建立、分享和玩遊戲。 HYTOPIA 由 Temptranquil 和 A |
 | [Decentraland](https://decentraland.org) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | 3D 虛擬世界（元宇宙），可以免費逛街、參加演唱會和活動、玩小遊戲，偏社交娛樂，賺錢機會比較少。 |
 | [Notcoin](https://t.me/notcoin_bot) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | 曾經爆紅的 Telegram「點擊挖礦」遊戲，2024 年已經發幣；現在主要是做任務、參加社群活動。 |
 | [Aria.AI](https://playariagame.com) | 進行中 | 未知 / 無公開投資方 | ★★ | 免費 | 中 | 日系動漫風的手機動作 RPG，加入 AI 遊戲主持人，另外有 Telegram 小遊戲。 |
 | [DEAPCOIN](https://playmining.com) | 進行中 | 未知 / 無公開投資方 | ★★ | 免費 | 中 | 日本 / 新加坡公司 DEA 的遊戲平台「PlayMining」：玩平台上的小遊戲賺 DEAPcoin (DEP)。 |
 | [Audiera](https://audiera.fi) | 進行中 | 未知 / 無公開投資方 | ★★ | 免費 | 中 | 經典跳舞遊戲「勁舞團 (Audition)」的區塊鏈新版：跟著節奏按鍵跳舞對戰。 |
 | [Pixie Chess](https://www.pixiechess.xyz/) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Pixie Chess 是由 Paradigm 支援的新版本國際象棋。收集獨特的棋子並參加錦標賽來賺取真錢。 |
-| [Fren Pet](https://frenpet.xyz) | 進行中 | 未知 / 無公開投資方 | ★★ | 僅需 Gas 手續費 | 中 | 在 Base 鏈上養電子寵物：每天餵食、訓練、和別人的寵物對戰，有機會分到 ETH。 |
 | [Big Time](https://bigtime.gg) | 進行中 | 未知 / 無公開投資方 | ★★★ | 免費 | 中 | 多人動作 RPG：組隊穿越時空打副本、刷裝備，遊戲本身免費，打怪會掉落代幣和 NFT。 |
 | [Power Protocol](https://powerprotocol.xyz/en) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | 遊戲已上線，代幣已在交易所流通（玩遊戲賺取代幣 / NFT） |
