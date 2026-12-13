@@ -1,6 +1,6 @@
 # 空投 / P2E 項目清單
 
-最後更新：2026-12-12T18:16:49+00:00（自動產生，請勿手動修改）
+最後更新：2026-12-13T07:37:30+00:00（自動產生，請勿手動修改）
 
 > ⚠️ 本清單由程式自動整理，不構成投資建議。任何要求你提供助記詞 / 私鑰的都是詐騙。
 
@@ -33,8 +33,8 @@
 | [predict.fun](https://dropstab.com/coins/predict-fun) | 進行中 | 頂級機構支持 | ★★★★ | 需投入資金 | 中 | Predict.fun是一個專注於預測市場的平臺。透過與平臺互動（出價、持倉）開始賺取預測點 (PP)。 |
 | [N1 Chain (ex. Layer N)](https://app.n1.xyz/rewards?page=points) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | N1Chain 是一個 Layer 1 區塊鏈，專為快速且可擴充套件的鏈上應用程式而建立。 N1 積分是一項獎勵計劃，每週發放 7,500 萬積分，持續 26 週。 |
 | [Valantis](https://dropstab.com/coins/valantis) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Valantis 是 LST 特定的 DEX，圍繞著自己的本地 LST stHYPE。所有 stHYPE 活動和 Valantis 池都有資格每週賺取積分。 |
-| [worm.wtf](https://www.worm.wtf/) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Worm.wtf 是 Solana 上的一個由創作者驅動的平臺，使任何人都可以啟動無需許可的預測市場。交易你的見解並建立你自己的預測市場。 |
 | [D3](https://app.doma.xyz/) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | D3 的使命是透過無縫連線 Web 1-3 徹底改變域名產業。 《多瑪》第 0 季已上線。與主網互動並賺取積分。 |
+| [worm.wtf](https://www.worm.wtf/) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Worm.wtf 是 Solana 上的一個由創作者驅動的平臺，使任何人都可以啟動無需許可的預測市場。交易你的見解並建立你自己的預測市場。 |
 | [PlutonAI](https://www.plutonai.net/waitlist) | 進行中 | 有投資方 | ★ | 免費 | 低 | PlutonAI正在建構DeFAI的對話層。第 1 波前往現已開放。加入候補名單以確保你的席位。 |
 | [dMeet](https://x.com/dMeetApp/status/2049840703690154343?s=20) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | dMeet是一個去中心化的人工智慧驅動的通訊平臺。該團隊宣佈為活躍使用者分配 260 萬美元的獎勵。更多詳情請參閱官方公告（https://x.com/dMeetApp/statu |
 | [Base](https://era.guild.xyz/base) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | 加入 Base Guild - 一個由為建立全球經濟做出貢獻的建設者、創造者、交易者和入職人員組成的社群。完成任務以獲得獨特的角色。 |
@@ -80,8 +80,8 @@
 | [Loaded Lions](https://loadedlions.com) | 進行中 | 頂級機構支持 | ★ | 免費 | 中 | Crypto.com 推出的放置經營遊戲「Mane City」：在土地上蓋商店、經營事業、衝金幣排行榜。 |
 | [The Sandbox](https://www.sandbox.game) | 進行中 | 頂級機構支持 | ★★ | 免費 | 中 | 像「當個創世神 (Minecraft)」的方塊風元宇宙，裡面有很多品牌和創作者做的小遊戲，靠參加「賽季活動」賺 SAND。 |
 | [Axie Infinity](https://axieinfinity.com) | 進行中 | 頂級機構支持 | ★★ | 免費 | 中 | 最有名的區塊鏈遊戲：收集叫「Axie」的可愛小怪獸，組 3 隻隊伍用卡牌回合制對戰。 |
-| [Nexpace](https://msu.io) | 進行中 | 頂級機構支持 | ★★ | 免費 | 中 | 「楓之谷」官方推出的區塊鏈版本 MapleStory N：一樣打怪練功，打到的裝備可以變成 NFT 賣錢。 |
 | [Moca Network](https://www.moca.network) | 進行中 | 頂級機構支持 | ★★ | 免費 | 中 | Animoca Brands（大型遊戲投資公司）旗下的身分 / 積分平台：建立 Moca ID，做各合作遊戲的任務累積積分。 |
+| [Nexpace](https://msu.io) | 進行中 | 頂級機構支持 | ★★ | 免費 | 中 | 「楓之谷」官方推出的區塊鏈版本 MapleStory N：一樣打怪練功，打到的裝備可以變成 NFT 賣錢。 |
 | [Pudgy Penguins](https://www.pudgyworld.com/) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | 《Pudgy世界》是Pudgy Penguins團隊的一款全新遊戲。客製化你的外觀，潛入故事驅動的任務，收集魚並與朋友聯絡。 |
 | [Illuvium](https://illuvium.io) | 進行中 | 頂級機構支持 | ★★★ | 免費 | 中 | 高畫質的 3D 科幻遊戲，目前能玩的是「Illuvium Arena」自走棋對戰；開放世界的 Overworld 正在重做。 |
 | [Ronin](https://creators.roninchain.com/) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | RON 是 Ronin 鏈的生態系統代幣。它最終將用於支付 Axie Infinity 和鏈上託管的未來遊戲/產品的 Gas 費並保護網路安全。 |
