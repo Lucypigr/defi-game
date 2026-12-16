@@ -1,11 +1,11 @@
 # 空投 / P2E 項目清單
 
-最後更新：2026-12-16T08:37:21+00:00（自動產生，請勿手動修改）
+最後更新：2026-12-16T19:30:17+00:00（自動產生，請勿手動修改）
 
 > ⚠️ 本清單由程式自動整理，不構成投資建議。任何要求你提供助記詞 / 私鑰的都是詐騙。
 
 
-## DeFi / 加密貨幣空投（61）
+## DeFi / 加密貨幣空投（59）
 
 | 項目 | 狀態 | 支撐 | 難度 | 費用 | 風險 | 簡介 |
 |---|---|---|---|---|---|---|
@@ -34,7 +34,6 @@
 | [N1 Chain (ex. Layer N)](https://app.n1.xyz/rewards?page=points) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | N1Chain 是一個 Layer 1 區塊鏈，專為快速且可擴充套件的鏈上應用程式而建立。 N1 積分是一項獎勵計劃，每週發放 7,500 萬積分，持續 26 週。 |
 | [Valantis](https://dropstab.com/coins/valantis) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Valantis 是 LST 特定的 DEX，圍繞著自己的本地 LST stHYPE。所有 stHYPE 活動和 Valantis 池都有資格每週賺取積分。 |
 | [D3](https://app.doma.xyz/) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | D3 的使命是透過無縫連線 Web 1-3 徹底改變域名產業。 《多瑪》第 0 季已上線。與主網互動並賺取積分。 |
-| [worm.wtf](https://www.worm.wtf/) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Worm.wtf 是 Solana 上的一個由創作者驅動的平臺，使任何人都可以啟動無需許可的預測市場。交易你的見解並建立你自己的預測市場。 |
 | [PlutonAI](https://www.plutonai.net/waitlist) | 進行中 | 有投資方 | ★ | 免費 | 低 | PlutonAI正在建構DeFAI的對話層。第 1 波前往現已開放。加入候補名單以確保你的席位。 |
 | [dMeet](https://x.com/dMeetApp/status/2049840703690154343?s=20) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | dMeet是一個去中心化的人工智慧驅動的通訊平臺。該團隊宣佈為活躍使用者分配 260 萬美元的獎勵。更多詳情請參閱官方公告（https://x.com/dMeetApp/statu |
 | [Base](https://era.guild.xyz/base) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | 加入 Base Guild - 一個由為建立全球經濟做出貢獻的建設者、創造者、交易者和入職人員組成的社群。完成任務以獲得獨特的角色。 |
@@ -51,7 +50,6 @@
 | [Byzanlink](https://forms.gle/xZmS7m8uL8k5gutD7) | 進行中 | 有投資方 | ★★ | 未知 | 低 | Byzanlink 正在開發現實世界資產代幣化基礎設施。 Byzanlink大使計畫邀請建造者、創作者和社群成員參與其中。 |
 | [Incentiv](https://dropstab.com/coins/incentiv) | 進行中 | 未知 / 無公開投資方 | ★★ | 未知 | 中 | Incentiv主網上線。透過實際使用賺取 XP，收集徽章，探索主網上的不同 dApp，並開啟神秘盒子來解鎖即時獎勵。 |
 | [June](https://askjune.ai/app/chat) | 進行中 | 未知 / 無公開投資方 | ★★ | 未知 | 中 | June是Blockchain.com團隊打造的一款強大的AI助理。與June平臺互動，每日聊天，賺取積分。 |
-| [Doppler Finance](https://x.com/doppler_fi) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★ | 需投入資金 | 中 | XRP 收益平台：把 XRP 存進金庫，由專業交易策略幫你賺利息，並累積 Doppler 積分。 |
 | [Shift DeFi](https://shiftdefi.com/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★ | 未知 | 中 | 非託管 DeFi 平臺為投資組合建構、風險管理和鏈上收益提供製度方法 |
 | [Noon](https://app.noon.capital) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★ | 未知 | 中 | Noon 是一種收益最佳化協議，可產生 Delta 中性回報，最大化治理代幣效用，並確保公平、可持續的價值分配 |
 | [Project X](https://www.prjx.com) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★ | 未知 | 中 | Project X 建立在這樣的信念之上：科技正變得越來越商品化，而 DeFi 的下一個時代將透過在分發、激勵設計和使用者體驗方面的創新來贏得。 |
