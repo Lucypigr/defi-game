@@ -1,6 +1,6 @@
 # 空投 / P2E 項目清單
 
-最後更新：2026-12-20T19:21:30+00:00（自動產生，請勿手動修改）
+最後更新：2026-12-21T00:25:14+00:00（自動產生，請勿手動修改）
 
 > ⚠️ 本清單由程式自動整理，不構成投資建議。任何要求你提供助記詞 / 私鑰的都是詐騙。
 
@@ -36,10 +36,10 @@
 | [D3](https://app.doma.xyz/) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | D3 的使命是透過無縫連線 Web 1-3 徹底改變域名產業。 《多瑪》第 0 季已上線。與主網互動並賺取積分。 |
 | [PlutonAI](https://www.plutonai.net/waitlist) | 進行中 | 有投資方 | ★ | 免費 | 低 | PlutonAI正在建構DeFAI的對話層。第 1 波前往現已開放。加入候補名單以確保你的席位。 |
 | [dMeet](https://x.com/dMeetApp/status/2049840703690154343?s=20) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | dMeet是一個去中心化的人工智慧驅動的通訊平臺。該團隊宣佈為活躍使用者分配 260 萬美元的獎勵。更多詳情請參閱官方公告（https://x.com/dMeetApp/statu |
+| [Byzanlink](https://forms.gle/xZmS7m8uL8k5gutD7) | 進行中 | 知名機構支持 | ★★ | 未知 | 低 | Byzanlink 正在開發現實世界資產代幣化基礎設施。 Byzanlink大使計畫邀請建造者、創作者和社群成員參與其中。 |
 | [Base](https://era.guild.xyz/base) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | 加入 Base Guild - 一個由為建立全球經濟做出貢獻的建設者、創造者、交易者和入職人員組成的社群。完成任務以獲得獨特的角色。 |
 | [xStocks](https://dropstab.com/coins/xstocks) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | xStocks 將交易量最大的美國股票和 ETF 引入鏈上。 xPoints 測量你與 xStocks 互動時的所有 DeFi 活動。 |
 | [Dreamcash](https://dropstab.com/coins/dreamcash) | 進行中 | 頂級機構支持 | ★★★★★ | 需投入資金 | 中 | Dreamcash是Hyperliquid的交易介面。加入第 1 季，每週即可分享 20 萬美元的 USDT 獎勵。使用Dreamcash產品累積XP。 |
-| [Byzanlink](https://forms.gle/xZmS7m8uL8k5gutD7) | 進行中 | 知名機構支持 | ★★ | 未知 | 低 | Byzanlink 正在開發現實世界資產代幣化基礎設施。 Byzanlink大使計畫邀請建造者、創作者和社群成員參與其中。 |
 | [Perena](https://dropstab.com/coins/perena) | 進行中 | 頂級機構支持 | ★★★★★ | 需投入資金 | 中 | Perena 是一家穩定銀行，提供可組合貨幣支援的流動儲蓄代幣。透過第 1 季的各種活動和里程碑賺取花瓣和徽章。 |
 | [StandX](https://dropstab.com/coins/standx) | 進行中 | 頂級機構支持 | ★★★★ | 需投入資金 | 中 | StandX 是跨 BNB 和 Solana 主網執行的 Perps DEX，由其原生收益 DUSD 提供支援。開始在平臺上進行交易以獲得積分。 |
 | [Saturn](https://app.saturn.credit) | 潛在空投（未確認） | 頂級機構支持 | ★★★ | 需投入資金 | 中 | 生息穩定幣協議：把 USDC 換成 USDat（再質押成 sUSDat）賺利息，同時累積 Gravity 積分。 |
@@ -57,8 +57,8 @@
 | [Ventuals](https://app.ventuals.com/markets) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Ventuals 建立在 Hyperliquid 成熟的 perps 訂單基礎設施之上。從交易活動中賺取積分，並透過持有 vHYPE 獲得提升。 |
 | [Nado](https://app.nado.xyz/perpetuals) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Nado是一個去中心化交易所，將現貨交易、永續合約和貨幣市場整合到一個平臺中。加入公開測試第 1 季並開始賺取積分。 |
 | [Tydro](https://tydro.com/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Tydro是一個針對鏈上資本市場的非託管借貸協議。由 Aave 支援並基於 Ink 構建 |
-| [Dango](https://dango.exchange/trade) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Dango是DeFi交易平臺，建立在自己的區塊鏈上，用於快速、公平、無縫的加密貨幣交易。在 Dango 上交易 Perps 並賺取積分。 |
 | [Current](https://www.current.finance/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Current是Sui上所有未來資產的資本效率層。一鍵倍增收益，隔離借貸市場，你的資金從未如此辛苦。 |
+| [Dango](https://dango.exchange/trade) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Dango是DeFi交易平臺，建立在自己的區塊鏈上，用於快速、公平、無縫的加密貨幣交易。在 Dango 上交易 Perps 並賺取積分。 |
 | [Curvance](https://app.curvance.com) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | Curvance是Monad的超高效借貸層，幫助使用者賺取更多收益並獲得簡單的一鍵槓桿。 |
 | [b14g](https://www.b14g.xyz/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | b14g 是 Bitcoin 的模組化雙質押層，允許協議使用 BTC 及其原生代幣保護其網路，從而減少拋售壓力、提高代幣效用並提高永續性。 |
 | [3F](https://www.3f.xyz/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | 3F 是一種基於 Morpho 建立的保險庫協議，可讓你利用代幣化 RWA 的槓桿風險。 |
