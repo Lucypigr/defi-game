@@ -1,6 +1,6 @@
 # 空投 / P2E 項目清單
 
-最後更新：2026-12-24T01:30:53+00:00（自動產生，請勿手動修改）
+最後更新：2026-12-24T10:26:10+00:00（自動產生，請勿手動修改）
 
 > ⚠️ 本清單由程式自動整理，不構成投資建議。任何要求你提供助記詞 / 私鑰的都是詐騙。
 
@@ -67,7 +67,7 @@
 | [Fira](https://www.fira.money/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | 鏈上固定利率借貸。鎖定利率。賣出收益率。隨時退出。 |
 | [ArenaDAO](https://arenadao.live/en/?utm_source=dropstab&utm_medium=display&utm_campaign=paid_media_jul&utm_content=article) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | ArenaDAO（https://arenadao.live/）是 BNB 鏈上的遊戲化 DeFi 協議，其中兩個 meme 代幣在競技場中進行正面競爭。使用者可以加入任何一方，在 |
 
-## P2E 邊玩邊賺遊戲（24）
+## P2E 邊玩邊賺遊戲（23）
 
 | 項目 | 狀態 | 支撐 | 難度 | 費用 | 風險 | 簡介 |
 |---|---|---|---|---|---|---|
@@ -83,7 +83,6 @@
 | [Ronin](https://creators.roninchain.com/) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | RON 是 Ronin 鏈的生態系統代幣。它最終將用於支付 Axie Infinity 和鏈上託管的未來遊戲/產品的 Gas 費並保護網路安全。 |
 | [Capybobo](https://capybobo.io) | 進行中 | 知名機構支持 | ★ | 免費 | 中 | Telegram 上的放置 RPG：養水豚角色、闖地下城關卡、做任務拿獎勵。 |
 | [CARV](https://carv.io) | 進行中 | 知名機構支持 | ★★ | 免費 | 中 | 遊戲數據平台 CARV 的「CARV Play」：在上面玩遊戲、做每週任務累積經驗，換 CARV 代幣。 |
-| [GMT](https://stepn.com) | 進行中 | 頂級機構支持 | ★★ | 需付費 / 購買 | 中 | STEPN「邊走邊賺」：穿上 NFT 運動鞋出門走路或跑步，就能賺代幣。 |
 | [HYBUX](https://discord.com/invite/hyfoundation) | 進行中 | 頂級機構支持 | ★ | 需付費 / 購買 | 中 | HYTOPIA 是使用者生成遊戲的下一代發展 - 一個開放的、創作者優先的平臺，任何人都可以立即在瀏覽器中建立、分享和玩遊戲。 HYTOPIA 由 Temptranquil 和 A |
 | [Decentraland](https://decentraland.org) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | 3D 虛擬世界（元宇宙），可以免費逛街、參加演唱會和活動、玩小遊戲，偏社交娛樂，賺錢機會比較少。 |
 | [Notcoin](https://t.me/notcoin_bot) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | 曾經爆紅的 Telegram「點擊挖礦」遊戲，2024 年已經發幣；現在主要是做任務、參加社群活動。 |
@@ -93,5 +92,5 @@
 | [Pixie Chess](https://www.pixiechess.xyz/) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Pixie Chess 是由 Paradigm 支援的新版本國際象棋。收集獨特的棋子並參加錦標賽來賺取真錢。 |
 | [Big Time](https://bigtime.gg) | 進行中 | 未知 / 無公開投資方 | ★★★ | 免費 | 中 | 多人動作 RPG：組隊穿越時空打副本、刷裝備，遊戲本身免費，打怪會掉落代幣和 NFT。 |
 | [Hunt](https://discord.gg/ZFnssyzvde) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | 遊戲已上線，代幣已在交易所流通（玩遊戲賺取代幣 / NFT） |
-| [GameBuild](https://gamebuild.xyz/) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | GameBuild是具有強大工具包的下一代遊戲基礎設施，為遊戲玩家、開發者和廣告商帶來全新的經濟和體驗。 |
+| [GameBuild](https://t.me/gamebuild_announcement) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | GameBuild是具有強大工具包的下一代遊戲基礎設施，為遊戲玩家、開發者和廣告商帶來全新的經濟和體驗。 |
 | [Power Protocol](https://powerprotocol.xyz/en) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | 遊戲已上線，代幣已在交易所流通（玩遊戲賺取代幣 / NFT） |
