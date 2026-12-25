@@ -1,6 +1,6 @@
 # 空投 / P2E 項目清單
 
-最後更新：2026-12-25T10:36:17+00:00（自動產生，請勿手動修改）
+最後更新：2026-12-25T18:45:26+00:00（自動產生，請勿手動修改）
 
 > ⚠️ 本清單由程式自動整理，不構成投資建議。任何要求你提供助記詞 / 私鑰的都是詐騙。
 
@@ -74,8 +74,8 @@
 | [Immutable](https://play.immutable.com) | 進行中 | 頂級機構支持 | ★ | 免費 | 中 | 大型遊戲區塊鏈 Immutable 的任務平台「Immutable Play」：玩合作遊戲做任務賺寶石，用寶石抽每週獎品。 |
 | [Catizen](https://t.me/catizenbot) | 進行中 | 頂級機構支持 | ★ | 免費 | 中 | 在 Telegram 裡就能玩的養貓小遊戲：把相同的貓合成更高級的貓，經營貓咪咖啡廳賺金幣。 |
 | [Loaded Lions](https://loadedlions.com) | 進行中 | 頂級機構支持 | ★ | 免費 | 中 | Crypto.com 推出的放置經營遊戲「Mane City」：在土地上蓋商店、經營事業、衝金幣排行榜。 |
-| [The Sandbox](https://www.sandbox.game) | 進行中 | 頂級機構支持 | ★★ | 免費 | 中 | 像「當個創世神 (Minecraft)」的方塊風元宇宙，裡面有很多品牌和創作者做的小遊戲，靠參加「賽季活動」賺 SAND。 |
 | [Axie Infinity](https://axieinfinity.com) | 進行中 | 頂級機構支持 | ★★ | 免費 | 中 | 最有名的區塊鏈遊戲：收集叫「Axie」的可愛小怪獸，組 3 隻隊伍用卡牌回合制對戰。 |
+| [The Sandbox](https://www.sandbox.game) | 進行中 | 頂級機構支持 | ★★ | 免費 | 中 | 像「當個創世神 (Minecraft)」的方塊風元宇宙，裡面有很多品牌和創作者做的小遊戲，靠參加「賽季活動」賺 SAND。 |
 | [Nexpace](https://msu.io) | 進行中 | 頂級機構支持 | ★★ | 免費 | 中 | 「楓之谷」官方推出的區塊鏈版本 MapleStory N：一樣打怪練功，打到的裝備可以變成 NFT 賣錢。 |
 | [Moca Network](https://www.moca.network) | 進行中 | 頂級機構支持 | ★★ | 免費 | 中 | Animoca Brands（大型遊戲投資公司）旗下的身分 / 積分平台：建立 Moca ID，做各合作遊戲的任務累積積分。 |
 | [Pudgy Penguins](https://www.pudgyworld.com/) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | 《Pudgy世界》是Pudgy Penguins團隊的一款全新遊戲。客製化你的外觀，潛入故事驅動的任務，收集魚並與朋友聯絡。 |
