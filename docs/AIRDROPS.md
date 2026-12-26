@@ -1,6 +1,6 @@
 # 空投 / P2E 項目清單
 
-最後更新：2026-12-25T18:45:26+00:00（自動產生，請勿手動修改）
+最後更新：2026-12-26T01:14:13+00:00（自動產生，請勿手動修改）
 
 > ⚠️ 本清單由程式自動整理，不構成投資建議。任何要求你提供助記詞 / 私鑰的都是詐騙。
 
@@ -12,8 +12,8 @@
 | [Arcium](https://rtg.arcium.com/) | 可領取 | 頂級機構支持 | ★★ | 未知 | 低 | Arcium正在建構一個加密且完全去中心化的超級電腦。 RTG 入口網站和資格檢查器已上線。第一波資格現已揭曉 - 探索 RTG 並獲得下一波資格。 |
 | [Superform](https://claim.superformfoundation.org/) | 可領取 | 頂級機構支持 | ★★ | 未知 | 低 | Superform 是一款跨鏈收益路由器，其建置使你不必擔心橋樑或網路。 $UP代幣現已上線，你可以領取空投。 |
 | [MX Token](https://www.mexc.com/token-airdrop?utm_source=dropstab&utm_medium=listing) | 進行中 | 知名機構支持 | ★★ | 免費 | 低 | MEXC Airdrop+ (https://www.mexc.com/token-airdrop?utm_source=dropstab&utm_medium=listing)  |
-| [Polymarket](https://polymarket.com/perps) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | 世界上最大的預測市場正在推出自己的perps。加入候補名單即可搶先體驗。 |
 | [Kaito](https://kaito.ai/studio) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | Kaito Studio是Kaito AI推出的策劃創作者行銷平臺。開始作為大使為專案做出貢獻，以獲得各種獎勵。 |
+| [Polymarket (Pre-IPO)](https://polymarket.com/perps) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | 世界上最大的預測市場正在推出自己的perps。加入候補名單即可搶先體驗。 |
 | [Backpack](https://backpack.exchange/bp-claim) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | 檢查你的 Backpack ($BP) 空投分配並領取你的份額。 |
 | [BitRobot](https://app.youform.com/forms/omzetnvh) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | BitRobot 的建立是為了利用加密貨幣激勵來推進嵌入式人工智慧研究。加入 TeleArms 候補名單，幫助教導機器人如何移動、抓取物體以及與物體互動，並獲得獎勵。 |
 | [Perle Labs](https://app.perle.xyz/) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | Perle Labs 正在為高風險的人工智慧系統建立經過人工驗證的資料基礎設施。為第一季的可驗證人工智慧訓練做出貢獻。 |
@@ -30,8 +30,8 @@
 | [Liquid](https://tryliquid.xyz/) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Liquid 將交易、收益和新聞整合到專為速度、透明度和高階使用者設計的無縫行動體驗中。在行動應用程式中進行交易並賺取積分。 |
 | [BULK](https://x.com/bulktrade/status/2061445961621086244?s=20) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Bulk Trade（https://early.bulk.trade/deposit?ref=dropstab）是一個基於 Solana 的永續 DEX，目前正在進行早期存款活動 |
 | [Extended (prev. X10)](https://app.extended.exchange/perp) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Extended 是一個 Perp DEX，由前 Revolut 團隊建造。透過自然交易活動賺取積分、提供流動性並邀請朋友。 |
-| [predict.fun](https://dropstab.com/coins/predict-fun) | 進行中 | 頂級機構支持 | ★★★★ | 需投入資金 | 中 | Predict.fun是一個專注於預測市場的平臺。透過與平臺互動（出價、持倉）開始賺取預測點 (PP)。 |
 | [N1 Chain (ex. Layer N)](https://app.n1.xyz/rewards?page=points) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | N1Chain 是一個 Layer 1 區塊鏈，專為快速且可擴充套件的鏈上應用程式而建立。 N1 積分是一項獎勵計劃，每週發放 7,500 萬積分，持續 26 週。 |
+| [predict.fun](https://dropstab.com/coins/predict-fun) | 進行中 | 頂級機構支持 | ★★★★ | 需投入資金 | 中 | Predict.fun是一個專注於預測市場的平臺。透過與平臺互動（出價、持倉）開始賺取預測點 (PP)。 |
 | [Valantis](https://dropstab.com/coins/valantis) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Valantis 是 LST 特定的 DEX，圍繞著自己的本地 LST stHYPE。所有 stHYPE 活動和 Valantis 池都有資格每週賺取積分。 |
 | [D3](https://app.doma.xyz/) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | D3 的使命是透過無縫連線 Web 1-3 徹底改變域名產業。 《多瑪》第 0 季已上線。與主網互動並賺取積分。 |
 | [PlutonAI](https://www.plutonai.net/waitlist) | 進行中 | 有投資方 | ★ | 免費 | 低 | PlutonAI正在建構DeFAI的對話層。第 1 波前往現已開放。加入候補名單以確保你的席位。 |
@@ -67,7 +67,7 @@
 | [Fira](https://www.fira.money/) | 潛在空投（未確認） | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | 鏈上固定利率借貸。鎖定利率。賣出收益率。隨時退出。 |
 | [ArenaDAO](https://arenadao.live/en/?utm_source=dropstab&utm_medium=display&utm_campaign=paid_media_jul&utm_content=article) | 進行中 | 未知 / 無公開投資方 | ★★★ | 需投入資金 | 高 | ArenaDAO（https://arenadao.live/）是 BNB 鏈上的遊戲化 DeFi 協議，其中兩個 meme 代幣在競技場中進行正面競爭。使用者可以加入任何一方，在 |
 
-## P2E 邊玩邊賺遊戲（23）
+## P2E 邊玩邊賺遊戲（22）
 
 | 項目 | 狀態 | 支撐 | 難度 | 費用 | 風險 | 簡介 |
 |---|---|---|---|---|---|---|
@@ -76,14 +76,13 @@
 | [Loaded Lions](https://loadedlions.com) | 進行中 | 頂級機構支持 | ★ | 免費 | 中 | Crypto.com 推出的放置經營遊戲「Mane City」：在土地上蓋商店、經營事業、衝金幣排行榜。 |
 | [Axie Infinity](https://axieinfinity.com) | 進行中 | 頂級機構支持 | ★★ | 免費 | 中 | 最有名的區塊鏈遊戲：收集叫「Axie」的可愛小怪獸，組 3 隻隊伍用卡牌回合制對戰。 |
 | [The Sandbox](https://www.sandbox.game) | 進行中 | 頂級機構支持 | ★★ | 免費 | 中 | 像「當個創世神 (Minecraft)」的方塊風元宇宙，裡面有很多品牌和創作者做的小遊戲，靠參加「賽季活動」賺 SAND。 |
-| [Nexpace](https://msu.io) | 進行中 | 頂級機構支持 | ★★ | 免費 | 中 | 「楓之谷」官方推出的區塊鏈版本 MapleStory N：一樣打怪練功，打到的裝備可以變成 NFT 賣錢。 |
 | [Moca Network](https://www.moca.network) | 進行中 | 頂級機構支持 | ★★ | 免費 | 中 | Animoca Brands（大型遊戲投資公司）旗下的身分 / 積分平台：建立 Moca ID，做各合作遊戲的任務累積積分。 |
+| [Nexpace](https://msu.io) | 進行中 | 頂級機構支持 | ★★ | 免費 | 中 | 「楓之谷」官方推出的區塊鏈版本 MapleStory N：一樣打怪練功，打到的裝備可以變成 NFT 賣錢。 |
 | [Pudgy Penguins](https://www.pudgyworld.com/) | 進行中 | 頂級機構支持 | ★ | 免費 | 低 | 《Pudgy世界》是Pudgy Penguins團隊的一款全新遊戲。客製化你的外觀，潛入故事驅動的任務，收集魚並與朋友聯絡。 |
 | [Illuvium](https://illuvium.io) | 進行中 | 頂級機構支持 | ★★★ | 免費 | 中 | 高畫質的 3D 科幻遊戲，目前能玩的是「Illuvium Arena」自走棋對戰；開放世界的 Overworld 正在重做。 |
 | [Ronin](https://creators.roninchain.com/) | 進行中 | 頂級機構支持 | ★★ | 未知 | 低 | RON 是 Ronin 鏈的生態系統代幣。它最終將用於支付 Axie Infinity 和鏈上託管的未來遊戲/產品的 Gas 費並保護網路安全。 |
 | [Capybobo](https://capybobo.io) | 進行中 | 知名機構支持 | ★ | 免費 | 中 | Telegram 上的放置 RPG：養水豚角色、闖地下城關卡、做任務拿獎勵。 |
 | [CARV](https://carv.io) | 進行中 | 知名機構支持 | ★★ | 免費 | 中 | 遊戲數據平台 CARV 的「CARV Play」：在上面玩遊戲、做每週任務累積經驗，換 CARV 代幣。 |
-| [HYBUX](https://discord.com/invite/hyfoundation) | 進行中 | 頂級機構支持 | ★ | 需付費 / 購買 | 中 | HYTOPIA 是使用者生成遊戲的下一代發展 - 一個開放的、創作者優先的平臺，任何人都可以立即在瀏覽器中建立、分享和玩遊戲。 HYTOPIA 由 Temptranquil 和 A |
 | [Decentraland](https://decentraland.org) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | 3D 虛擬世界（元宇宙），可以免費逛街、參加演唱會和活動、玩小遊戲，偏社交娛樂，賺錢機會比較少。 |
 | [Notcoin](https://t.me/notcoin_bot) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | 曾經爆紅的 Telegram「點擊挖礦」遊戲，2024 年已經發幣；現在主要是做任務、參加社群活動。 |
 | [Aria.AI](https://playariagame.com) | 進行中 | 未知 / 無公開投資方 | ★★ | 免費 | 中 | 日系動漫風的手機動作 RPG，加入 AI 遊戲主持人，另外有 Telegram 小遊戲。 |
