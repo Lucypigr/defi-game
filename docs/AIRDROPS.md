@@ -1,6 +1,6 @@
 # 空投 / P2E 項目清單
 
-最後更新：2026-12-30T23:40:09+00:00（自動產生，請勿手動修改）
+最後更新：2026-12-31T06:25:15+00:00（自動產生，請勿手動修改）
 
 > ⚠️ 本清單由程式自動整理，不構成投資建議。任何要求你提供助記詞 / 私鑰的都是詐騙。
 
@@ -42,8 +42,8 @@
 | [Dreamcash](https://dropstab.com/coins/dreamcash) | 進行中 | 頂級機構支持 | ★★★★★ | 需投入資金 | 中 | Dreamcash是Hyperliquid的交易介面。加入第 1 季，每週即可分享 20 萬美元的 USDT 獎勵。使用Dreamcash產品累積XP。 |
 | [Perena](https://dropstab.com/coins/perena) | 進行中 | 頂級機構支持 | ★★★★★ | 需投入資金 | 中 | Perena 是一家穩定銀行，提供可組合貨幣支援的流動儲蓄代幣。透過第 1 季的各種活動和里程碑賺取花瓣和徽章。 |
 | [StandX](https://dropstab.com/coins/standx) | 進行中 | 頂級機構支持 | ★★★★ | 需投入資金 | 中 | StandX 是跨 BNB 和 Solana 主網執行的 Perps DEX，由其原生收益 DUSD 提供支援。開始在平臺上進行交易以獲得積分。 |
-| [Saturn](https://app.saturn.credit) | 潛在空投（未確認） | 頂級機構支持 | ★★★ | 需投入資金 | 中 | 生息穩定幣協議：把 USDC 換成 USDat（再質押成 sUSDat）賺利息，同時累積 Gravity 積分。 |
 | [Variational](https://omni.variational.io/) | 進行中 | 頂級機構支持 | ★★★★ | 需投入資金 | 中 | Variational是一個為點對點衍生性商品交易提供基礎設施的協定。透過持續的活動維持 Omni 的獎勵等級，從而獲得更高的積分。 |
+| [Saturn](https://app.saturn.credit) | 潛在空投（未確認） | 頂級機構支持 | ★★★ | 需投入資金 | 中 | 生息穩定幣協議：把 USDC 換成 USDat（再質押成 sUSDat）賺利息，同時累積 Gravity 積分。 |
 | [Solarious](https://solarious.us/) | 進行中 | 未知 / 無公開投資方 | ★ | 免費 | 中 | Solarious 正在持續銷售 SOLAR，這是 Solarious Layer-1 區塊鏈的原生代幣。此次發售提供 20,000,000 SOLAR，佔 10 億 SOLAR  |
 | [OP_NET](https://opnet.org/portal) | 進行中 | 未知 / 無公開投資方 | ★★ | 免費 | 中 | OP_NET 正在比特幣 Layer1 上建立智慧合約。加入 Odyssey 測試網活動。完成鏈上和社交任務即可賺取積分。 |
 | [junk.fun](https://dropstab.com/coins/junk-fun) | 進行中 | 未知 / 無公開投資方 | ★★ | 免費 | 中 | Junk.Fun 是一個基於 Solana 的平臺，你可以在其中銷毀毫無價值的代幣和 NFT。清理你的錢包並透過寶箱和各種任務賺取真正的獎勵。 |
@@ -90,6 +90,6 @@
 | [Audiera](https://audiera.fi) | 進行中 | 未知 / 無公開投資方 | ★★ | 免費 | 中 | 經典跳舞遊戲「勁舞團 (Audition)」的區塊鏈新版：跟著節奏按鍵跳舞對戰。 |
 | [Pixie Chess](https://www.pixiechess.xyz/) | 進行中 | 頂級機構支持 | ★★★ | 需投入資金 | 中 | Pixie Chess 是由 Paradigm 支援的新版本國際象棋。收集獨特的棋子並參加錦標賽來賺取真錢。 |
 | [Big Time](https://bigtime.gg) | 進行中 | 未知 / 無公開投資方 | ★★★ | 免費 | 中 | 多人動作 RPG：組隊穿越時空打副本、刷裝備，遊戲本身免費，打怪會掉落代幣和 NFT。 |
-| [GameBuild](https://gamebuild.xyz/) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | GameBuild是具有強大工具包的下一代遊戲基礎設施，為遊戲玩家、開發者和廣告商帶來全新的經濟和體驗。 |
 | [Power Protocol](https://powerprotocol.xyz/en) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | 遊戲已上線，代幣已在交易所流通（玩遊戲賺取代幣 / NFT） |
 | [Hunt](https://discord.gg/ZFnssyzvde) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | 遊戲已上線，代幣已在交易所流通（玩遊戲賺取代幣 / NFT） |
+| [GameBuild](https://gamebuild.xyz/) | 進行中 | 未知 / 無公開投資方 | ★★ | 需付費 / 購買 | 中 | GameBuild是具有強大工具包的下一代遊戲基礎設施，為遊戲玩家、開發者和廣告商帶來全新的經濟和體驗。 |
